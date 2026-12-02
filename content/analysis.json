@@ -10,8 +10,8 @@
     "meta": 0.12
   },
   "rank": [
-    "branded-dracotail",
     "scareclaw-kashtira",
+    "branded-dracotail",
     "kashtira-maliss",
     "tenpai-wyrm",
     "white-forest",
@@ -38,16 +38,16 @@
       "ceil": 8.0,
       "floor": 8.0,
       "g1": 8.0,
-      "g2": 8.0,
+      "g2": 8.5,
       "res": 8.0,
-      "int": 8.5,
+      "int": 9.0,
       "meta": 5.5,
       "diff": 7,
-      "overall": 7.83,
-      "rank": 2,
+      "overall": 7.94,
+      "rank": 1,
       "tier": "A",
-      "verdict": "One of the two most complete decks in the collection: two opening engines, deep interaction (16 pieces), and an OTK going second.",
-      "edge": "20 one-card starters (97.6% to open one) and 16 interaction pieces; it's 91.8% to open both a play and interaction.",
+      "verdict": "The most complete deck in the collection: two opening engines, deep interaction (17 pieces), and an OTK going second.",
+      "edge": "20 one-card starters (97.6% to open one), 17 interaction pieces and 6 board breakers; it's 92.9% to open both a play and interaction.",
       "risk": "Scareclaw's zone-placement rules make the first Summon fragile, and Tri-Heart's Scareclaw-only lock punishes wrong sequencing.",
       "nat": [
         "Day 2 contender",
@@ -78,19 +78,18 @@
         "pieces": [
           "Scareclaw Kashtira",
           "Scareclaw Straddle",
-          "Scareclaw Arrival",
-          "Kashtira Unicorn"
+          "Scareclaw Arrival"
         ],
         "interaction": [
           "Ash Blossom & Joyous Spring",
-          "Droll & Lock Bird",
+          "Nibiru, the Primal Being",
           "Ghost Ogre & Snow Rabbit",
           "Super Polymerization",
           "Infinite Impermanence",
           "Mulcharmy Fuwalos",
           "Harpie's Feather Duster"
         ],
-        "breakerCount": 4
+        "breakerCount": 6
       }
     },
     "branded-dracotail": {
@@ -104,7 +103,7 @@
       "meta": 6.5,
       "diff": 8,
       "overall": 7.91,
-      "rank": 1,
+      "rank": 2,
       "tier": "A",
       "verdict": "The best mix of ceiling and consistency in the collection (9.0 and 8.5). Two Fusion engines rarely get stopped by a single hand trap.",
       "edge": "18 one-card starters (96.0%), Quick-Effect Fusions on the opponent's turn, and three Ash Blossom plus five Mulcharmy going second.",

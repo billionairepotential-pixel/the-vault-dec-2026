@@ -14,14 +14,14 @@
  ],
  "assessment": [
   "December is a one-deck update. Scareclaw Kashtira was rebuilt; the other 20 decks carry over from the November edition as they were.",
-  "Scareclaw traded its Visas Samsara and Kashtira Birth openers for a Field Spell package (Pressured Planet Wraitsoth, Terraforming and Set Rotation). It keeps 20 one-card starters, because Kashtira Unicorn no longer counts as one now that Birth is gone, and its brick rate dips slightly. On the going-second side, Nibiru ×2, Effect Veiler and a Ghost Ogre made way for two more Mulcharmy Fuwalos and Harpie's Feather Duster. In the Extra Deck, Underworld Goddess of the Closed World replaces I:P Masquerena."
+  "Scareclaw traded Visas Samsara, Kashtira Birth and Kashtira Unicorn for a Field Spell package (Pressured Planet Wraitsoth, Terraforming and Set Rotation), which keeps it at 20 one-card starters. On the going-second side, Effect Veiler, Droll & Lock Bird and a Ghost Ogre made way for two more Mulcharmy Fuwalos and Harpie's Feather Duster, and both Nibiru stay. In the Extra Deck, Underworld Goddess of the Closed World replaces I:P Masquerena."
  ],
- "rankNote": "Losing both Nibiru cost it a board breaker and some interaction, so its going-second and interaction ratings came down half a point each, and Branded Dracotail moves back to #1 by 0.08.",
- "watch": "What to watch: Scareclaw now holds a board breaker in 49.3% of 6-card going-second hands (down from 57.7%), so Fuwalos and Feather Duster carry more of the going-second plan.",
+ "rankNote": "It matches the November list on opening and interaction and adds a sixth board breaker, so the score holds at 7.94 and it stays #1.",
+ "watch": "What to watch: with Fuwalos ×3 and Harpie's Feather Duster joining Nibiru and Super Polymerization, Scareclaw now holds a board breaker in 65.0% of 6-card going-second hands, up from 57.7%.",
  "decks": [
   {
    "slug": "scareclaw-kashtira",
-   "summary": "Visas Samsara and Kashtira Birth are out for a Field Spell package: Terraforming, Pressured Planet Wraitsoth and Set Rotation. Nibiru ×2, Effect Veiler and one Ghost Ogre became two more Mulcharmy Fuwalos (now three) and Harpie's Feather Duster. Underworld Goddess of the Closed World replaces I:P Masquerena in the Extra Deck.",
+   "summary": "Visas Samsara, Kashtira Birth and Kashtira Unicorn are out for a Field Spell package: Terraforming, Pressured Planet Wraitsoth and Set Rotation. Effect Veiler, Droll & Lock Bird and one Ghost Ogre became two more Mulcharmy Fuwalos (now three) and Harpie's Feather Duster; both Nibiru stay. Underworld Goddess of the Closed World replaces I:P Masquerena in the Extra Deck.",
    "in": [
     [
      "Mulcharmy Fuwalos",
@@ -50,11 +50,11 @@
    ],
    "out": [
     [
-     "Nibiru, the Primal Being",
-     2
+     "Effect Veiler",
+     1
     ],
     [
-     "Effect Veiler",
+     "Droll & Lock Bird",
      1
     ],
     [
@@ -67,6 +67,10 @@
     ],
     [
      "Kashtira Birth",
+     1
+    ],
+    [
+     "Kashtira Unicorn",
      1
     ],
     [

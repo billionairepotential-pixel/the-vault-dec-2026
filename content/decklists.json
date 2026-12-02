@@ -1001,11 +1001,6 @@
     "t": "Effect"
    },
    {
-    "q": 1,
-    "n": "Droll & Lock Bird",
-    "t": "Effect"
-   },
-   {
     "q": 2,
     "n": "Ghost Ogre & Snow Rabbit",
     "t": "Tuner"
@@ -1016,13 +1011,13 @@
     "t": "Effect"
    },
    {
-    "q": 1,
-    "n": "Kashtira Unicorn",
+    "q": 3,
+    "n": "Mulcharmy Fuwalos",
     "t": "Effect"
    },
    {
-    "q": 3,
-    "n": "Mulcharmy Fuwalos",
+    "q": 2,
+    "n": "Nibiru, the Primal Being",
     "t": "Effect"
    }
   ],
