@@ -1,0 +1,258 @@
+{
+  "82044279": {
+    "name": "Clear Wing Synchro Dragon",
+    "note": "alternate-artwork passcode"
+  },
+  "17954937": {
+    "name": "Mitsurugi Great Purification",
+    "type": "Normal Trap"
+  },
+  "24842059": {
+    "name": "Linguriboh",
+    "type": "Link"
+  },
+  "73542331": {
+    "name": "Kashtira Shangri-Ira",
+    "type": "Xyz"
+  },
+  "43219114": {
+    "name": "Majesty of the White Dragons",
+    "type": "Normal Trap"
+  },
+  "11069680": {
+    "name": "Junk Converter",
+    "type": "Effect"
+  },
+  "84664085": {
+    "name": "Satellite Warrior",
+    "type": "Synchro"
+  },
+  "29948294": {
+    "name": "Branded in High Spirits",
+    "type": "Quick-Play Spell"
+  },
+  "39341885": {
+    "name": "Radiant Typhoon Varuroon, the Marine Eidolon",
+    "type": "Link"
+  },
+  "35726888": {
+    "name": "Foolish Burial Goods",
+    "type": "Normal Spell"
+  },
+  "13935001": {
+    "name": "Lunalight Serenade Dance",
+    "type": "Continuous Trap"
+  },
+  "88836438": {
+    "name": "Spright Smashers",
+    "type": "Quick-Play Spell"
+  },
+  "40605147": {
+    "name": "Solemn Strike",
+    "type": "Counter Trap"
+  },
+  "92936364": {
+    "name": "Red Dragon Archfiend's Chains",
+    "type": "Continuous Trap"
+  },
+  "65541655": {
+    "name": "Red Nova Dragon - Burning Soul",
+    "type": "Synchro"
+  },
+  "29053656": {
+    "name": "Crimson Dragon Quetzalcoatl",
+    "type": "Synchro"
+  },
+  "67886895": {
+    "name": "Deep-Eyes White Dragon, the Blue Abyss",
+    "type": "Effect"
+  },
+  "76725398": {
+    "name": "Mitsurugi Magatama",
+    "type": "Quick-Play Spell"
+  },
+  "3814632": {
+    "name": "Skypalace Gangaridai",
+    "type": "Xyz"
+  },
+  "26096328": {
+    "name": "Superdreadnought Rail Cannon Juggernaut Liebe",
+    "type": "Xyz"
+  },
+  "73898890": {
+    "name": "Dyna Mondo",
+    "type": "Link"
+  },
+  "80054655": {
+    "name": "Crossroad Sonic Chick",
+    "type": "Effect"
+  },
+  "99330325": {
+    "name": "Interrupted Kaiju Slumber",
+    "type": "Normal Spell"
+  },
+  "93332803": {
+    "name": "Dogoran, the Mad Flame Kaiju",
+    "type": "Effect"
+  },
+  "55063751": {
+    "name": "Gameciel, the Sea Turtle Kaiju",
+    "type": "Effect"
+  },
+  "54693926": {
+    "name": "Dark Ruler No More",
+    "type": "Normal Spell"
+  },
+  "91152455": {
+    "name": "Flame Coating Metalmorph",
+    "type": "Normal Trap"
+  },
+  "15216188": {
+    "name": "Time Engine",
+    "type": "Normal Trap"
+  },
+  "6855503": {
+    "name": "Masquerade the Blazing Dragon",
+    "type": "Fusion"
+  },
+  "66236707": {
+    "name": "Gordian Slicer",
+    "type": "Normal Spell"
+  },
+  "52038441": {
+    "name": "Ghost Mourner & Moonlit Chill",
+    "type": "Tuner"
+  },
+  "98045062": {
+    "name": "Enemy Controller",
+    "type": "Quick-Play Spell"
+  },
+  "32453837": {
+    "name": "Number 2: Ninja Shadow Mosquito",
+    "type": "Xyz"
+  },
+  "9486959": {
+    "name": "Onibimaru Soul Sweeper",
+    "type": "Xyz"
+  },
+  "36776089": {
+    "name": "Sky Cavalry Centaurea",
+    "type": "Xyz"
+  },
+  "49202162": {
+    "name": "Black Luster Soldier - Soldier of Chaos",
+    "type": "Link"
+  },
+  "34848821": {
+    "name": "Brigrand the Glory Dragon",
+    "type": "Fusion"
+  },
+  "72578374": {
+    "name": "Khaos Starsource Dragon",
+    "type": "Fusion"
+  },
+  "73304257": {
+    "name": "Alpha, the Master of Beasts",
+    "type": "Effect"
+  },
+  "43316238": {
+    "name": "Danger! Bigfoot!",
+    "type": "Effect"
+  },
+  "90807199": {
+    "name": "Danger! Thunderbird!",
+    "type": "Effect"
+  },
+  "36956512": {
+    "name": "Gadarla, the Mystery Dust Kaiju",
+    "type": "Effect"
+  },
+  "38120068": {
+    "name": "Trade-In",
+    "type": "Normal Spell"
+  },
+  "1475311": {
+    "name": "Allure of Darkness",
+    "type": "Normal Spell"
+  },
+  "18144506": {
+    "name": "Harpie's Feather Duster",
+    "type": "Normal Spell"
+  },
+  "31801517": {
+    "name": "Number 62: Galaxy-Eyes Prime Photon Dragon",
+    "type": "Xyz"
+  },
+  "64182380": {
+    "name": "Garunix Eternity, Hyang of the Fire Kings",
+    "type": "Xyz"
+  },
+  "23085002": {
+    "name": "Number 68: Sanaphond the Sky Prison",
+    "type": "Xyz"
+  },
+  "66547759": {
+    "name": "Number 23: Lancelot, Dark Knight of the Underworld",
+    "type": "Xyz"
+  },
+  "73082255": {
+    "name": "The Zombie Vampire",
+    "type": "Xyz"
+  },
+  "3285551": {
+    "name": "Rite of Aramesir",
+    "type": "Normal Spell"
+  },
+  "39568067": {
+    "name": "Fateful Adventure",
+    "type": "Continuous Spell"
+  },
+  "30680659": {
+    "name": "Water Enchantress of the Temple",
+    "type": "Effect"
+  },
+  "2563463": {
+    "name": "Wandering Gryphon Rider",
+    "type": "Effect"
+  },
+  "60764609": {
+    "name": "Fiendsmith Engraver",
+    "type": "Effect"
+  },
+  "28803166": {
+    "name": "Lacrima the Crimson Tears",
+    "type": "Effect"
+  },
+  "97651498": {
+    "name": "Fabled Lurrie",
+    "type": "Effect"
+  },
+  "98567237": {
+    "name": "Fiendsmith's Tract",
+    "type": "Normal Spell"
+  },
+  "2463794": {
+    "name": "Fiendsmith's Requiem",
+    "type": "Link"
+  },
+  "46640168": {
+    "name": "Fiendsmith's Lacrima",
+    "type": "Fusion"
+  },
+  "49867899": {
+    "name": "Fiendsmith's Sequence",
+    "type": "Link"
+  },
+  "82135803": {
+    "name": "Fiendsmith's Desirae",
+    "type": "Fusion"
+  },
+  "63845230": {
+    "name": "Eater of Millions",
+    "type": "Effect"
+  },
+  "73468603": {
+    "name": "Set Rotation",
+    "type": "Quick-Play Spell"
+  }
+}

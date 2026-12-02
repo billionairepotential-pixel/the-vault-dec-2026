@@ -1,0 +1,344 @@
+{
+  "_readme": "Chapters and deck text shown on the site. Edit freely. Decklists come from ydk/<slug>.ydk; card counts, the type breakdown and hand odds are calculated by the build. 'updated' is set automatically when a deck's .ydk changes.",
+  "collections": [
+    {
+      "id": "method",
+      "no": "Chapter I",
+      "title": "Method",
+      "family": "Method — decks that each showcase a summoning method.",
+      "intro": "Five decks covering all six summoning methods — Synchro, Xyz, Ritual, Link, Fusion and Pendulum — each built to showcase its method.",
+      "decks": [
+        {
+          "slug": "white-forest",
+          "name": "White Forest / Diabellstar",
+          "style": "Method: Synchro",
+          "tagline": "A LIGHT Spellcaster Synchro engine fused with the Diabellstar / Sinful Spoils package and a Super Polymerization removal suite.",
+          "keyCards": [
+            "Elzette of the White Forest",
+            "WANTED: Seeker of Sinful Spoils",
+            "Forbidden Droplet",
+            "Ash Blossom & Joyous Spring",
+            "Super Polymerization"
+          ],
+          "updated": "2026-11-11"
+        },
+        {
+          "slug": "horus-mitsurugi",
+          "name": "Horus Mitsurugi",
+          "style": "Method: Xyz / Ritual",
+          "tagline": "A Horus Level 8 graveyard-revival engine braided into the Mitsurugi DARK Reptile Ritual line, with a Fiendsmith engine for an untargetable negate and a shared Rank 8 Xyz toolbox.",
+          "keyCards": [
+            "Imsety, Glory of Horus",
+            "Imsety, Glory of Horus",
+            "Mitsurugi Prayers",
+            "Mitsurugi Ritual",
+            "Infinite Impermanence"
+          ],
+          "updated": "2026-11-30"
+        },
+        {
+          "slug": "kashtira-maliss",
+          "name": "Kashtira Maliss",
+          "style": "Method: Link",
+          "tagline": "A Maliss DARK Cyberse banish-loop combo through the Link Monster line, backed by Bystials and an empty-field Kashtira package.",
+          "keyCards": [
+            "Maliss <P> Dormouse",
+            "Maliss <P> March Hare",
+            "Cynet Mining",
+            "Ash Blossom & Joyous Spring",
+            "Infinite Impermanence"
+          ],
+          "updated": "2026-11-11"
+        },
+        {
+          "slug": "runick-typhoon",
+          "name": "Runick Typhoon",
+          "style": "Method: Fusion",
+          "tagline": "A Runick Quick-Play mill / control shell locked behind Inspector Boarder and Dimensional Fissure, with a Super Polymerization breaker package and Super Starslayer TY-PHON to close.",
+          "keyCards": [
+            "Inspector Boarder",
+            "Inspector Boarder",
+            "Super Polymerization",
+            "Runick Tip",
+            "Runick Flashing Fire"
+          ],
+          "updated": "2026-11-30"
+        },
+        {
+          "slug": "ryu-ge-mitsurugi",
+          "name": "Ryu-Ge Mitsurugi",
+          "style": "Method: Pendulum",
+          "tagline": "A Level 10 Pendulum / Realm control shell fused with the Mitsurugi Ritual line and a Kaiju package, closing with a Rank 10–12 Xyz and Link toolbox.",
+          "keyCards": [
+            "Ryu-Ge Rising",
+            "Mitsurugi Prayers",
+            "Mitsurugi no Mikoto, Saji",
+            "Mitsurugi Magatama",
+            "Infinite Impermanence"
+          ],
+          "updated": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "playstyle-1",
+      "no": "Chapter II",
+      "title": "Playstyle Pt. 1",
+      "family": "Playstyle — decks that each play the game their own way. Part 1 is how a deck controls the game; Part 2 is how it closes it.",
+      "intro": "Four decks defined by how they control the game — Defense-Position Battle Phase dominance, a Synchro grind, tempo control going first, and tempo control going second.",
+      "decks": [
+        {
+          "slug": "scareclaw-kashtira",
+          "name": "Scareclaw Kashtira",
+          "style": "Battle Phase Dominance: Defense Position",
+          "tagline": "Defense-Position beatdown and OTK built around Scareclaw's self-Summon chain, with a Kashtira disruption package and Visas Starfrost as the glue.",
+          "keyCards": [
+            "Scareclaw Reichheart",
+            "Scareclaw Acro",
+            "Kashtira Fenrir",
+            "Ash Blossom & Joyous Spring",
+            "Infinite Impermanence"
+          ],
+          "updated": "2026-12-02"
+        },
+        {
+          "slug": "earthbound-resonator",
+          "name": "Earthbound Resonator",
+          "style": "Synchro Grind",
+          "tagline": "A DARK Dragon Synchro grind deck built on the Resonator engine into the Red Dragon Archfiend family, with Earthbound Immortal Red Nova as a Level 12 shortcut.",
+          "keyCards": [
+            "Soul Resonator",
+            "Super Polymerization",
+            "Imsety, Glory of Horus",
+            "Ash Blossom & Joyous Spring",
+            "Infinite Impermanence"
+          ],
+          "updated": "2026-11-14"
+        },
+        {
+          "slug": "primite-blue-eyes",
+          "name": "Primite Blue-Eyes",
+          "style": "Tempo Control: Going First",
+          "tagline": "The classic Blue-Eyes White Dragon Synchro / Fusion control shell, reinforced with the Primite Normal-Monster sub-engine for extra consistency.",
+          "keyCards": [
+            "Sage with Eyes of Blue",
+            "Wishes for Eyes of Blue",
+            "Primite Drillbeam",
+            "Ash Blossom & Joyous Spring",
+            "Infinite Impermanence"
+          ],
+          "updated": "2026-11-14"
+        },
+        {
+          "slug": "swordsoul-tenyi",
+          "name": "Swordsoul Tenyi",
+          "style": "Tempo Control: Going Second",
+          "tagline": "A Wyrm Synchro shell built on Swordsoul Tokens and the Tenyi non-Effect sub-engine, with an Adventurer engine for extra starters and one of the heaviest going-second suites in the collection.",
+          "keyCards": [
+            "Swordsoul of Mo Ye",
+            "Swordsoul Strategist Longyuan",
+            "Tenyi Spirit - Vishuda",
+            "Ash Blossom & Joyous Spring",
+            "Infinite Impermanence"
+          ],
+          "updated": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "playstyle-2",
+      "no": "Chapter III",
+      "title": "Playstyle Pt. 2",
+      "family": "Playstyle — decks that each play the game their own way. Part 1 is how a deck controls the game; Part 2 is how it closes it.",
+      "intro": "Three decks defined by how they close the game — swift Battle Phase OTKs, Synchro spam, and an unaffected Link tower.",
+      "decks": [
+        {
+          "slug": "tenpai-wyrm",
+          "name": "Tenpai Wyrm Striker",
+          "style": "Battle Phase Dominance: Swift OTK",
+          "tagline": "A three-engine hybrid: Swordsoul Tokens and Tenyi build Wyrm Synchros on the Main Phase, then Tenpai / Sangen Synchro Summons FIRE Dragons mid-Battle Phase for the kill, backed by Sky Striker interaction.",
+          "keyCards": [
+            "Swordsoul of Mo Ye",
+            "Swordsoul Strategist Longyuan",
+            "Swordsoul of Taia",
+            "Ash Blossom & Joyous Spring",
+            "Infinite Impermanence"
+          ],
+          "updated": "2026-11-11"
+        },
+        {
+          "slug": "synchron",
+          "name": "Synchron Stardust",
+          "style": "Synchro Spam",
+          "tagline": "The classic Synchron / Stardust Synchro combo engine. Junk Converter turns any Tuner into Junk Synchron, and Satellite Warrior and Forbidden Droplet break boards going second.",
+          "keyCards": [
+            "Synchro Fellowship",
+            "Tuning",
+            "Ash Blossom & Joyous Spring",
+            "Infinite Impermanence",
+            "Effect Veiler"
+          ],
+          "updated": "2026-11-15"
+        },
+        {
+          "slug": "ignister",
+          "name": "Ignister",
+          "style": "Unaffected Tower",
+          "tagline": "A @Ignister Cyberse Link climb from Level 1–5 searchers into Dark Templar, Allied Code Talker, and Accesscode Talker, topped by The Arrival Cyberse @Ignister — a Link-6 tower unaffected by other cards' effects.",
+          "keyCards": [
+            "Achichi @Ignister",
+            "Doyon @Ignister",
+            "Cynet Mining",
+            "Ash Blossom & Joyous Spring",
+            "Infinite Impermanence"
+          ],
+          "updated": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "nostalgic-1",
+      "no": "Chapter IV",
+      "title": "Nostalgic Fun Pt. 1",
+      "family": "Nostalgic Fun — archetypes I love, rebuilt to hold up today.",
+      "intro": "Old favorites rebuilt with modern support — a Fusion toolbox, a low-LP floodgate deck, and a Trap-driven boss-monster shell.",
+      "decks": [
+        {
+          "slug": "branded-dracotail",
+          "name": "Branded Dracotail",
+          "tagline": "A Fusion toolbox built on Fallen of Albaz and Branded Fusion, reinforced by the Dracotail engine's Quick-Effect Fusions and on-material removal triggers.",
+          "keyCards": [
+            "Aluber the Jester of Despia",
+            "Mulcharmy Purulia",
+            "Ash Blossom & Joyous Spring",
+            "Effect Veiler",
+            "Super Polymerization"
+          ],
+          "updated": "2026-11-11"
+        },
+        {
+          "slug": "dinomorphia-ryzeal",
+          "name": "Dinomorphia Ryzeal",
+          "tagline": "A Trap-Fusion floodgate deck that scales its bosses off low Life Points, paired with a Ryzeal Rank 4 toolbox and a small Kashtira package.",
+          "keyCards": [
+            "Ice Ryzeal",
+            "Ash Blossom & Joyous Spring",
+            "Infinite Impermanence",
+            "Effect Veiler",
+            "Ghost Belle & Haunted Mansion"
+          ],
+          "updated": "2026-11-11"
+        },
+        {
+          "slug": "metalmorph-fiendsmith",
+          "name": "Metalmorph",
+          "tagline": "A Max Metalmorph Trap toolbox running three boss monsters off Zoa and Red-Eyes Metal Claws, with a Branded Fusion engine that makes the Level 8 Dragon and Fiend it Tributes.",
+          "keyCards": [
+            "Zoa the Fiendish Beast",
+            "Red-Eyes Metal Claws Dragon",
+            "Branded Fusion",
+            "Infinite Impermanence",
+            "Ash Blossom & Joyous Spring"
+          ],
+          "updated": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "nostalgic-2",
+      "no": "Chapter V",
+      "title": "Nostalgic Fun Pt. 2",
+      "family": "Nostalgic Fun — archetypes I love, rebuilt to hold up today.",
+      "intro": "Three throwbacks built on birds, wind and moonlight — a Blackwing Synchro combo, a Radiant Typhoon Quick-Play engine, and a Lunalight Fusion chain — with two of them sharing the Angelechy engine.",
+      "decks": [
+        {
+          "slug": "blackwing-angelechy",
+          "name": "Blackwing Angelechy",
+          "tagline": "The Blackwing DARK Synchro combo fused with the Angelechy LIGHT Fairy engine, whose Synchros sit face-up as Continuous Spells for extra utility.",
+          "keyCards": [
+            "Blackwing - Simoon the Poison Wind",
+            "Blackwing - Sudri the Phantom Glimmer",
+            "Blackwing - Shamal the Sandstorm",
+            "Ash Blossom & Joyous Spring",
+            "Infinite Impermanence"
+          ],
+          "updated": "2026-11-11"
+        },
+        {
+          "slug": "radiant-typhoon",
+          "name": "Radiant Typhoon Angelechy",
+          "tagline": "A Radiant Typhoon WIND Quick-Play / MST engine layered with Angelechy Synchro placement and a Fallen of Albaz Fusion package.",
+          "keyCards": [
+            "Radiant Typhoon Eldam",
+            "Radiant Typhoon Vision",
+            "Radiant Typhoon Fonix, the Great Flame",
+            "Mystical Space Typhoon",
+            "Ash Blossom & Joyous Spring"
+          ],
+          "updated": "2026-11-14"
+        },
+        {
+          "slug": "lunalight",
+          "name": "Lunalight",
+          "tagline": "The Lunalight DARK Beast-Warrior Fusion engine at full ratios, using Kaleido Chick to go straight to Liger Dancer, with Fire Formation, Foolish Burial Goods into Serenade Dance, and a going-second package.",
+          "keyCards": [
+            "Lunalight Gold Leo",
+            "Polymerization",
+            "Lunalight Black Sheep",
+            "Ash Blossom & Joyous Spring",
+            "Infinite Impermanence"
+          ],
+          "updated": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "nostalgic-3",
+      "no": "Chapter VI",
+      "title": "Nostalgic Fun Pt. 3",
+      "family": "Nostalgic Fun — archetypes I love, rebuilt to hold up today.",
+      "intro": "Three decks that each define a format in their own way — a Level 2 toolbox engine, a floodgate control shell built around one enormous beater, and a going-second Rank 8 OTK.",
+      "decks": [
+        {
+          "slug": "spright",
+          "name": "Spright Dogmatika",
+          "tagline": "The Spright Level / Rank / Link 2 engine paired with the Dogmatika Extra-Deck-send package, running the heaviest going-second suite in the collection: Gordian Slicer, Evenly Matched and three Nibiru.",
+          "keyCards": [
+            "Spright Starter",
+            "Spright Blue",
+            "Effect Veiler",
+            "Infinite Impermanence",
+            "Evenly Matched"
+          ],
+          "updated": "2026-11-17"
+        },
+        {
+          "slug": "gren-maju",
+          "name": "Gren Maju Da Eiza",
+          "tagline": "A floodgate control shell stacking Macro Cosmos, Dimensional Fissure and Inspector Boarder, closing games with Gren Maju Da Eiza and Eater of Millions, two attackers that grow with every banished card.",
+          "keyCards": [
+            "Pot of Duality",
+            "Inspector Boarder",
+            "Dimensional Fissure",
+            "Macro Cosmos",
+            "Solemn Judgment"
+          ],
+          "updated": "2026-12-01"
+        },
+        {
+          "slug": "8-axis",
+          "name": "8 Axis",
+          "tagline": "A going-second Rank 8 OTK: twenty Level 8s that Summon themselves, one-sided breakers to clear the way, and Number 97: Draglubion into a 9,000 ATK Numeron Dragon, with a Horus and Kashtira splash for going first.",
+          "keyCards": [
+            "Gameciel, the Sea Turtle Kaiju",
+            "Dogoran, the Mad Flame Kaiju",
+            "Raigeki",
+            "Gizmek Orochi, the Serpentron Sky Slasher",
+            "Imsety, Glory of Horus"
+          ],
+          "updated": "2026-11-27"
+        }
+      ]
+    }
+  ]
+}

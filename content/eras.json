@@ -1,0 +1,311 @@
+{
+  "intro": "Six anime series, each of which brought a new way to Summon. Decks appear only where the collection plays an archetype from that series, placed by the character who used it.",
+  "eras": [
+    {
+      "id": "dm",
+      "name": "Duel Monsters",
+      "years": "2002–2004",
+      "from": 2002,
+      "to": 2004,
+      "mech": "Tribute, Fusion and Ritual Summoning",
+      "def": "The foundation of the game: basic rules, Tribute Summoning, Fusion and Ritual Summoning. Play was slow and leaned on generic Spells and Traps; the legacy Goat Format (2005) grew from this card pool.",
+      "cast": "Dark Magician (Yugi) · Blue-Eyes (Kaiba) · Time Wizard / Metalmorph (Joey)"
+    },
+    {
+      "id": "gx",
+      "name": "GX",
+      "years": "2005–2008",
+      "from": 2005,
+      "to": 2007,
+      "mech": "Fusion-focused archetypes",
+      "def": "Named after Yu-Gi-Oh! GX. Fusion Summoning took center stage, and themed archetypes such as Elemental HEROes and Cyber Dragons pushed the game away from generic good-stuff decks.",
+      "cast": "Cyber Dragon (Zane) · Ancient Gear (Crowler) · HEROs (Jaden)"
+    },
+    {
+      "id": "5ds",
+      "name": "5D's",
+      "years": "2008–2011",
+      "from": 2008,
+      "to": 2010,
+      "mech": "Synchro Summoning",
+      "def": "Widely considered a golden age for competitive play. White-bordered Synchro Monsters and Tuners sped the game up, Summoning strong monsters from the Extra Deck with face-up materials. Edison Format is its best-known legacy format.",
+      "cast": "Blackwing (Crow) · Synchron (Yusei) · Red Dragon Archfiend (Jack)"
+    },
+    {
+      "id": "zexal",
+      "name": "ZEXAL",
+      "years": "2011–2014",
+      "from": 2011,
+      "to": 2013,
+      "mech": "Xyz Summoning",
+      "def": "Black-bordered Xyz Monsters, Summoned by overlaying monsters of the same Level as Xyz Materials. Generic Xyz Monsters made deck building simpler and more open.",
+      "cast": "Galaxy-Eyes (Kite) · Utopia (Yuma) · Shark (Reginald)"
+    },
+    {
+      "id": "arcv",
+      "name": "ARC-V",
+      "years": "2014–2017",
+      "from": 2014,
+      "to": 2016,
+      "mech": "Pendulum Summoning",
+      "def": "Half-Spell Pendulum Monsters go in the Pendulum Zones as Scales, letting a player Summon several monsters at once from the hand or face-up Extra Deck.",
+      "cast": "Odd-Eyes (Yuya) · D/D/D (Declan) · Lunalight (Celina)"
+    },
+    {
+      "id": "vrains",
+      "name": "VRAINS",
+      "years": "2017–2020",
+      "from": 2017,
+      "to": 2020,
+      "mech": "Link Summoning",
+      "def": "Dark-blue Link Monsters and the Extra Monster Zones reshaped the field. Link Monsters have no Level or DEF, only a Link Rating and arrows that point to where further Extra Deck monsters can go.",
+      "cast": "@Ignister (Ai) · Rokket (Varis) · Salamangreat (Soulburner)"
+    }
+  ],
+  "decks": {
+    "primite-blue-eyes": {
+      "era": "dm",
+      "tie": "Blue-Eyes White Dragon, Seto Kaiba's signature monster."
+    },
+    "metalmorph-fiendsmith": {
+      "era": "dm",
+      "tie": "Metalmorph and Red-Eyes, both from Joey Wheeler's deck."
+    },
+    "synchron": {
+      "era": "5ds",
+      "tie": "Junk Synchron and Stardust Dragon, Yusei Fudo's deck."
+    },
+    "earthbound-resonator": {
+      "era": "5ds",
+      "tie": "Jack Atlas's Resonators and Red Dragon Archfiend, with the Dark Signers' Earthbound Immortals."
+    },
+    "blackwing-angelechy": {
+      "era": "5ds",
+      "tie": "Blackwings, Crow Hogan's deck."
+    },
+    "8-axis": {
+      "era": "zexal",
+      "tie": "A Rank 8 Number toolbox with Number 62: Galaxy-Eyes Prime Photon Dragon (Kite) and Number 100: Numeron Dragon."
+    },
+    "lunalight": {
+      "era": "arcv",
+      "tie": "Lunalight, Celina's deck."
+    },
+    "ignister": {
+      "era": "vrains",
+      "tie": "@Ignister, Ai's deck."
+    }
+  },
+  "release": {
+    "intro": "Each deck placed by the TCG debut of its main archetype, oldest first. Partner archetypes in the same deck are shown with their own debut. Dates are the first TCG release of the archetype's earliest card, from YGOPRODeck.",
+    "decks": {
+      "primite-blue-eyes": [
+        {
+          "a": "Blue-Eyes",
+          "date": "2002-03-08",
+          "card": "Blue-Eyes White Dragon"
+        },
+        {
+          "a": "Primite",
+          "date": "2024-07-27",
+          "card": "Primite Drillbeam"
+        }
+      ],
+      "metalmorph-fiendsmith": [
+        {
+          "a": "Metalmorph",
+          "date": "2002-11-25",
+          "card": "Metalmorph"
+        },
+        {
+          "a": "Fiendsmith",
+          "date": "2024-07-18",
+          "card": "Fiendsmith Engraver"
+        }
+      ],
+      "synchron": [
+        {
+          "a": "Synchron",
+          "date": "2008-08-05",
+          "card": "Junk Synchron"
+        }
+      ],
+      "earthbound-resonator": [
+        {
+          "a": "Resonator",
+          "date": "2008-08-09",
+          "card": "Dark Resonator"
+        },
+        {
+          "a": "Earthbound Immortal",
+          "date": "2009-05-02",
+          "card": "Earthbound Immortal Aslla piscu"
+        }
+      ],
+      "blackwing-angelechy": [
+        {
+          "a": "Blackwing",
+          "date": "2009-02-28",
+          "card": "Blackwing - Bora the Spear"
+        },
+        {
+          "a": "Angelechy",
+          "date": "2026-07-02",
+          "card": "Angelechy Bastion"
+        }
+      ],
+      "lunalight": [
+        {
+          "a": "Lunalight",
+          "date": "2016-05-05",
+          "card": "Lunalight Black Sheep"
+        }
+      ],
+      "swordsoul-tenyi": [
+        {
+          "a": "Swordsoul",
+          "date": "2021-08-12",
+          "card": "The Iris Swordsoul"
+        },
+        {
+          "a": "Tenyi",
+          "date": "2019-07-25",
+          "card": "Berserker of the Tenyi"
+        }
+      ],
+      "ignister": [
+        {
+          "a": "@Ignister",
+          "date": "2020-01-30",
+          "card": "Achichi @Ignister"
+        }
+      ],
+      "spright": [
+        {
+          "a": "Spright",
+          "date": "2022-08-04",
+          "card": "Gigantic Spright"
+        },
+        {
+          "a": "Dogmatika",
+          "date": "2020-08-06",
+          "card": "Dogmatika Adin, the Enlightened"
+        }
+      ],
+      "branded-dracotail": [
+        {
+          "a": "Branded",
+          "date": "2021-06-03",
+          "card": "Albion the Branded Dragon"
+        },
+        {
+          "a": "Dracotail",
+          "date": "2025-07-31",
+          "card": "Dracotail Arthalion"
+        }
+      ],
+      "dinomorphia-ryzeal": [
+        {
+          "a": "Dinomorphia",
+          "date": "2022-02-10",
+          "card": "Dinomorphia Alert"
+        },
+        {
+          "a": "Ryzeal",
+          "date": "2024-12-05",
+          "card": "Ext Ryzeal"
+        }
+      ],
+      "scareclaw-kashtira": [
+        {
+          "a": "Scareclaw",
+          "date": "2022-05-19",
+          "card": "Primitive Planet Reichphobia"
+        },
+        {
+          "a": "Kashtira",
+          "date": "2022-10-20",
+          "card": "Kashtira Birth"
+        }
+      ],
+      "runick-typhoon": [
+        {
+          "a": "Runick",
+          "date": "2022-08-25",
+          "card": "Geri the Runick Fangs"
+        }
+      ],
+      "kashtira-maliss": [
+        {
+          "a": "Kashtira",
+          "date": "2022-10-20",
+          "card": "Kashtira Birth"
+        },
+        {
+          "a": "Maliss",
+          "date": "2024-12-05",
+          "card": "Maliss <C> GWC-06"
+        }
+      ],
+      "horus-mitsurugi": [
+        {
+          "a": "Horus",
+          "date": "2023-10-19",
+          "card": "Duamutef, Blessing of Horus"
+        },
+        {
+          "a": "Mitsurugi",
+          "date": "2025-01-23",
+          "card": "Ame no Murakumo no Mitsurugi"
+        }
+      ],
+      "tenpai-wyrm": [
+        {
+          "a": "Tenpai Dragon",
+          "date": "2024-04-25",
+          "card": "Tenpai Dragon Chundra"
+        }
+      ],
+      "white-forest": [
+        {
+          "a": "White Forest",
+          "date": "2024-07-18",
+          "card": "Astellar of the White Forest"
+        },
+        {
+          "a": "Diabellstar",
+          "date": "2023-10-19",
+          "card": "Diabellstar the Black Witch"
+        }
+      ],
+      "ryu-ge-mitsurugi": [
+        {
+          "a": "Ryu-Ge",
+          "date": "2024-12-05",
+          "card": "Genro Ryu-Ge Hakva"
+        },
+        {
+          "a": "Mitsurugi",
+          "date": "2025-01-23",
+          "card": "Ame no Murakumo no Mitsurugi"
+        }
+      ],
+      "radiant-typhoon": [
+        {
+          "a": "Radiant Typhoon",
+          "date": "2025-09-25",
+          "card": "Radiant Typhoon Chant"
+        },
+        {
+          "a": "Angelechy",
+          "date": "2026-07-02",
+          "card": "Angelechy Bastion"
+        }
+      ]
+    },
+    "skip": {
+      "gren-maju": "Built around Gren Maju Da Eiza, a single card (TCG 2004-03-01), not an archetype.",
+      "8-axis": "A generic Rank 8 toolbox with no single archetype."
+    }
+  }
+}

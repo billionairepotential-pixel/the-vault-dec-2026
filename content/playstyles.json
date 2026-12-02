@@ -1,0 +1,137 @@
+{
+  "intro": "Yu-Gi-Oh! decks are usually grouped by how they win the game and manage resources. Modern decks often blur the lines, so each deck here is filed under its main playstyle, with a second one where it clearly plays both ways.",
+  "styles": [
+    {
+      "id": "aggro",
+      "name": "Aggro / OTK",
+      "def": "Focuses on high attack power and rapid Special Summoning to wipe out the opponent's Life Points in a single turn (OTK: One-Turn Kill)."
+    },
+    {
+      "id": "combo",
+      "name": "Combo-Intensive",
+      "def": "Relies on long, multi-step card sequences (\"wombo combos\") to build a large board full of monster-effect negations."
+    },
+    {
+      "id": "control",
+      "name": "Control",
+      "def": "Slows the game down, using targeted Traps, Quick-Play Spells and interruption to strip the opponent of resources."
+    },
+    {
+      "id": "stun",
+      "name": "Stun / Floodgate / Anti-Meta",
+      "def": "Uses continuous \"floodgate\" cards to lock down specific game mechanics, such as Special Summons or monster effects."
+    },
+    {
+      "id": "midrange",
+      "name": "Midrange",
+      "def": "Balances flexible, resilient engines with high interaction, so it can adapt whether it goes first or second."
+    },
+    {
+      "id": "burn",
+      "name": "Burn / Effect Damage",
+      "def": "Skips combat and inflicts effect damage directly to the opponent's Life Points, through continuous chip damage or a sudden chain of activations."
+    },
+    {
+      "id": "mill",
+      "name": "Mill / Deck Out",
+      "def": "Attacks the opponent's Deck instead of their Life Points, sending, banishing or forcing cards out of it until they can't draw."
+    },
+    {
+      "id": "ftk",
+      "name": "FTK (First Turn Kill)",
+      "def": "High-risk, hyper-linear decks that try to win before the opponent takes a turn. With no Battle Phase on the first turn, they win through effect damage, deck-out or an alternate win condition."
+    }
+  ],
+  "decks": {
+    "white-forest": {
+      "style": "midrange",
+      "why": "Synchro and Sinful Spoils threats on one side, Super Polymerization and Trap interaction on the other."
+    },
+    "horus-mitsurugi": {
+      "style": "midrange",
+      "also": "combo",
+      "why": "Horus revives from the GY turn after turn, with a Fiendsmith negate and a Rank 8 toolbox to grind."
+    },
+    "kashtira-maliss": {
+      "style": "combo",
+      "why": "A Maliss banish-loop Link combo, with a Kashtira package that starts plays from an empty field."
+    },
+    "runick-typhoon": {
+      "style": "control",
+      "also": "mill",
+      "why": "Runick Quick-Plays interrupt and banish from the opponent's Deck, behind Inspector Boarder and Dimensional Fissure."
+    },
+    "ryu-ge-mitsurugi": {
+      "style": "combo",
+      "why": "Level 10 Pendulum and Ritual lines that chain into a Rank 10–12 Xyz and Link toolbox."
+    },
+    "scareclaw-kashtira": {
+      "style": "aggro",
+      "why": "Scareclaw's self-Summon chain sets up Defense-Position beatdown and the OTK."
+    },
+    "earthbound-resonator": {
+      "style": "midrange",
+      "why": "A Synchro grind that rebuilds Red Dragon Archfiend boards over several turns."
+    },
+    "primite-blue-eyes": {
+      "style": "combo",
+      "also": "control",
+      "why": "Builds a Blue-Eyes Synchro and Fusion negate board going first, then controls from it."
+    },
+    "swordsoul-tenyi": {
+      "style": "midrange",
+      "why": "Swordsoul Tokens and Tenyi for a solid board, plus one of the heaviest going-second suites in the collection."
+    },
+    "tenpai-wyrm": {
+      "style": "aggro",
+      "why": "Synchro Summons FIRE Dragons in the middle of the Battle Phase for a swift OTK."
+    },
+    "synchron": {
+      "style": "combo",
+      "why": "The classic Synchron / Stardust Synchro spam line."
+    },
+    "ignister": {
+      "style": "combo",
+      "why": "A long Cyberse Link climb into an unaffected Link-6 tower."
+    },
+    "branded-dracotail": {
+      "style": "midrange",
+      "why": "A Fusion toolbox with Quick-Effect Fusions and removal triggers that works going first or second."
+    },
+    "dinomorphia-ryzeal": {
+      "style": "stun",
+      "why": "Trap-Fusion floodgates that lock the opponent down while its bosses grow off low Life Points."
+    },
+    "metalmorph-fiendsmith": {
+      "style": "control",
+      "why": "A Max Metalmorph Trap toolbox that answers threats as it brings out boss monsters."
+    },
+    "blackwing-angelechy": {
+      "style": "combo",
+      "why": "A Blackwing Synchro combo with Angelechy Synchros held as Continuous Spells."
+    },
+    "radiant-typhoon": {
+      "style": "midrange",
+      "also": "control",
+      "why": "Quick-Play and MST interaction on both turns, with Angelechy and Fallen of Albaz for threats."
+    },
+    "lunalight": {
+      "style": "aggro",
+      "why": "Fusion chains into Liger Dancer, which wipes the opponent's Special Summoned monsters and attacks twice for the OTK."
+    },
+    "spright": {
+      "style": "combo",
+      "also": "midrange",
+      "why": "A Level / Rank / Link 2 toolbox with the heaviest going-second suite in the collection."
+    },
+    "gren-maju": {
+      "style": "stun",
+      "also": "aggro",
+      "why": "Macro Cosmos, Dimensional Fissure and Inspector Boarder lock the game; Gren Maju and Eater of Millions close it."
+    },
+    "8-axis": {
+      "style": "aggro",
+      "why": "A going-second Rank 8 OTK into a 9,000 ATK Numeron Dragon."
+    }
+  }
+}

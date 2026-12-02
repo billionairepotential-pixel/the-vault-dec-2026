@@ -1,0 +1,91 @@
+{
+ "from": "November 2026",
+ "to": "December 2026",
+ "fromUrl": "https://billionairepotential-pixel.github.io/the-vault-nov-2026/",
+ "previous": [
+  {
+   "label": "November 2026",
+   "url": "https://billionairepotential-pixel.github.io/the-vault-nov-2026/"
+  },
+  {
+   "label": "October 2026",
+   "url": "https://billionairepotential-pixel.github.io/the-vault/"
+  }
+ ],
+ "assessment": [
+  "December is a one-deck update. Scareclaw Kashtira was rebuilt; the other 20 decks carry over from the November edition as they were.",
+  "Scareclaw traded its Visas Samsara and Kashtira Birth openers for a Field Spell package (Pressured Planet Wraitsoth, Terraforming and Set Rotation). It keeps 20 one-card starters, because Kashtira Unicorn no longer counts as one now that Birth is gone, and its brick rate dips slightly. On the going-second side, Nibiru ×2, Effect Veiler and a Ghost Ogre made way for two more Mulcharmy Fuwalos and Harpie's Feather Duster. In the Extra Deck, Underworld Goddess of the Closed World replaces I:P Masquerena."
+ ],
+ "rankNote": "Losing both Nibiru cost it a board breaker and some interaction, so its going-second and interaction ratings came down half a point each, and Branded Dracotail moves back to #1 by 0.08.",
+ "watch": "What to watch: Scareclaw now holds a board breaker in 49.3% of 6-card going-second hands (down from 57.7%), so Fuwalos and Feather Duster carry more of the going-second plan.",
+ "decks": [
+  {
+   "slug": "scareclaw-kashtira",
+   "summary": "Visas Samsara and Kashtira Birth are out for a Field Spell package: Terraforming, Pressured Planet Wraitsoth and Set Rotation. Nibiru ×2, Effect Veiler and one Ghost Ogre became two more Mulcharmy Fuwalos (now three) and Harpie's Feather Duster. Underworld Goddess of the Closed World replaces I:P Masquerena in the Extra Deck.",
+   "in": [
+    [
+     "Mulcharmy Fuwalos",
+     2
+    ],
+    [
+     "Pressured Planet Wraitsoth",
+     1
+    ],
+    [
+     "Terraforming",
+     1
+    ],
+    [
+     "Set Rotation",
+     1
+    ],
+    [
+     "Harpie's Feather Duster",
+     1
+    ],
+    [
+     "Underworld Goddess of the Closed World",
+     1
+    ]
+   ],
+   "out": [
+    [
+     "Nibiru, the Primal Being",
+     2
+    ],
+    [
+     "Effect Veiler",
+     1
+    ],
+    [
+     "Ghost Ogre & Snow Rabbit",
+     1
+    ],
+    [
+     "Visas Samsara",
+     1
+    ],
+    [
+     "Kashtira Birth",
+     1
+    ],
+    [
+     "I:P Masquerena",
+     1
+    ]
+   ],
+   "oldRank": 1,
+   "oldOverall": 7.94,
+   "oldOdds": {
+    "S": 20,
+    "I": 17,
+    "B": 5,
+    "brick5": 2.0,
+    "starter5": 97.6,
+    "ideal5": 92.9,
+    "int6": 97.4,
+    "breaker6": 57.7
+   }
+  }
+ ]
+}
