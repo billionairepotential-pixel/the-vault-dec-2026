@@ -21,13 +21,13 @@
     "dinomorphia-ryzeal",
     "gren-maju",
     "swordsoul-tenyi",
+    "horus-mitsurugi",
     "runick-typhoon",
     "8-axis",
     "blackwing-angelechy",
     "ryu-ge-mitsurugi",
     "ignister",
     "primite-blue-eyes",
-    "horus-mitsurugi",
     "earthbound-resonator",
     "lunalight",
     "synchron"
@@ -514,31 +514,31 @@
     },
     "horus-mitsurugi": {
       "cons": 7.5,
-      "ceil": 8.0,
-      "floor": 6.0,
-      "g1": 7.5,
-      "g2": 6.0,
-      "res": 7.5,
-      "int": 7.0,
+      "ceil": 8.5,
+      "floor": 6.5,
+      "g1": 8.0,
+      "g2": 6.5,
+      "res": 8.0,
+      "int": 7.5,
       "meta": 5.5,
       "diff": 7,
-      "overall": 6.89,
-      "rank": 18,
+      "overall": 7.24,
+      "rank": 12,
       "tier": "B",
-      "verdict": "A grinding deck with three engines: GY recursion, Ritual board wipes, and a Fiendsmith line that ends on an untargetable negate.",
-      "edge": "Horus recursion is hard to remove for good, Fiendsmith adds three one-card starters (16 in all, 0.5% brick rate), and Desirae gives a going-first negate.",
-      "risk": "Super Polymerization and Nibiru are gone, so it has no main-deck board breaker (0% to hold one going second), interaction drops to 10 pieces, and Ash can hit both the Rituals and the Fiendsmith line.",
+      "verdict": "A grinding deck with three engines: GY recursion, Ritual board wipes, and a Fiendsmith line, now with two Murakumo and Great Purification for a layered going-first board.",
+      "edge": "Two on-board negates on top of Desirae (Murakumo plus Great Purification), 14 one-card starters (90.0% to open one, 0.5% brick rate), and Nibiru back as a main-deck board breaker.",
+      "risk": "Losing Habakiri on Oct 19 caps the Mitsurugi half, Droll & Lock Bird stops nearly every search, and Murakumo's negate is soft: the opponent can discard a card to keep their effect.",
       "nat": [
         "Unlikely to top cut",
-        "Horus and Mitsurugi pieces appeared in YCS Houston's Light and Darkness Ritual decks, but the Oct 19 list hit that shell. This standalone build lacks its power."
+        "Mitsurugi lost Habakiri on the Oct 19 list and now sits around Tier 3–4 in the TCG; the extra negates make this build sturdier, not a top-cut favorite."
       ],
       "reg": [
         "Top 32 possible",
-        "Recursion wins long games against regional decks without banish effects."
+        "Recursion plus two Ritual negates wins long games against regional decks without banish effects."
       ],
       "loc": [
         "Top 4 regular",
-        "Few local decks can grind through repeated GY revivals."
+        "Few local decks can grind through repeated GY revivals and a Murakumo wipe."
       ],
       "roles": {
         "starters": [
@@ -567,10 +567,11 @@
           "Ash Blossom & Joyous Spring",
           "Droll & Lock Bird",
           "Infinite Impermanence",
-          "Ghost Ogre & Snow Rabbit",
-          "Effect Veiler"
+          "Effect Veiler",
+          "Nibiru, the Primal Being",
+          "Mitsurugi Great Purification"
         ],
-        "breakerCount": 0
+        "breakerCount": 1
       }
     },
     "earthbound-resonator": {
@@ -645,7 +646,7 @@
       "meta": 4.5,
       "diff": 7,
       "overall": 6.96,
-      "rank": 16,
+      "rank": 17,
       "tier": "B",
       "verdict": "A fast Cyberse Link combo with many one-card starters and a strong hand-trap suite.",
       "edge": "18 starters (96.0%) and 13 interaction pieces, plus five going-second breakers: Ra - Sphere Mode, two Dark Ruler No More and two Nibiru.",
@@ -704,7 +705,7 @@
       "meta": 7.0,
       "diff": 7,
       "overall": 7.01,
-      "rank": 14,
+      "rank": 15,
       "tier": "B",
       "verdict": "A Blackwing Synchro swarm with Angelechy as a parallel value engine. It's explosive going first.",
       "edge": "Ceiling 8.5, and it shares the Angelechy engine that won YCS Orlando.",
@@ -823,7 +824,7 @@
       "meta": 4.5,
       "diff": 6,
       "overall": 6.95,
-      "rank": 17,
+      "rank": 18,
       "tier": "B",
       "verdict": "A classic Blue-Eyes control deck with two engines that reach the same double-negate board.",
       "edge": "Strong going first (Spirit Dragon, Ultimate Spirit Dragon, Stardust Sifr) with 17 starters, including three Blue Abyss.",
@@ -880,7 +881,7 @@
       "meta": 5.0,
       "diff": 8,
       "overall": 7.2,
-      "rank": 12,
+      "rank": 13,
       "tier": "B",
       "verdict": "A floodgate control deck that wins by milling. It never bricks, and three Super Polymerization now give it unrespondable monster removal going second.",
       "edge": "0% brick rate, Inspector Boarder plus Dimensional Fissure lock out decks that use the Extra Deck or GY heavily, and 6 board breakers make it 65.0% to see one in 6 cards.",
@@ -1057,7 +1058,7 @@
       "meta": 5.0,
       "diff": 8,
       "overall": 6.98,
-      "rank": 15,
+      "rank": 16,
       "tier": "B",
       "verdict": "A Level 10 Pendulum control deck plus a Mitsurugi Ritual engine, closing with Xyz and Link Monsters. A Kaiju package now gives it real answers going second.",
       "edge": "Ceiling 8.5. Four going-second breakers (Kaiju Slumber, Dogoran, Gameciel, Nibiru) and 12 interaction pieces, with Magatama Set for the opponent's turn.",
@@ -1240,7 +1241,7 @@
       "meta": 5.5,
       "diff": 6,
       "overall": 7.11,
-      "rank": 13,
+      "rank": 14,
       "tier": "B",
       "verdict": "A dedicated going-second deck: clear the board with one-sided breakers, then two free Level 8s make a 9,000 ATK Numeron. Going first it has much less to offer.",
       "edge": "Going second 9.0: thirteen breakers, including four Kaiju that Tribute past protection, and any two Level 8s are lethal through Draglubion into Numeron.",

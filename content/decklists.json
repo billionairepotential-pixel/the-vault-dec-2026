@@ -202,7 +202,7 @@
     "t": "Effect"
    },
    {
-    "q": 1,
+    "q": 2,
     "n": "Ame no Murakumo no Mitsurugi",
     "t": "Ritual Effect"
    },
@@ -212,7 +212,7 @@
     "t": "Ritual Effect"
    },
    {
-    "q": 1,
+    "q": 2,
     "n": "Mitsurugi no Mikoto, Aramasa",
     "t": "Effect"
    },
@@ -243,11 +243,6 @@
    },
    {
     "q": 2,
-    "n": "Ghost Ogre & Snow Rabbit",
-    "t": "Tuner"
-   },
-   {
-    "q": 2,
     "n": "Fiendsmith Engraver",
     "t": "Effect"
    },
@@ -265,11 +260,16 @@
     "q": 1,
     "n": "Effect Veiler",
     "t": "Tuner"
+   },
+   {
+    "q": 1,
+    "n": "Nibiru, the Primal Being",
+    "t": "Effect"
    }
   ],
   "spells": [
    {
-    "q": 2,
+    "q": 1,
     "n": "Walls of the Imperial Tomb",
     "t": "Field Spell"
    },
@@ -299,7 +299,7 @@
     "t": "Quick-Play Spell"
    },
    {
-    "q": 3,
+    "q": 2,
     "n": "Pre-Preparation of Rites",
     "t": "Normal Spell"
    },
@@ -314,29 +314,14 @@
     "q": 3,
     "n": "Infinite Impermanence",
     "t": "Normal Trap"
+   },
+   {
+    "q": 1,
+    "n": "Mitsurugi Great Purification",
+    "t": "Normal Trap"
    }
   ],
   "extra": [
-   {
-    "q": 1,
-    "n": "Number 100: Numeron Dragon",
-    "t": "Xyz"
-   },
-   {
-    "q": 1,
-    "n": "Number 97: Draglubion",
-    "t": "Xyz"
-   },
-   {
-    "q": 1,
-    "n": "Number 84: Pain Gainer",
-    "t": "Xyz"
-   },
-   {
-    "q": 1,
-    "n": "Number 77: The Seven Sins",
-    "t": "Xyz"
-   },
    {
     "q": 1,
     "n": "Dingirsu, the Orcust of the Evening Star",
@@ -391,6 +376,26 @@
     "q": 1,
     "n": "Garunix Eternity, Hyang of the Fire Kings",
     "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Number 90: Galaxy-Eyes Photon Lord",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "I:P Masquerena",
+    "t": "Link"
+   },
+   {
+    "q": 1,
+    "n": "Dyna Mondo",
+    "t": "Link"
+   },
+   {
+    "q": 1,
+    "n": "Underworld Goddess of the Closed World",
+    "t": "Link"
    }
   ]
  },

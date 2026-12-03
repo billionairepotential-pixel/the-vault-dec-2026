@@ -13,10 +13,11 @@
   }
  ],
  "assessment": [
-  "December is a one-deck update. Scareclaw Kashtira was rebuilt; the other 20 decks carry over from the November edition as they were.",
-  "Scareclaw traded Visas Samsara, Kashtira Birth and Kashtira Unicorn for a Field Spell package (Pressured Planet Wraitsoth, Terraforming and Set Rotation), which keeps it at 20 one-card starters. On the going-second side, Effect Veiler, Droll & Lock Bird and a Ghost Ogre made way for two more Mulcharmy Fuwalos and Harpie's Feather Duster, and both Nibiru stay. In the Extra Deck, Underworld Goddess of the Closed World replaces I:P Masquerena."
+  "December is a two-deck update. Scareclaw Kashtira and Horus Mitsurugi were rebuilt; the other 19 decks carry over from the November edition as they were.",
+  "Scareclaw traded Visas Samsara, Kashtira Birth and Kashtira Unicorn for a Field Spell package (Pressured Planet Wraitsoth, Terraforming and Set Rotation), which keeps it at 20 one-card starters. On the going-second side, Effect Veiler, Droll & Lock Bird and a Ghost Ogre made way for two more Mulcharmy Fuwalos and Harpie's Feather Duster, and both Nibiru stay. In the Extra Deck, Underworld Goddess of the Closed World replaces I:P Masquerena.",
+  "Horus Mitsurugi added a second Ame no Murakumo no Mitsurugi, a second Aramasa, Mitsurugi Great Purification and Nibiru, the Primal Being, for both Ghost Ogre, one Walls of the Imperial Tomb and one Pre-Preparation of Rites. In the Extra Deck, the Numeron Dragon package (Draglubion, Numeron Dragon, Pain Gainer, The Seven Sins) made way for Number 90: Galaxy-Eyes Photon Lord, I:P Masquerena, Dyna Mondo and Underworld Goddess of the Closed World."
  ],
- "rankNote": "It matches the November list on opening and interaction and adds a sixth board breaker, so the score holds at 7.94 and it stays #1.",
+ "rankNote": "It matches the November list on opening and interaction and adds a sixth board breaker, so the score holds at 7.94 and it stays #1. Horus Mitsurugi gains a second Ritual negate and its first board breaker, which lifts it from 6.89 to 7.24 and into Tier 2.",
  "watch": "What to watch: with Fuwalos ×3 and Harpie's Feather Duster joining Nibiru and Super Polymerization, Scareclaw now holds a board breaker in 65.0% of 6-card going-second hands, up from 57.7%.",
  "decks": [
   {
@@ -89,6 +90,86 @@
     "ideal5": 92.9,
     "int6": 97.4,
     "breaker6": 57.7
+   }
+  },
+  {
+   "slug": "horus-mitsurugi",
+   "summary": "A second Murakumo, a second Aramasa, Mitsurugi Great Purification and Nibiru are in; both Ghost Ogre, one Walls and one Pre-Preparation of Rites are out. The Extra Deck swaps the Numeron Dragon package for Photon Lord, I:P Masquerena, Dyna Mondo and Underworld Goddess.",
+   "in": [
+    [
+     "Ame no Murakumo no Mitsurugi",
+     1
+    ],
+    [
+     "Mitsurugi no Mikoto, Aramasa",
+     1
+    ],
+    [
+     "Mitsurugi Great Purification",
+     1
+    ],
+    [
+     "Nibiru, the Primal Being",
+     1
+    ],
+    [
+     "Number 90: Galaxy-Eyes Photon Lord",
+     1
+    ],
+    [
+     "I:P Masquerena",
+     1
+    ],
+    [
+     "Dyna Mondo",
+     1
+    ],
+    [
+     "Underworld Goddess of the Closed World",
+     1
+    ]
+   ],
+   "out": [
+    [
+     "Ghost Ogre & Snow Rabbit",
+     2
+    ],
+    [
+     "Walls of the Imperial Tomb",
+     1
+    ],
+    [
+     "Pre-Preparation of Rites",
+     1
+    ],
+    [
+     "Number 100: Numeron Dragon",
+     1
+    ],
+    [
+     "Number 97: Draglubion",
+     1
+    ],
+    [
+     "Number 84: Pain Gainer",
+     1
+    ],
+    [
+     "Number 77: The Seven Sins",
+     1
+    ]
+   ],
+   "oldRank": 18,
+   "oldOverall": 6.89,
+   "oldOdds": {
+    "S": 16,
+    "I": 10,
+    "B": 0,
+    "brick5": 0.5,
+    "starter5": 93.5,
+    "ideal5": 77.9,
+    "int6": 84.5,
+    "breaker6": 0.0
    }
   }
  ]
