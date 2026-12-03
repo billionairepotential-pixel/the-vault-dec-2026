@@ -526,7 +526,7 @@
       "rank": 12,
       "tier": "B",
       "verdict": "A grinding deck with three engines: GY recursion, Ritual board wipes, and a Fiendsmith line, now with two Murakumo and Great Purification for a layered going-first board.",
-      "edge": "Two on-board negates on top of Desirae (Murakumo plus Great Purification), 14 one-card starters (90.0% to open one, 0.5% brick rate), and Nibiru back as a main-deck board breaker.",
+      "edge": "Two Ritual negates on top of Desirae (Murakumo plus Great Purification), 14 one-card starters (90.0% to open one, 0.5% brick rate), Nibiru back as a board breaker, and a 10,600-damage line going second.",
       "risk": "Losing Habakiri on Oct 19 caps the Mitsurugi half, Droll & Lock Bird stops nearly every search, and Murakumo's negate is soft: the opponent can discard a card to keep their effect.",
       "nat": [
         "Unlikely to top cut",
@@ -1287,5 +1287,5 @@
       }
     }
   },
-  "asOf": "2026-12-02"
+  "asOf": "2026-12-03"
 }
