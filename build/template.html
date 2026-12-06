@@ -686,6 +686,9 @@
   table.stats td.dk{color:var(--parchment);}
   table.stats td .hi{color:var(--gold-bright);}
   table.stats td .lo{color:var(--low);}
+  table.stats.stats-odds{min-width:980px;}
+  table.stats tfoot td{font-family:var(--font-mono);font-size:0.72rem;color:var(--parchment-dim);background:var(--ink-raised);border-bottom:0;}
+  table.stats tfoot td:nth-child(2){color:var(--gold);text-transform:uppercase;letter-spacing:0.06em;font-size:0.62rem;}
 
   .col-key-wrap{margin-top:18px;}
   .col-key-wrap h4{font-size:1rem;margin-bottom:10px;}
@@ -1507,6 +1510,115 @@ function asset(path){
     });
     s2.appendChild(el("div", {class: "col-key-wrap"}, [text("h4", null, "What the columns mean"), key]));
     mount.appendChild(s2);
+
+    /* 2b. opening-hand odds (all decks, exact, from each decklist) */
+    var so = el("section", {class: "an-section", id: "an-odds"});
+    so.appendChild(text("h3", null, "Opening-hand odds"));
+    so.appendChild(text("p", "sub", "Every deck's opening-hand odds, calculated exactly from its current decklist with the same role lists used for the ratings. Starters, Interaction and Breakers are copy counts in the Main Deck. Brick, Starter and Play + interaction use a 5-card hand going first; 2+ interaction and Breaker use a 6-card hand going second. Gold marks the best value in a column and red the weakest. Click a column to sort."));
+    var ocols = [
+      ["#", function(s){ return A.decks[s].rank; }, 0], ["Deck", null, 0],
+      ["Overall", function(s){ return A.decks[s].overall; }, 2], ["Tier", null, 0],
+      ["Starters", function(s){ return A.decks[s].odds.S; }, 0],
+      ["Interaction", function(s){ return A.decks[s].odds.I; }, 0],
+      ["Breakers", function(s){ return A.decks[s].odds.B; }, 0],
+      ["Brick %", function(s){ return A.decks[s].odds.brick5; }, 1, true],
+      ["Starter %", function(s){ return A.decks[s].odds.starter5; }, 1],
+      ["Play + int. %", function(s){ return A.decks[s].odds.ideal5; }, 1],
+      ["2+ int. %", function(s){ return A.decks[s].odds.int6x2; }, 1],
+      ["Breaker %", function(s){ return A.decks[s].odds.breaker6; }, 1]
+    ];
+    var ODESC = {
+      "#": "Final ranking position.", "Deck": "Deck name. Click it to open the decklist.",
+      "Overall": "Weighted overall score out of 10 (see Method).", "Tier": "Letter grade from the collection report.",
+      "Starters": "Copies of one-card starters in the Main Deck.",
+      "Interaction": "Copies of hand traps and other cards that work on the opponent's turn.",
+      "Breakers": "Copies of board breakers (Nibiru, Super Polymerization, Harpie's Feather Duster and the like).",
+      "Brick %": "Chance a 5-card opening hand has no starter and fewer than two engine pieces. Lower is better.",
+      "Starter %": "Chance a 5-card opening hand holds at least one one-card starter.",
+      "Play + int. %": "Chance a 5-card opening hand has a playable line and at least one interaction card.",
+      "2+ int. %": "Chance a 6-card going-second hand holds two or more interaction cards.",
+      "Breaker %": "Chance a 6-card going-second hand holds at least one board breaker."
+    };
+    var owrap = el("div", {class: "table-wrap"}), otable = el("table", {class: "stats stats-odds"});
+    var othead = el("thead"), ohr = el("tr");
+    ocols.forEach(function(c, i){
+      var th = el("th", {scope: "col"});
+      if (c[1]){ var b = el("button", {type: "button", "data-col": String(i), title: ODESC[c[0]]}); b.textContent = c[0]; th.appendChild(b); }
+      else { th.textContent = c[0]; th.title = ODESC[c[0]]; }
+      ohr.appendChild(th);
+    });
+    othead.appendChild(ohr); otable.appendChild(othead);
+    var otbody = el("tbody"); otable.appendChild(otbody);
+    var oext = ocols.map(function(c, i){
+      if (!c[1] || i < 4) return null;
+      var vals = A.rank.map(c[1]); var lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+      return c[3] ? {best: lo, worst: hi} : {best: hi, worst: lo};
+    });
+    function oFill(order){
+      otbody.innerHTML = "";
+      order.forEach(function(s){
+        var tr = el("tr");
+        ocols.forEach(function(c, i){
+          var td = el("td", i === 2 ? {class: "ov"} : i === 1 ? {class: "dk"} : {});
+          if (i === 1){ td.appendChild(deckBtn(s)); td.firstChild.className = "card-link"; }
+          else if (i === 3){ td.textContent = A.decks[s].tier || ""; }
+          else {
+            var v = c[1](s), sv = c[2] ? v.toFixed(c[2]) : String(v);
+            if (i >= 7) sv += "%";
+            if (oext[i] && v === oext[i].best) td.innerHTML = '<span class="hi">' + sv + "</span>";
+            else if (oext[i] && v === oext[i].worst) td.innerHTML = '<span class="lo">' + sv + "</span>";
+            else td.textContent = sv;
+          }
+          tr.appendChild(td);
+        });
+        otbody.appendChild(tr);
+      });
+    }
+    oFill(A.rank);
+    var otfoot = el("tfoot"), ftr = el("tr");
+    ocols.forEach(function(c, i){
+      var td = el("td");
+      if (i === 1) td.textContent = "Collection average";
+      else if (i >= 4){
+        var av = A.rank.reduce(function(n, s){ return n + c[1](s); }, 0) / A.rank.length;
+        td.textContent = i >= 7 ? av.toFixed(1) + "%" : av.toFixed(1);
+      }
+      ftr.appendChild(td);
+    });
+    otfoot.appendChild(ftr); otable.appendChild(otfoot);
+    var osort = {col: 0, dir: 1};
+    othead.addEventListener("click", function(e){
+      var b = e.target.closest("[data-col]"); if (!b) return;
+      var i = +b.getAttribute("data-col"), c = ocols[i];
+      osort.dir = (osort.col === i) ? -osort.dir : (i === 0 || c[3] ? 1 : -1);
+      osort.col = i;
+      othead.querySelectorAll("th").forEach(function(th){ th.removeAttribute("aria-sort"); });
+      b.parentNode.setAttribute("aria-sort", osort.dir > 0 ? "ascending" : "descending");
+      oFill(A.rank.slice().sort(function(a, z){ return (c[1](a) - c[1](z)) * osort.dir || A.decks[a].rank - A.decks[z].rank; }));
+    });
+    owrap.appendChild(otable); so.appendChild(owrap);
+
+    /* takeaways, written from the numbers so they stay true after list changes */
+    function top(f, low){ return A.rank.slice().sort(function(a, z){ return (low ? f(a) - f(z) : f(z) - f(a)) || A.decks[a].rank - A.decks[z].rank; })[0]; }
+    function O(s){ return A.decks[s].odds; }
+    function N(s){ return DECK_INDEX[s].deck.name; }
+    function P(x){ return x.toFixed(1) + "%"; }
+    var tk = [];
+    var mc = top(function(s){ return O(s).starter5; });
+    tk.push(["Most consistent: " + N(mc), N(mc) + " has " + O(mc).S + " one-card starters and opens one in " + P(O(mc).starter5) + " of 5-card hands, with a " + P(O(mc).brick5) + " brick rate."]);
+    var mi = top(function(s){ return O(s).I; });
+    tk.push(["Most interaction: " + N(mi), N(mi) + " runs " + O(mi).I + " interaction pieces and holds two or more in " + P(O(mi).int6x2) + " of going-second hands. Its brick rate is " + P(O(mi).brick5) + ", the cost of running that many non-starters."]);
+    var lb = top(function(s){ return O(s).brick5; }, true);
+    tk.push(["Lowest brick rate: " + N(lb), N(lb) + " bricks in " + P(O(lb).brick5) + " of opening hands and opens a play plus interaction in " + P(O(lb).ideal5) + "."]);
+    var mb = top(function(s){ return O(s).B; });
+    tk.push(["Most board breakers: " + N(mb), N(mb) + " runs " + O(mb).B + " breakers (" + P(O(mb).breaker6) + " to see one in 6 cards) but only " + O(mb).S + " starters, so it opens a starter in " + P(O(mb).starter5) + " of hands."]);
+    var minB = Math.min.apply(null, A.rank.map(function(s){ return O(s).breaker6; }));
+    var thin = A.rank.filter(function(s){ return O(s).breaker6 === minB; });
+    tk.push(["Thinnest going second: " + thin.map(N).join(" and "), (thin.length > 1 ? "Each runs " : "It runs ") + O(thin[0]).B + " board breaker" + (O(thin[0]).B === 1 ? "" : "s") + ", " + P(minB) + " to see one in a 6-card going-second hand."]);
+    var ins = el("div", {class: "insights"});
+    tk.forEach(function(t){ ins.appendChild(el("div", {class: "insight"}, [text("h4", null, t[0]), text("p", null, t[1])])); });
+    so.appendChild(ins);
+    mount.appendChild(so);
 
     /* 3. insights */
     var avgBrick = A.rank.reduce(function(n, s){ return n + A.decks[s].odds.brick5; }, 0) / A.rank.length;
