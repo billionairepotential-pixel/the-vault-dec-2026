@@ -47,8 +47,8 @@
       "rank": 1,
       "tier": "A",
       "verdict": "The most complete deck in the collection: two opening engines, deep interaction (17 pieces), and an OTK going second.",
-      "edge": "20 one-card starters (97.6% to open one), 17 interaction pieces and 6 board breakers; it's 92.9% to open both a play and interaction.",
-      "risk": "Scareclaw's zone-placement rules make the first Summon fragile, and Tri-Heart's Scareclaw-only lock punishes wrong sequencing.",
+      "edge": "21 one-card starters (98.2% to open one, 1.7% brick rate), 17 interaction pieces and 6 board breakers; it's 93.2% to open both a play and interaction.",
+      "risk": "Scareclaw's zone-placement rules make the first Summon fragile, Tri-Heart's Scareclaw-only lock punishes wrong sequencing, and Scareclaw Arrival is Reichheart's only search target.",
       "nat": [
         "Day 2 contender",
         "Strong on both sides of the die roll, which is what survives 9+ rounds. The ceiling is lower than the format's top Angelechy and Elfnote boards, so a top cut needs good pairings."
@@ -71,22 +71,23 @@
           "Primitive Planet Reichphobia",
           "Pressured Planet Wraitsoth",
           "Terraforming",
-          "Set Rotation",
           "Reinforcement of the Army",
-          "Kashtira Fenrir"
+          "Kashtira Fenrir",
+          "Kashtira Unicorn",
+          "Kashtira Birth"
         ],
         "pieces": [
           "Scareclaw Kashtira",
-          "Scareclaw Straddle",
           "Scareclaw Arrival"
         ],
         "interaction": [
+          "Effect Veiler",
           "Ash Blossom & Joyous Spring",
           "Nibiru, the Primal Being",
+          "Droll & Lock Bird",
           "Ghost Ogre & Snow Rabbit",
           "Super Polymerization",
           "Infinite Impermanence",
-          "Mulcharmy Fuwalos",
           "Harpie's Feather Duster"
         ],
         "breakerCount": 6
@@ -1287,5 +1288,5 @@
       }
     }
   },
-  "asOf": "2026-12-03"
+  "asOf": "2026-12-06"
 }

@@ -254,5 +254,9 @@
   "73468603": {
     "name": "Set Rotation",
     "type": "Quick-Play Spell"
+  },
+  "69540484": {
+    "name": "Kashtira Birth",
+    "type": "Continuous Spell"
   }
 }

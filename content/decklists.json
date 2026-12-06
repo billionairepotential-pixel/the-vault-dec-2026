@@ -1006,7 +1006,7 @@
     "t": "Effect"
    },
    {
-    "q": 2,
+    "q": 3,
     "n": "Ghost Ogre & Snow Rabbit",
     "t": "Tuner"
    },
@@ -1016,22 +1016,27 @@
     "t": "Effect"
    },
    {
-    "q": 3,
-    "n": "Mulcharmy Fuwalos",
+    "q": 2,
+    "n": "Nibiru, the Primal Being",
     "t": "Effect"
    },
    {
-    "q": 2,
-    "n": "Nibiru, the Primal Being",
+    "q": 1,
+    "n": "Effect Veiler",
+    "t": "Tuner"
+   },
+   {
+    "q": 1,
+    "n": "Droll & Lock Bird",
+    "t": "Effect"
+   },
+   {
+    "q": 1,
+    "n": "Kashtira Unicorn",
     "t": "Effect"
    }
   ],
   "spells": [
-   {
-    "q": 1,
-    "n": "Scareclaw Straddle",
-    "t": "Quick-Play Spell"
-   },
    {
     "q": 3,
     "n": "Primitive Planet Reichphobia",
@@ -1064,13 +1069,13 @@
    },
    {
     "q": 1,
-    "n": "Set Rotation",
-    "t": "Quick-Play Spell"
+    "n": "Harpie's Feather Duster",
+    "t": "Normal Spell"
    },
    {
     "q": 1,
-    "n": "Harpie's Feather Duster",
-    "t": "Normal Spell"
+    "n": "Kashtira Birth",
+    "t": "Continuous Spell"
    }
   ],
   "traps": [
