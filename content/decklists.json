@@ -1936,28 +1936,23 @@
     "t": "Effect"
    },
    {
-    "q": 3,
-    "n": "Effect Veiler",
-    "t": "Tuner"
-   },
-   {
-    "q": 3,
-    "n": "Junk Converter",
-    "t": "Effect"
-   },
-   {
-    "q": 1,
-    "n": "Nibiru, the Primal Being",
-    "t": "Effect"
-   },
-   {
     "q": 1,
     "n": "Ghost Ogre & Snow Rabbit",
     "t": "Tuner"
    },
    {
     "q": 1,
-    "n": "Crossroad Sonic Chick",
+    "n": "Starjunk Synchron",
+    "t": "Tuner"
+   },
+   {
+    "q": 1,
+    "n": "Bystial Magnamhut",
+    "t": "Effect"
+   },
+   {
+    "q": 1,
+    "n": "Bystial Druiswurm",
     "t": "Effect"
    }
   ],
@@ -1973,7 +1968,7 @@
     "t": "Normal Spell"
    },
    {
-    "q": 2,
+    "q": 3,
     "n": "Super Polymerization",
     "t": "Quick-Play Spell"
    },
@@ -1983,20 +1978,25 @@
     "t": "Normal Spell"
    },
    {
-    "q": 2,
+    "q": 3,
     "n": "Forbidden Droplet",
     "t": "Quick-Play Spell"
    }
   ],
   "traps": [
    {
-    "q": 1,
+    "q": 2,
     "n": "Synchro Emergency",
     "t": "Normal Trap"
    },
    {
     "q": 3,
     "n": "Infinite Impermanence",
+    "t": "Normal Trap"
+   },
+   {
+    "q": 2,
+    "n": "Evenly Matched",
     "t": "Normal Trap"
    }
   ],
@@ -2024,16 +2024,6 @@
    {
     "q": 1,
     "n": "Accel Synchro Stardust Dragon",
-    "t": "Synchro"
-   },
-   {
-    "q": 1,
-    "n": "Stardust Dragon - Victim Sanctuary",
-    "t": "Synchro"
-   },
-   {
-    "q": 1,
-    "n": "T.G. Hyper Librarian",
     "t": "Synchro"
    },
    {
@@ -2073,8 +2063,18 @@
    },
    {
     "q": 1,
-    "n": "Satellite Warrior",
+    "n": "Clear Wing Synchro Dragon, Four Heavenly Dragons",
     "t": "Synchro"
+   },
+   {
+    "q": 1,
+    "n": "Bystial Dis Pater",
+    "t": "Synchro"
+   },
+   {
+    "q": 1,
+    "n": "Favorite HERO Flame Wingman",
+    "t": "Fusion"
    }
   ]
  },

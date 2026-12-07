@@ -170,15 +170,15 @@
           "slug": "synchron",
           "name": "Synchron Stardust",
           "style": "Synchro Spam",
-          "tagline": "The classic Synchron / Stardust Synchro combo engine. Junk Converter turns any Tuner into Junk Synchron, and Satellite Warrior and Forbidden Droplet break boards going second.",
+          "tagline": "The classic Synchron / Stardust Synchro combo engine. Synchro Fellowship and Starjunk Synchron reach Junk Speeder, and eight Spell and Trap breakers clear boards going second.",
           "keyCards": [
             "Synchro Fellowship",
             "Tuning",
             "Ash Blossom & Joyous Spring",
             "Infinite Impermanence",
-            "Effect Veiler"
+            "Forbidden Droplet"
           ],
-          "updated": "2026-11-15"
+          "updated": "2026-12-07"
         },
         {
           "slug": "ignister",

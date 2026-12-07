@@ -13,11 +13,12 @@
   }
  ],
  "assessment": [
-  "December is a two-deck update. Scareclaw Kashtira and Horus Mitsurugi were rebuilt; the other 19 decks carry over from the November edition as they were.",
+  "December is a three-deck update. Scareclaw Kashtira, Horus Mitsurugi and Synchron were rebuilt; the other 18 decks carry over from the November edition as they were.",
   "Scareclaw went back to November's core: the full Kashtira package (Unicorn and Kashtira Birth), Effect Veiler, Droll & Lock Bird and three Ghost Ogre all stay. Visas Samsara, Mulcharmy Fuwalos and Scareclaw Straddle made way for Terraforming, Pressured Planet Wraitsoth and Harpie's Feather Duster, which lifts it to 21 one-card starters and a sixth board breaker. In the Extra Deck, Underworld Goddess of the Closed World replaces I:P Masquerena.",
-  "Horus Mitsurugi added a second Ame no Murakumo no Mitsurugi, a second Aramasa, Mitsurugi Great Purification and two Nibiru, the Primal Being, for Mitsurugi no Mikoto, Kusanagi, one each of Walls of the Imperial Tomb, Pre-Preparation of Rites, Ragged Records of Rites and Mitsurugi Prayers. Both Ghost Ogre stay. In the Extra Deck, the Numeron Dragon package (Draglubion, Numeron Dragon, Pain Gainer, The Seven Sins) made way for Number 90: Galaxy-Eyes Photon Lord, I:P Masquerena, Dyna Mondo and Underworld Goddess of the Closed World."
+  "Horus Mitsurugi added a second Ame no Murakumo no Mitsurugi, a second Aramasa, Mitsurugi Great Purification and two Nibiru, the Primal Being, for Mitsurugi no Mikoto, Kusanagi, one each of Walls of the Imperial Tomb, Pre-Preparation of Rites, Ragged Records of Rites and Mitsurugi Prayers. Both Ghost Ogre stay. In the Extra Deck, the Numeron Dragon package (Draglubion, Numeron Dragon, Pain Gainer, The Seven Sins) made way for Number 90: Galaxy-Eyes Photon Lord, I:P Masquerena, Dyna Mondo and Underworld Goddess of the Closed World.",
+  "Synchron dropped Junk Converter ×3, Effect Veiler ×3, Nibiru and Crossroad Sonic Chick for Starjunk Synchron, Bystial Magnamhut, Bystial Druiswurm, two Evenly Matched, a third Super Polymerization and Forbidden Droplet and a second Synchro Emergency. In the Extra Deck, Clear Wing Synchro Dragon, Four Heavenly Dragons, Bystial Dis Pater and Favorite HERO Flame Wingman replace Satellite Warrior, Stardust Dragon - Victim Sanctuary and T.G. Hyper Librarian."
  ],
- "rankNote": "Scareclaw adds a starter and a sixth board breaker without losing interaction (still 17 pieces), so the score holds at 7.94 and it stays #1. Horus Mitsurugi gains a second Ritual negate, two Nibiru and three more interaction cards, which lifts it from 6.89 to 7.37.",
+ "rankNote": "Scareclaw adds a starter and a sixth board breaker without losing interaction (still 17 pieces), so the score holds at 7.94 and it stays #1. Horus Mitsurugi gains a second Ritual negate, two Nibiru and three more interaction cards, which lifts it from 6.89 to 7.37. Synchron goes from five board breakers to eight and from 15 to 17 interaction pieces while keeping its 15 starters, which lifts it from 6.39 to 6.85 and off the bottom of the ranking.",
  "watch": "What to watch: Harpie's Feather Duster gives Scareclaw a sixth board breaker, so it now holds one in 65.0% of 6-card going-second hands (up from 57.7%), and Terraforming takes its brick rate from 2.0% to 1.7%.",
  "decks": [
   {
@@ -158,6 +159,94 @@
     "ideal5": 77.9,
     "int6": 84.5,
     "breaker6": 0.0
+   }
+  },
+  {
+   "slug": "synchron",
+   "summary": "Starjunk Synchron, two Bystials, two Evenly Matched, a third Super Polymerization and Forbidden Droplet and a second Synchro Emergency are in; Junk Converter ×3, Effect Veiler ×3, Nibiru and Crossroad Sonic Chick are out. Board breakers go from 5 to 8. The Extra Deck swaps Satellite Warrior, Victim Sanctuary and T.G. Hyper Librarian for Clear Wing FHD, Bystial Dis Pater and Favorite HERO Flame Wingman.",
+   "in": [
+    [
+     "Starjunk Synchron",
+     1
+    ],
+    [
+     "Bystial Magnamhut",
+     1
+    ],
+    [
+     "Bystial Druiswurm",
+     1
+    ],
+    [
+     "Evenly Matched",
+     2
+    ],
+    [
+     "Super Polymerization",
+     1
+    ],
+    [
+     "Forbidden Droplet",
+     1
+    ],
+    [
+     "Synchro Emergency",
+     1
+    ],
+    [
+     "Clear Wing Synchro Dragon, Four Heavenly Dragons",
+     1
+    ],
+    [
+     "Bystial Dis Pater",
+     1
+    ],
+    [
+     "Favorite HERO Flame Wingman",
+     1
+    ]
+   ],
+   "out": [
+    [
+     "Junk Converter",
+     3
+    ],
+    [
+     "Effect Veiler",
+     3
+    ],
+    [
+     "Nibiru, the Primal Being",
+     1
+    ],
+    [
+     "Crossroad Sonic Chick",
+     1
+    ],
+    [
+     "Satellite Warrior",
+     1
+    ],
+    [
+     "Stardust Dragon - Victim Sanctuary",
+     1
+    ],
+    [
+     "T.G. Hyper Librarian",
+     1
+    ]
+   ],
+   "oldRank": 21,
+   "oldOverall": 6.39,
+   "oldOdds": {
+    "S": 15,
+    "I": 15,
+    "B": 5,
+    "brick5": 2.5,
+    "starter5": 91.9,
+    "ideal5": 89.4,
+    "int6": 95.4,
+    "breaker6": 57.7
    }
   }
  ]

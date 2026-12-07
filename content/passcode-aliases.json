@@ -258,5 +258,13 @@
   "69540484": {
     "name": "Kashtira Birth",
     "type": "Continuous Spell"
+  },
+  "13021682": {
+    "name": "Starjunk Synchron",
+    "type": "Tuner"
+  },
+  "54603525": {
+    "name": "Clear Wing Synchro Dragon, Four Heavenly Dragons",
+    "type": "Synchro"
   }
 }

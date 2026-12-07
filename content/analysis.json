@@ -29,8 +29,8 @@
     "ignister",
     "primite-blue-eyes",
     "earthbound-resonator",
-    "lunalight",
-    "synchron"
+    "synchron",
+    "lunalight"
   ],
   "decks": {
     "scareclaw-kashtira": {
@@ -1114,27 +1114,27 @@
     },
     "synchron": {
       "cons": 7.5,
-      "ceil": 7.0,
-      "floor": 6.0,
+      "ceil": 7.5,
+      "floor": 6.5,
       "g1": 6.5,
-      "g2": 6.5,
-      "res": 6.0,
-      "int": 8.0,
+      "g2": 8.0,
+      "res": 6.5,
+      "int": 9.0,
       "meta": 3.5,
       "diff": 7,
-      "overall": 6.39,
-      "rank": 21,
-      "tier": "C",
-      "verdict": "A Synchron toolbox. It's flexible and consistent, but its ceiling is low and many of its effects lock it into Synchros.",
-      "edge": "15 starters plus three Junk Converter that turn any Tuner into Junk Synchron, and now five going-second breakers with two Forbidden Droplet.",
-      "risk": "Junk Converter needs a second card (a Tuner) to start, and the Synchro-only locks still keep Super Polymerization for another turn.",
+      "overall": 6.85,
+      "rank": 20,
+      "tier": "B",
+      "verdict": "A Synchron toolbox with a heavy going-second package: Junk Speeder lines going first, eight Spell and Trap breakers going second.",
+      "edge": "15 one-card starters (91.9% to open one), 17 interaction pieces and 8 board breakers (76.4% to see one in 6 cards), with Clear Wing FHD, PEP and Chengying adding removal from the Extra Deck.",
+      "risk": "Evenly Matched and the Bystials do little going first, Ash Blossom on Fellowship or Junk Speeder still cuts the turn, and the Synchro-only locks keep Super Polymerization for the start of a turn.",
       "nat": [
         "Unlikely to top cut",
-        "Its end boards are too small for current Tier 1 decks."
+        "Its going-second game is real now, but its end boards are still small for current Tier 1 decks."
       ],
       "reg": [
         "Top 64 possible",
-        "Consistency wins rounds against weaker decks."
+        "Consistency and eight breakers win rounds against weaker decks."
       ],
       "loc": [
         "Top 8 regular",
@@ -1156,19 +1156,19 @@
           "Scrap Synchron",
           "Junk Meister",
           "Synchro Emergency",
-          "Junk Converter",
-          "Crossroad Sonic Chick"
+          "Starjunk Synchron"
         ],
         "interaction": [
           "Ash Blossom & Joyous Spring",
-          "Effect Veiler",
           "Super Polymerization",
           "Infinite Impermanence",
           "Ghost Ogre & Snow Rabbit",
-          "Nibiru, the Primal Being",
-          "Forbidden Droplet"
+          "Forbidden Droplet",
+          "Evenly Matched",
+          "Bystial Magnamhut",
+          "Bystial Druiswurm"
         ],
-        "breakerCount": 5
+        "breakerCount": 8
       }
     },
     "lunalight": {
@@ -1182,7 +1182,7 @@
       "meta": 3.8,
       "diff": 7,
       "overall": 6.79,
-      "rank": 20,
+      "rank": 21,
       "tier": "B",
       "verdict": "The Lunalight Fusion engine at full ratios, going straight to Liger Dancer through Kaleido Chick, now with a real going-second package.",
       "edge": "14 one-card starters plus Pot of Prosperity, Serenade Dance lines with no Extra Deck lock, and up to three Liger Dancers that wipe every Special Summoned monster.",
