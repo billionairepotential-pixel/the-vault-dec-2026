@@ -15,9 +15,9 @@
  "assessment": [
   "December is a two-deck update. Scareclaw Kashtira and Horus Mitsurugi were rebuilt; the other 19 decks carry over from the November edition as they were.",
   "Scareclaw went back to November's core: the full Kashtira package (Unicorn and Kashtira Birth), Effect Veiler, Droll & Lock Bird and three Ghost Ogre all stay. Visas Samsara, Mulcharmy Fuwalos and Scareclaw Straddle made way for Terraforming, Pressured Planet Wraitsoth and Harpie's Feather Duster, which lifts it to 21 one-card starters and a sixth board breaker. In the Extra Deck, Underworld Goddess of the Closed World replaces I:P Masquerena.",
-  "Horus Mitsurugi added a second Ame no Murakumo no Mitsurugi, a second Aramasa, Mitsurugi Great Purification and Nibiru, the Primal Being, for both Ghost Ogre, one Walls of the Imperial Tomb and one Pre-Preparation of Rites. In the Extra Deck, the Numeron Dragon package (Draglubion, Numeron Dragon, Pain Gainer, The Seven Sins) made way for Number 90: Galaxy-Eyes Photon Lord, I:P Masquerena, Dyna Mondo and Underworld Goddess of the Closed World."
+  "Horus Mitsurugi added a second Ame no Murakumo no Mitsurugi, a second Aramasa, Mitsurugi Great Purification and two Nibiru, the Primal Being, for Mitsurugi no Mikoto, Kusanagi, one each of Walls of the Imperial Tomb, Pre-Preparation of Rites, Ragged Records of Rites and Mitsurugi Prayers. Both Ghost Ogre stay. In the Extra Deck, the Numeron Dragon package (Draglubion, Numeron Dragon, Pain Gainer, The Seven Sins) made way for Number 90: Galaxy-Eyes Photon Lord, I:P Masquerena, Dyna Mondo and Underworld Goddess of the Closed World."
  ],
- "rankNote": "Scareclaw adds a starter and a sixth board breaker without losing interaction (still 17 pieces), so the score holds at 7.94 and it stays #1. Horus Mitsurugi gains a second Ritual negate and its first board breaker, which lifts it from 6.89 to 7.24 and into Tier 2.",
+ "rankNote": "Scareclaw adds a starter and a sixth board breaker without losing interaction (still 17 pieces), so the score holds at 7.94 and it stays #1. Horus Mitsurugi gains a second Ritual negate, two Nibiru and three more interaction cards, which lifts it from 6.89 to 7.37.",
  "watch": "What to watch: Harpie's Feather Duster gives Scareclaw a sixth board breaker, so it now holds one in 65.0% of 6-card going-second hands (up from 57.7%), and Terraforming takes its brick rate from 2.0% to 1.7%.",
  "decks": [
   {
@@ -74,7 +74,7 @@
   },
   {
    "slug": "horus-mitsurugi",
-   "summary": "A second Murakumo, a second Aramasa, Mitsurugi Great Purification and Nibiru are in; both Ghost Ogre, one Walls and one Pre-Preparation of Rites are out. The Extra Deck swaps the Numeron Dragon package for Photon Lord, I:P Masquerena, Dyna Mondo and Underworld Goddess.",
+   "summary": "A second Murakumo, a second Aramasa, Mitsurugi Great Purification and two Nibiru are in; Kusanagi and one each of Walls, Pre-Preparation of Rites, Ragged Records and Mitsurugi Prayers are out, and both Ghost Ogre stay. Interaction goes from 10 to 13 cards. The Extra Deck swaps the Numeron Dragon package for Photon Lord, I:P Masquerena, Dyna Mondo and Underworld Goddess.",
    "in": [
     [
      "Ame no Murakumo no Mitsurugi",
@@ -90,7 +90,7 @@
     ],
     [
      "Nibiru, the Primal Being",
-     1
+     2
     ],
     [
      "Number 90: Galaxy-Eyes Photon Lord",
@@ -111,8 +111,8 @@
    ],
    "out": [
     [
-     "Ghost Ogre & Snow Rabbit",
-     2
+     "Mitsurugi no Mikoto, Kusanagi",
+     1
     ],
     [
      "Walls of the Imperial Tomb",
@@ -120,6 +120,14 @@
     ],
     [
      "Pre-Preparation of Rites",
+     1
+    ],
+    [
+     "Ragged Records of Rites",
+     1
+    ],
+    [
+     "Mitsurugi Prayers",
      1
     ],
     [

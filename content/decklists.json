@@ -222,11 +222,6 @@
     "t": "Effect"
    },
    {
-    "q": 1,
-    "n": "Mitsurugi no Mikoto, Kusanagi",
-    "t": "Effect"
-   },
-   {
     "q": 3,
     "n": "Ash Blossom & Joyous Spring",
     "t": "Tuner"
@@ -262,9 +257,14 @@
     "t": "Tuner"
    },
    {
-    "q": 1,
+    "q": 2,
     "n": "Nibiru, the Primal Being",
     "t": "Effect"
+   },
+   {
+    "q": 2,
+    "n": "Ghost Ogre & Snow Rabbit",
+    "t": "Tuner"
    }
   ],
   "spells": [
@@ -279,7 +279,7 @@
     "t": "Continuous Spell"
    },
    {
-    "q": 2,
+    "q": 1,
     "n": "Ragged Records of Rites",
     "t": "Normal Spell"
    },
@@ -294,7 +294,7 @@
     "t": "Ritual Spell"
    },
    {
-    "q": 3,
+    "q": 2,
     "n": "Mitsurugi Prayers",
     "t": "Quick-Play Spell"
    },

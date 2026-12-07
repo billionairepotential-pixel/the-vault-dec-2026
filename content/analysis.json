@@ -20,8 +20,8 @@
     "radiant-typhoon",
     "dinomorphia-ryzeal",
     "gren-maju",
-    "swordsoul-tenyi",
     "horus-mitsurugi",
+    "swordsoul-tenyi",
     "runick-typhoon",
     "8-axis",
     "blackwing-angelechy",
@@ -518,20 +518,20 @@
       "ceil": 8.5,
       "floor": 6.5,
       "g1": 8.0,
-      "g2": 6.5,
-      "res": 8.0,
-      "int": 7.5,
+      "g2": 7.5,
+      "res": 7.5,
+      "int": 8.0,
       "meta": 5.5,
       "diff": 7,
-      "overall": 7.24,
-      "rank": 12,
+      "overall": 7.37,
+      "rank": 11,
       "tier": "B",
-      "verdict": "A grinding deck with three engines: GY recursion, Ritual board wipes, and a Fiendsmith line, now with two Murakumo and Great Purification for a layered going-first board.",
-      "edge": "Two Ritual negates on top of Desirae (Murakumo plus Great Purification), 14 one-card starters (90.0% to open one, 0.5% brick rate), Nibiru back as a board breaker, and a 10,600-damage line going second.",
-      "risk": "Losing Habakiri on Oct 19 caps the Mitsurugi half, Droll & Lock Bird stops nearly every search, and Murakumo's negate is soft: the opponent can discard a card to keep their effect.",
+      "verdict": "A grinding deck with three engines: GY recursion, Ritual board wipes, and a Fiendsmith line, now backed by 13 hand traps including two Nibiru and two Ghost Ogre.",
+      "edge": "Two Ritual negates on top of Desirae (Murakumo plus Great Purification), 13 interaction cards (two or more in 64.9% of going-second hands), two Nibiru as board breakers, and a 10,600-damage line going second.",
+      "risk": "Losing Habakiri on Oct 19 caps the Mitsurugi half, Droll & Lock Bird stops nearly every search, and with Kusanagi, a Prayers and a Ragged Records cut it has fewer ways into the Ritual Monsters (87.7% to open a one-card starter).",
       "nat": [
         "Unlikely to top cut",
-        "Mitsurugi lost Habakiri on the Oct 19 list and now sits around Tier 3–4 in the TCG; the extra negates make this build sturdier, not a top-cut favorite."
+        "Mitsurugi lost Habakiri on the Oct 19 list and now sits around Tier 3–4 in the TCG; the extra hand traps make this build sturdier, not a top-cut favorite."
       ],
       "reg": [
         "Top 32 possible",
@@ -557,7 +557,6 @@
           "Futsu no Mitama no Mitsurugi",
           "Mitsurugi no Mikoto, Aramasa",
           "Mitsurugi no Mikoto, Saji",
-          "Mitsurugi no Mikoto, Kusanagi",
           "Mitsurugi Mirror",
           "Mitsurugi Ritual",
           "Mitsurugi Prayers",
@@ -570,9 +569,10 @@
           "Infinite Impermanence",
           "Effect Veiler",
           "Nibiru, the Primal Being",
+          "Ghost Ogre & Snow Rabbit",
           "Mitsurugi Great Purification"
         ],
-        "breakerCount": 1
+        "breakerCount": 2
       }
     },
     "earthbound-resonator": {
@@ -764,7 +764,7 @@
       "meta": 4.5,
       "diff": 6,
       "overall": 7.29,
-      "rank": 11,
+      "rank": 12,
       "tier": "B",
       "verdict": "A grinding control deck with deep interaction (tied for third-most), now with 11 one-card starters thanks to its Adventurer engine.",
       "edge": "Floor 8.0, with 17 interaction pieces and 2 Evenly Matched, and 82.0% to open a starter. It wins long games.",
@@ -1288,5 +1288,5 @@
       }
     }
   },
-  "asOf": "2026-12-06"
+  "asOf": "2026-12-07"
 }
