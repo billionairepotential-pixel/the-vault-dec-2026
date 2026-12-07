@@ -13,13 +13,14 @@
   }
  ],
  "assessment": [
-  "December is a three-deck update. Scareclaw Kashtira, Horus Mitsurugi and Synchron were rebuilt; the other 18 decks carry over from the November edition as they were.",
+  "December is a five-deck update. Scareclaw Kashtira, Horus Mitsurugi, Synchron, Branded Dracotail and Dinomorphia Ryzeal were rebuilt; the other 16 decks carry over from the November edition as they were.",
   "Scareclaw went back to November's core: the full Kashtira package (Unicorn and Kashtira Birth), Effect Veiler, Droll & Lock Bird and three Ghost Ogre all stay. Visas Samsara, Mulcharmy Fuwalos and Scareclaw Straddle made way for Terraforming, Pressured Planet Wraitsoth and Harpie's Feather Duster, which lifts it to 21 one-card starters and a sixth board breaker. In the Extra Deck, Starving Venom Fusion Dragon, Four Heavenly Dragons replaces I:P Masquerena, turning Super Polymerization into a two-removal play.",
   "Horus Mitsurugi added a second Ame no Murakumo no Mitsurugi, a second Aramasa, Mitsurugi Great Purification and two Nibiru, the Primal Being, for Mitsurugi no Mikoto, Kusanagi, one each of Walls of the Imperial Tomb, Pre-Preparation of Rites, Ragged Records of Rites and Mitsurugi Prayers. Both Ghost Ogre stay. In the Extra Deck, the Numeron Dragon package (Draglubion, Numeron Dragon, Pain Gainer, The Seven Sins) made way for Number 90: Galaxy-Eyes Photon Lord, I:P Masquerena, Dyna Mondo and Underworld Goddess of the Closed World.",
-  "Synchron dropped Junk Converter ×3, Effect Veiler ×3, Nibiru and Crossroad Sonic Chick for Starjunk Synchron, Bystial Magnamhut, Bystial Druiswurm, two Evenly Matched, a third Super Polymerization and Forbidden Droplet and a second Synchro Emergency. In the Extra Deck, Clear Wing Synchro Dragon, Four Heavenly Dragons, Bystial Dis Pater and Favorite HERO Flame Wingman replace Satellite Warrior, Stardust Dragon - Victim Sanctuary and T.G. Hyper Librarian."
+  "Synchron dropped Junk Converter ×3, Effect Veiler ×3, Nibiru and Crossroad Sonic Chick for Starjunk Synchron, Bystial Magnamhut, Bystial Druiswurm, two Evenly Matched, a third Super Polymerization and Forbidden Droplet and a second Synchro Emergency. In the Extra Deck, Clear Wing Synchro Dragon, Four Heavenly Dragons, Bystial Dis Pater and Favorite HERO Flame Wingman replace Satellite Warrior, Stardust Dragon - Victim Sanctuary and T.G. Hyper Librarian.",
+  "Branded Dracotail swaps Droll & Lock Bird and both Mulcharmy Purulia for three Infinite Impermanence, so its interaction now works going first as well. Dinomorphia Ryzeal cuts Droll & Lock Bird and Ghost Belle for two Super Polymerization; in the Extra Deck, a Rexterm, a Kentregina, Psychic End Punisher and Dharc make way for Garura, Starving Venom, Mudragon and Favorite HERO Flame Wingman."
  ],
- "rankNote": "Scareclaw adds a starter and a sixth board breaker without losing interaction (still 17 pieces), and Four Heavenly Dragons lets Super Polymerization remove two monsters and work going first, which lifts it from 7.94 to 8.01; it stays #1. Horus Mitsurugi gains a second Ritual negate, two Nibiru and three more interaction cards, which lifts it from 6.89 to 7.37. Synchron goes from five board breakers to eight and from 15 to 17 interaction pieces while keeping its 15 starters, which lifts it from 6.39 to 6.85 and off the bottom of the ranking.",
- "watch": "What to watch: Harpie's Feather Duster gives Scareclaw a sixth board breaker, so it now holds one in 65.0% of 6-card going-second hands (up from 57.7%), and Terraforming takes its brick rate from 2.0% to 1.7%.",
+ "rankNote": "Scareclaw adds a starter and a sixth board breaker without losing interaction (still 17 pieces), and Four Heavenly Dragons lets Super Polymerization remove two monsters and work going first, which lifts it from 7.94 to 8.01. Horus Mitsurugi gains a second Ritual negate, two Nibiru and three more interaction cards, which lifts it from 6.89 to 7.37. Synchron goes from five board breakers to eight and from 15 to 17 interaction pieces while keeping its 15 starters, which lifts it from 6.39 to 6.85 and off the bottom of the ranking. Branded Dracotail's three Infinite Impermanence raise its going-first and interaction scores, lifting it from 7.91 to 8.08 and to #1. Dinomorphia Ryzeal goes from one board breaker to three, lifting it from 7.52 to 7.69 (#9 to #5).",
+ "watch": "What to watch: Harpie's Feather Duster gives Scareclaw a sixth board breaker, so it now holds one in 65.0% of 6-card going-second hands (up from 57.7%), and Terraforming takes its brick rate from 2.0% to 1.7%. Dinomorphia Ryzeal now sees a board breaker in 39.4% of 6-card hands, up from 15.0%.",
  "decks": [
   {
    "slug": "scareclaw-kashtira",
@@ -247,6 +248,102 @@
     "ideal5": 89.4,
     "int6": 95.4,
     "breaker6": 57.7
+   }
+  },
+  {
+   "slug": "branded-dracotail",
+   "summary": "Three Infinite Impermanence replace Droll & Lock Bird and both Mulcharmy Purulia; the Extra Deck is unchanged.",
+   "in": [
+    [
+     "Infinite Impermanence",
+     3
+    ]
+   ],
+   "out": [
+    [
+     "Droll & Lock Bird",
+     1
+    ],
+    [
+     "Mulcharmy Purulia",
+     2
+    ]
+   ],
+   "oldRank": 2,
+   "oldOverall": 7.91,
+   "oldOdds": {
+    "S": 18,
+    "I": 14,
+    "B": 3,
+    "brick5": 1.5,
+    "starter5": 96.0,
+    "ideal5": 88.5,
+    "int6": 94.0,
+    "breaker6": 39.4
+   }
+  },
+  {
+   "slug": "dinomorphia-ryzeal",
+   "summary": "Two Super Polymerization replace Droll & Lock Bird and Ghost Belle. The Extra Deck drops a Rexterm, a Kentregina, Psychic End Punisher and Dharc for Garura, Starving Venom, Mudragon and Favorite HERO Flame Wingman. Board breakers go from 1 to 3.",
+   "in": [
+    [
+     "Super Polymerization",
+     2
+    ],
+    [
+     "Garura, Wings of Resonant Life",
+     1
+    ],
+    [
+     "Starving Venom Fusion Dragon",
+     1
+    ],
+    [
+     "Mudragon of the Swamp",
+     1
+    ],
+    [
+     "Favorite HERO Flame Wingman",
+     1
+    ]
+   ],
+   "out": [
+    [
+     "Droll & Lock Bird",
+     1
+    ],
+    [
+     "Ghost Belle & Haunted Mansion",
+     1
+    ],
+    [
+     "Dinomorphia Rexterm",
+     1
+    ],
+    [
+     "Dinomorphia Kentregina",
+     1
+    ],
+    [
+     "Psychic End Punisher",
+     1
+    ],
+    [
+     "Dharc the Dark Charmer, Gloomy",
+     1
+    ]
+   ],
+   "oldRank": 9,
+   "oldOverall": 7.52,
+   "oldOdds": {
+    "S": 17,
+    "I": 20,
+    "B": 1,
+    "brick5": 2.1,
+    "starter5": 94.9,
+    "ideal5": 95.5,
+    "int6": 99.0,
+    "breaker6": 15.0
    }
   }
  ]
