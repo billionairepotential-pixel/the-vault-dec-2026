@@ -599,7 +599,8 @@
   .ps-decks li button:hover, .ps-also button:hover{color:var(--gold-bright);text-decoration-color:var(--gold);}
   .ps-decks small{font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--parchment-faint);margin-left:8px;}
   .ps-decks p{font-size:0.8rem;color:var(--parchment-dim);line-height:1.5;margin-top:3px;}
-  .ps-also{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding-top:8px;border-top:1px solid var(--line);}
+  .ps-also{display:flex;flex-direction:column;gap:2px;padding-top:8px;border-top:1px solid var(--line);}
+  .ps-also .ps-decks li:first-child{border-top:0;}
   .ps-also .lbl{font-family:var(--font-mono);font-size:0.58rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--parchment-faint);}
   .ps-also button{font-size:0.82rem;color:var(--parchment-dim);}
   @media (max-width:640px){.ps-strip{flex-wrap:wrap;}.ps-seg{flex-basis:30%;}}
@@ -1925,7 +1926,7 @@ function asset(path){
       PS.styles.forEach(function(s){ main[s.id] = []; also[s.id] = []; });
       COLLECTIONS.forEach(function(c){ c.decks.forEach(function(d){
         var a = PS.decks[d.slug]; if (!a) return;
-        main[a.style].push({slug: d.slug, why: a.why}); if (a.also) also[a.also].push(d.slug);
+        main[a.style].push({slug: d.slug, why: a.why}); if (a.also) also[a.also].push({slug: d.slug, why: a.alsoWhy || ""});
       }); });
       var strip = el("div", {class: "ps-strip", role: "img", "aria-label": PS.styles.filter(function(s){ return main[s.id].length; }).map(function(s){ return s.name + ": " + main[s.id].length; }).join(", ")});
       PS.styles.forEach(function(s, i){
@@ -1938,9 +1939,11 @@ function asset(path){
       sp.appendChild(strip);
       var pg = el("div", {class: "ps-grid"});
       PS.styles.forEach(function(s, i){
-        var n = main[s.id].length, card = el("article", {class: "ps-card" + (n ? "" : " zero"), id: "ps-" + s.id, "data-i": String(i)});
+        var n = main[s.id].length, na = also[s.id].length;
+        var card = el("article", {class: "ps-card" + (n || na ? "" : " zero"), id: "ps-" + s.id, "data-i": String(i)});
+        var cnt = n ? pl(n, "deck") + (na ? " + " + na + " secondary" : "") : na ? na + " secondary" : "None yet";
         card.appendChild(el("div", {class: "ps-head"}, [text("span", "ps-no", String(i + 1).padStart(2, "0")), text("h4", null, s.name),
-          text("span", "ps-count", n ? pl(n, "deck") : "None yet")]));
+          text("span", "ps-count", cnt)]));
         card.appendChild(text("p", "ps-def", s.def));
         if (n){
           var ul = el("ul", {class: "ps-decks"});
@@ -1949,9 +1952,14 @@ function asset(path){
           });
           card.appendChild(ul);
         } else card.appendChild(text("p", "ps-empty", "No deck in the collection plays this way" + (also[s.id].length ? " as its main plan." : " yet.")));
-        if (also[s.id].length){
-          var al = el("div", {class: "ps-also"}); al.appendChild(text("span", "lbl", "Also leans this way"));
-          also[s.id].forEach(function(sl){ al.appendChild(deckBtn(sl)); });
+        if (na){
+          var al = el("div", {class: "ps-also"}); al.appendChild(text("span", "lbl", "Secondary playstyle"));
+          var aul = el("ul", {class: "ps-decks"});
+          also[s.id].forEach(function(x){
+            aul.appendChild(el("li", null, [deckBtn(x.slug), text("small", null, "Main: " + PS.styles.filter(function(z){ return z.id === PS.decks[x.slug].style; })[0].name),
+              text("p", null, x.why)]));
+          });
+          al.appendChild(aul);
           card.appendChild(al);
         }
         pg.appendChild(card);
