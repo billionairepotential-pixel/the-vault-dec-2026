@@ -3383,6 +3383,11 @@
     "q": 1,
     "n": "Ghost Mourner & Moonlit Chill",
     "t": "Tuner"
+   },
+   {
+    "q": 3,
+    "n": "Ash Blossom & Joyous Spring",
+    "t": "Tuner"
    }
   ],
   "spells": [
@@ -3414,16 +3419,6 @@
    {
     "q": 1,
     "n": "Spright Smashers",
-    "t": "Quick-Play Spell"
-   },
-   {
-    "q": 2,
-    "n": "Gordian Slicer",
-    "t": "Normal Spell"
-   },
-   {
-    "q": 1,
-    "n": "Enemy Controller",
     "t": "Quick-Play Spell"
    }
   ],
@@ -3748,6 +3743,11 @@
     "q": 3,
     "n": "Effect Veiler",
     "t": "Tuner"
+   },
+   {
+    "q": 3,
+    "n": "Ash Blossom & Joyous Spring",
+    "t": "Tuner"
    }
   ],
   "spells": [
@@ -3782,7 +3782,7 @@
     "t": "Normal Spell"
    },
    {
-    "q": 2,
+    "q": 1,
     "n": "Raigeki",
     "t": "Normal Spell"
    },
@@ -3792,13 +3792,7 @@
     "t": "Normal Spell"
    }
   ],
-  "traps": [
-   {
-    "q": 2,
-    "n": "Evenly Matched",
-    "t": "Normal Trap"
-   }
-  ],
+  "traps": [],
   "extra": [
    {
     "q": 1,

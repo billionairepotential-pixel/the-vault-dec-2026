@@ -302,15 +302,15 @@
         {
           "slug": "spright",
           "name": "Spright Dogmatika",
-          "tagline": "The Spright Level / Rank / Link 2 engine paired with the Dogmatika Extra-Deck-send package, running the heaviest going-second suite in the collection: Gordian Slicer, Evenly Matched and three Nibiru.",
+          "tagline": "The Spright Level / Rank / Link 2 engine paired with the Dogmatika Extra-Deck-send package, with twenty-one interaction pieces: Ash Blossom, Evenly Matched and three Nibiru.",
           "keyCards": [
             "Spright Starter",
             "Spright Blue",
-            "Effect Veiler",
+            "Ash Blossom & Joyous Spring",
             "Infinite Impermanence",
             "Evenly Matched"
           ],
-          "updated": "2026-11-17"
+          "updated": "2026-12-07"
         },
         {
           "slug": "gren-maju",
@@ -336,7 +336,7 @@
             "Gizmek Orochi, the Serpentron Sky Slasher",
             "Imsety, Glory of Horus"
           ],
-          "updated": "2026-11-27"
+          "updated": "2026-12-07"
         }
       ]
     }
