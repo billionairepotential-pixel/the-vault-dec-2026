@@ -31,15 +31,16 @@ Every build re-scores every deck the same way, so a list change is scored like t
 
 1. **Hand test.** The build works out, exactly over every possible hand, how often the deck:
    - builds its full board going first against an opponent holding a normal number of hand traps (12 in 40 cards), and plays through at least one;
-   - opens a strong going-second hand: a play, a board breaker and two or more interaction cards.
+   - opens a strong going-second hand: a play, a board breaker and two or more interaction cards;
+   - opens a play plus interaction: one or two cards that work going first, and two or more going second.
 
    It uses each deck's role lists in `content/analysis.json` (starters, engine pieces, interaction and **breakers**, now named card by card). Cards that do nothing going first are listed in `DEAD_GOING_FIRST` in `build/build.py`.
-2. **Going first and going second** blend your written rating 50/50 with the hand test, on a fixed scale (full board through hand traps: 50% = 5.5, 100% = 9.5; strong going-second hand: 20% = 5.5, 75% = 9.5). Write your own judgment in `g1` and `g2`; the page shows the written rating, the hand-test rating and the blend.
+2. **Going first, going second and interaction** blend your written rating 50/50 with the hand test, on fixed scales (full board through hand traps: 50% = 5.5, 100% = 9.5; strong going-second hand: 20% = 5.5, 75% = 9.5; interaction: half going first, half going second, see `build/build.py`). Write your own judgment in `g1` and `g2`. Write `int` for **board and engine interaction only**: what the deck's standard going-first end board can do on the opponent's turn (on-field negates, Quick Effects, Set cards, locks; 9.0 = three or more interruptions or a full lock, 8.0 = two strong ones, 6.5 = one or only soft disruption). Hand traps belong to the hand test, not this rating. The page shows the written rating, the hand-test rating and the blend.
 3. **Same spread for every category.** Each rating is measured against fixed December 2026 reference values (`model.reference`), so a wide-ranging category like meta can't outweigh its weight, and one deck's score never shifts when another deck changes.
-4. **Weights:** consistency 18%, going first 17%, going second 17%, ceiling 12%, floor 12%, resilience 10%, interaction 8%, meta fit 6%. **Turn versatility** (the weaker of going first and going second) makes up 10% of the score, so a deck can't hide one bad side of the coin flip.
+4. **Weights:** going first 17%, going second 17%, consistency 14%, ceiling 12%, floor 12%, interaction 12%, resilience 10%, meta fit 6%. **Turn versatility** (the weaker of going first and going second) makes up 10% of the score, so a deck can't hide one bad side of the coin flip.
 5. The result is shown on the same scale as before, and the letter tier (A 7.70+, B+ 7.50+, B 6.60+, C below) follows from it.
 
-**When you update a deck:** sort any new card into the role lists (the build lists cards that aren't sorted), add it to `breakers` if it breaks boards, and review the deck's written ratings. If your written going-first or going-second rating is 1.5 or more away from the hand test, the build flags it. Change the rating, or keep it and give the reason under `"anchorNotes": {"g2": "..."}` for that deck; the reason is shown on the page and the flag stops.
+**When you update a deck:** sort any new card into the role lists (the build lists cards that aren't sorted), add it to `breakers` if it breaks boards, and review the deck's written ratings. If your written going-first or going-second rating is 1.5 or more away from the hand test, the build flags it. Change the rating, or keep it and give the reason under `"anchorNotes": {"g2": "..."}` (or `g1`) for that deck; the reason is shown on the page and the flag stops.
 
 To change the weights, versatility share or reference values, edit `model` at the top of `content/analysis.json`. Leave `model.reference` alone unless you mean to re-base every score.
 

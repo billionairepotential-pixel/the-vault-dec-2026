@@ -751,6 +751,7 @@
   @media (max-width:760px){.counted .cols{grid-template-columns:1fr;}}
   .counted h5{font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin:0 0 6px;font-weight:500;}
   .counted ul{margin:0;padding-left:1em;font-size:0.78rem;color:var(--parchment-dim);line-height:1.6;}
+  .an-sub{font-family:var(--font-mono);font-size:0.66rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold);margin:22px 0 8px;font-weight:500;}
   .method{color:var(--parchment-dim);font-size:0.9rem;line-height:1.7;max-width:76ch;}
   .method p{margin-top:10px;}
   .method strong{color:var(--parchment);}
@@ -1450,7 +1451,7 @@ function asset(path){
       "1st": "Going first: how strong a board it builds when it wins the die roll. Half the written rating, half the hand test (how often it builds its full board through the opponent's hand traps).",
       "2nd": "Going second: how well it breaks an opponent's established board. Half the written rating, half the hand test (how often it opens a strong going-second hand).",
       "Resil.": "Resilience: how well a play survives a single hand trap or negation.",
-      "Inter.": "Interaction: how much disruption it can hold up during the opponent's turn.",
+      "Inter.": "Interaction: how much disruption it can hold up during the opponent's turn. Half the written rating for board and engine interaction (what its end board does on their turn), half the hand test for interaction in hand.",
       "Meta": "Meta fit: how well it lines up against the decks winning in the current TCG format.",
       "Brick %": "Chance a 5-card opening hand has no playable line (no starter and fewer than two engine pieces). Lower is better.",
       "Starter %": "Chance a 5-card opening hand holds at least one card that starts the main combo by itself.",
@@ -1620,14 +1621,69 @@ function asset(path){
     so.appendChild(ins);
     mount.appendChild(so);
 
-    /* 2c. hand test: written turn ratings next to the hand test (exact, from each decklist) */
+    /* 2c. hand test: written ratings next to the hand test (exact, from each decklist) */
     var sh = el("section", {class: "an-section", id: "an-handtest"});
     sh.appendChild(text("h3", null, "Hand test"));
-    sh.appendChild(text("p", "sub", "Going first and going second each blend the written rating 50/50 with a hand-test rating worked out exactly from the decklist, so a list change moves them automatically. Going first asks how often a 5-card hand builds its full board against an opponent holding 12 hand traps in 40 cards. Going second asks how often a 6-card hand has a play, a board breaker and two or more interaction cards. Versatility is the weaker of the two and counts for 10% of the overall score. Gold marks the best value in a column and red the weakest. Click a column to sort."));
+    sh.appendChild(text("p", "sub", "Going first, going second and interaction each blend the written rating 50/50 with a hand-test rating worked out exactly from the decklist, so a list change moves them automatically. Versatility is the weaker of going first and going second and counts for 10% of the overall score. Gold marks the best value in a column and red the weakest. Click a column to sort."));
     function D_(s){ return A.decks[s]; }
-    var hcols = [
-      ["#", function(s){ return D_(s).rank; }, 0], ["Deck", null, 0],
-      ["Overall", function(s){ return D_(s).overall; }, 2],
+    function statTable(cols, desc){
+      var wrap = el("div", {class: "table-wrap"}), table = el("table", {class: "stats stats-hand"});
+      var thead = el("thead"), hr = el("tr");
+      cols.forEach(function(c, i){
+        var th = el("th", {scope: "col"});
+        if (c[1]){ var b = el("button", {type: "button", "data-col": String(i), title: desc[c[0]]}); b.textContent = c[0]; th.appendChild(b); }
+        else { th.textContent = c[0]; th.title = desc[c[0]]; }
+        hr.appendChild(th);
+      });
+      thead.appendChild(hr); table.appendChild(thead);
+      var tbody = el("tbody"); table.appendChild(tbody);
+      var ext = cols.map(function(c, i){
+        if (!c[1] || i < 3) return null;
+        var vals = A.rank.map(c[1]); return {best: Math.max.apply(null, vals), worst: Math.min.apply(null, vals)};
+      });
+      function fill(order){
+        tbody.innerHTML = "";
+        order.forEach(function(s){
+          var tr = el("tr");
+          cols.forEach(function(c, i){
+            var td = el("td", i === 2 ? {class: "ov"} : i === 1 ? {class: "dk"} : {});
+            if (i === 1){ td.appendChild(deckBtn(s)); td.firstChild.className = "card-link"; }
+            else {
+              var v = c[1](s), sv = c[2] ? v.toFixed(c[2]) : String(v);
+              if (c[4]) sv += "%";
+              if (ext[i] && v === ext[i].best) td.innerHTML = '<span class="hi">' + sv + "</span>";
+              else if (ext[i] && v === ext[i].worst) td.innerHTML = '<span class="lo">' + sv + "</span>";
+              else td.textContent = sv;
+            }
+            tr.appendChild(td);
+          });
+          tbody.appendChild(tr);
+        });
+      }
+      fill(A.rank);
+      var st = {col: 0, dir: 1};
+      thead.addEventListener("click", function(e){
+        var b = e.target.closest("[data-col]"); if (!b) return;
+        var i = +b.getAttribute("data-col"), c = cols[i];
+        st.dir = (st.col === i) ? -st.dir : (i === 0 ? 1 : -1); st.col = i;
+        thead.querySelectorAll("th").forEach(function(th){ th.removeAttribute("aria-sort"); });
+        b.parentNode.setAttribute("aria-sort", st.dir > 0 ? "ascending" : "descending");
+        fill(A.rank.slice().sort(function(a, z){ return (c[1](a) - c[1](z)) * st.dir || A.decks[a].rank - A.decks[z].rank; }));
+      });
+      wrap.appendChild(table);
+      var key = el("dl", {class: "col-key"});
+      cols.forEach(function(c){
+        if (c[0] === "#" || c[0] === "Deck") return;
+        key.appendChild(el("div", null, [text("dt", null, c[0]), text("dd", null, desc[c[0]])]));
+      });
+      return [wrap, el("div", {class: "col-key-wrap"}, [text("h4", null, "What the columns mean"), key])];
+    }
+    var lead = [["#", function(s){ return D_(s).rank; }, 0], ["Deck", null, 0], ["Overall", function(s){ return D_(s).overall; }, 2]];
+    var leadDesc = {"#": "Final ranking position.", "Deck": "Deck name. Click it to open the decklist.", "Overall": "Overall score out of 10 (see Method)."};
+    function withLead(d){ var o = {}; Object.keys(leadDesc).forEach(function(k){ o[k] = leadDesc[k]; }); Object.keys(d).forEach(function(k){ o[k] = d[k]; }); return o; }
+
+    sh.appendChild(text("h4", "an-sub", "Going first and going second"));
+    statTable(lead.concat([
       ["Through 1 %", function(s){ return D_(s).odds.thru1; }, 1, false, true],
       ["Full board %", function(s){ return D_(s).odds.surv5; }, 1, false, true],
       ["1st written", function(s){ return D_(s).g1j; }, 1], ["1st test", function(s){ return D_(s).g1a; }, 1],
@@ -1636,10 +1692,7 @@ function asset(path){
       ["2nd written", function(s){ return D_(s).g2j; }, 1], ["2nd test", function(s){ return D_(s).g2a; }, 1],
       ["2nd", function(s){ return D_(s).g2; }, 2],
       ["Versatility", function(s){ return Math.min(D_(s).g1, D_(s).g2); }, 2]
-    ];
-    var HDESC = {
-      "#": "Final ranking position.", "Deck": "Deck name. Click it to open the decklist.",
-      "Overall": "Overall score out of 10 (see Method).",
+    ]), withLead({
       "Through 1 %": "Going first: chance a 5-card hand plays through at least one hand trap (one starter plus an engine piece, or better).",
       "Full board %": "Going first: chance a 5-card hand builds its full board against an opponent holding 12 hand traps in 40 cards.",
       "1st written": "The written going-first rating, from the deck's reference guide.",
@@ -1650,64 +1703,30 @@ function asset(path){
       "2nd test": "The going-second hand-test rating: Strong 2nd % on a fixed scale (20% = 5.5, 75% = 9.5).",
       "2nd": "The going-second rating used in the score: written and hand test, 50/50.",
       "Versatility": "The weaker of the two turn ratings used in the score. A deck can't hide one bad side of the coin flip."
-    };
-    var hwrap = el("div", {class: "table-wrap"}), htable = el("table", {class: "stats stats-hand"});
-    var hthead = el("thead"), hhr = el("tr");
-    hcols.forEach(function(c, i){
-      var th = el("th", {scope: "col"});
-      if (c[1]){ var b = el("button", {type: "button", "data-col": String(i), title: HDESC[c[0]]}); b.textContent = c[0]; th.appendChild(b); }
-      else { th.textContent = c[0]; th.title = HDESC[c[0]]; }
-      hhr.appendChild(th);
-    });
-    hthead.appendChild(hhr); htable.appendChild(hthead);
-    var htbody = el("tbody"); htable.appendChild(htbody);
-    var hext = hcols.map(function(c, i){
-      if (!c[1] || i < 3) return null;
-      var vals = A.rank.map(c[1]); return {best: Math.max.apply(null, vals), worst: Math.min.apply(null, vals)};
-    });
-    function hFill(order){
-      htbody.innerHTML = "";
-      order.forEach(function(s){
-        var tr = el("tr");
-        hcols.forEach(function(c, i){
-          var td = el("td", i === 2 ? {class: "ov"} : i === 1 ? {class: "dk"} : {});
-          if (i === 1){ td.appendChild(deckBtn(s)); td.firstChild.className = "card-link"; }
-          else {
-            var v = c[1](s), sv = c[2] ? v.toFixed(c[2]) : String(v);
-            if (c[4]) sv += "%";
-            if (hext[i] && v === hext[i].best) td.innerHTML = '<span class="hi">' + sv + "</span>";
-            else if (hext[i] && v === hext[i].worst) td.innerHTML = '<span class="lo">' + sv + "</span>";
-            else td.textContent = sv;
-          }
-          tr.appendChild(td);
-        });
-        htbody.appendChild(tr);
-      });
-    }
-    hFill(A.rank);
-    var hsort = {col: 0, dir: 1};
-    hthead.addEventListener("click", function(e){
-      var b = e.target.closest("[data-col]"); if (!b) return;
-      var i = +b.getAttribute("data-col"), c = hcols[i];
-      hsort.dir = (hsort.col === i) ? -hsort.dir : (i === 0 ? 1 : -1);
-      hsort.col = i;
-      hthead.querySelectorAll("th").forEach(function(th){ th.removeAttribute("aria-sort"); });
-      b.parentNode.setAttribute("aria-sort", hsort.dir > 0 ? "ascending" : "descending");
-      hFill(A.rank.slice().sort(function(a, z){ return (c[1](a) - c[1](z)) * hsort.dir || A.decks[a].rank - A.decks[z].rank; }));
-    });
-    hwrap.appendChild(htable); sh.appendChild(hwrap);
-    var hkey = el("dl", {class: "col-key"});
-    hcols.forEach(function(c){
-      if (c[0] === "#" || c[0] === "Deck") return;
-      hkey.appendChild(el("div", null, [text("dt", null, c[0]), text("dd", null, HDESC[c[0]])]));
-    });
-    sh.appendChild(el("div", {class: "col-key-wrap"}, [text("h4", null, "What the columns mean"), hkey]));
-    var gaps = A.rank.filter(function(s){ return D_(s).anchorNotes && (D_(s).anchorNotes.g1 || D_(s).anchorNotes.g2); });
+    })).forEach(function(n){ sh.appendChild(n); });
+
+    sh.appendChild(text("h4", "an-sub", "Interaction"));
+    statTable(lead.concat([
+      ["Play + 1 int. 1st %", function(s){ return D_(s).odds.play1i5; }, 1, false, true],
+      ["Play + 2 int. 1st %", function(s){ return D_(s).odds.play2i5; }, 1, false, true],
+      ["Play + 2 int. 2nd %", function(s){ return D_(s).odds.play2i6; }, 1, false, true],
+      ["Int. board", function(s){ return D_(s).intj; }, 1], ["Int. hand", function(s){ return D_(s).inta; }, 1],
+      ["Int.", function(s){ return D_(s).int; }, 2]
+    ]), withLead({
+      "Play + 1 int. 1st %": "Going first: chance a 5-card hand has a play and at least one interaction card that works going first.",
+      "Play + 2 int. 1st %": "Going first: chance a 5-card hand has a play and two or more interaction cards that work going first.",
+      "Play + 2 int. 2nd %": "Going second: chance a 6-card hand has a play and two or more interaction cards (breakers count).",
+      "Int. board": "Board and engine interaction: what the deck's standard going-first end board can do on the opponent's turn (on-field negates, Quick Effects, Set cards, locks). Hand traps aren't counted here; they're in the hand test.",
+      "Int. hand": "The interaction hand-test rating: half going first (Play + 1 and Play + 2, on fixed scales) and half going second (Play + 2 int. 2nd, 50% = 5.5, 95% = 9.5).",
+      "Int.": "The interaction rating used in the score: board interaction (written) and hand interaction (hand test), 50/50."
+    })).forEach(function(n){ sh.appendChild(n); });
+
+    var gaps = A.rank.filter(function(s){ var n = D_(s).anchorNotes; return n && (n.g1 || n.g2 || n.int); });
     if (gaps.length){
       var gi = el("div", {class: "insights"});
       gaps.forEach(function(s){
         var n = D_(s).anchorNotes;
-        [["g1", "going first"], ["g2", "going second"]].forEach(function(k){
+        [["g1", "going first"], ["g2", "going second"], ["int", "interaction"]].forEach(function(k){
           if (n[k[0]]) gi.appendChild(el("div", {class: "insight"}, [text("h4", null, DECK_INDEX[s].deck.name + ": written " + k[1] + " rating kept"), text("p", null, n[k[0]])]));
         });
       });
@@ -1799,7 +1818,8 @@ function asset(path){
       var od = el("div", {class: "odds"});
       [[o.brick5, "brick rate (5 cards)"], [o.starter5, "one-card starter in opening 5"], [o.ideal5, "play + interaction in opening 5"],
        [o.int6, "interaction in 6 going second"], [o.int6x2, "2+ interaction in 6"], [o.breaker6, "board breaker in 6"],
-       [o.thru1, "plays through one hand trap (5 cards)"], [o.surv5, "full board through hand traps (5 cards)"], [o.strong6, "strong going-second hand (6 cards)"]]
+       [o.thru1, "plays through one hand trap (5 cards)"], [o.surv5, "full board through hand traps (5 cards)"], [o.strong6, "strong going-second hand (6 cards)"],
+       [o.play1i5, "play + 1 interaction going first (5 cards)"], [o.play2i5, "play + 2 interaction going first (5 cards)"], [o.play2i6, "play + 2 interaction going second (6 cards)"]]
       .map(function(x){ return [x[0].toFixed(1) + "%", x[1]]; })
       .forEach(function(x){ od.appendChild(el("div", {class: "odd"}, [text("div", "n", x[0]), text("div", "l", x[1])])); });
       left.appendChild(od);
@@ -1832,8 +1852,8 @@ function asset(path){
     var w = A.weights;
     m.innerHTML =
       "<p><strong>Opening-hand odds and the hand test are calculated exactly, not simulated.</strong> Each Main Deck card is sorted into roles: a <em>starter</em> begins the main line by itself, an <em>engine piece</em> needs one more engine card, <em>interaction</em> works on the opponent's turn, and <em>board breakers</em> are named card by card. A hand is playable with one starter or two engine pieces, and a <em>brick</em> is any hand that isn't. For the hand test, a hand's line value is its starters plus half its engine pieces, leaving out cards that do nothing going first (such as Evenly Matched or the Kaiju). Going first, against an opponent holding 12 hand traps in 40 cards, a line value of 1 builds the full board through no hand traps, 1.5 through one, 2 through two and 2.5 through three or more. Going second, a strong hand has a play, a board breaker and two or more interaction cards. Probabilities come from the hypergeometric distribution over every possible hand, and a 3.8-million-hand simulation per deck matched them to within 0.1%. The cards counted for each deck are listed under its breakdown.</p>" +
-      "<p><strong>Ratings are judgments on one shared scale,</strong> informed by those odds, each deck's reference guide (strengths, weaknesses, matchups, locks and dead text), the collection AI reports, and the current format. Going first and going second blend the written rating 50/50 with the hand test, so they move with the list. The overall score then measures every rating against fixed December 2026 reference values, so each category counts for its weight however widely its ratings range, and one deck's score never moves when another deck changes. The weights are consistency " + Math.round(w.cons * 100) + "%, going first " + Math.round(w.g1 * 100) + "%, going second " + Math.round(w.g2 * 100) + "%, ceiling " + Math.round(w.ceil * 100) + "%, floor " + Math.round(w.floor * 100) + "%, resilience " + Math.round(w.res * 100) + "%, interaction " + Math.round(w.int * 100) + "% and meta fit " + Math.round(w.meta * 100) + "%, and turn versatility (the weaker of going first and going second) makes up " + Math.round(A.model.versatility * 100) + "% of the score. The result is shown on the same 10-point scale as before. Difficulty is shown for information only and doesn't count.</p>" +
-      "<p><strong>Scoring update, 8 December 2026.</strong> The score now checks the turn ratings against the hand test, measures every category on the same spread, cuts meta fit from 12% to 6% (it tracks tournament popularity more than how a deck plays) and adds turn versatility. Six written ratings that contradicted their deck's own notes or odds were corrected: White Forest interaction 7.5 → 8.5, Branded Dracotail resilience 8.0 → 7.0, 8 Axis interaction 8.5 → 7.5 and consistency 7.5 → 6.5, Lunalight interaction 7.5 → 7.0, and Swordsoul Tenyi consistency 8.0 → 7.5. The November-to-December comparison on the home page re-scores November's lists the same way.</p>" +
+      "<p><strong>Ratings are judgments on one shared scale,</strong> informed by those odds, each deck's reference guide (strengths, weaknesses, matchups, locks and dead text), the collection AI reports, and the current format. Going first, going second and interaction blend the written rating 50/50 with the hand test, so they move with the list. For interaction, the written half covers only board and engine interaction (what the standard end board does on the opponent's turn), and the hand test covers interaction in hand: half going first (a play plus one, and a play plus two, interaction cards that work going first) and half going second (a play plus two interaction cards). The overall score then measures every rating against fixed December 2026 reference values, so each category counts for its weight however widely its ratings range, and one deck's score never moves when another deck changes. The weights are consistency " + Math.round(w.cons * 100) + "%, going first " + Math.round(w.g1 * 100) + "%, going second " + Math.round(w.g2 * 100) + "%, ceiling " + Math.round(w.ceil * 100) + "%, floor " + Math.round(w.floor * 100) + "%, resilience " + Math.round(w.res * 100) + "%, interaction " + Math.round(w.int * 100) + "% and meta fit " + Math.round(w.meta * 100) + "%, and turn versatility (the weaker of going first and going second) makes up " + Math.round(A.model.versatility * 100) + "% of the score. The result is shown on the same 10-point scale as before. Difficulty is shown for information only and doesn't count.</p>" +
+      "<p><strong>Scoring update, 8 December 2026.</strong> The score now checks the turn and interaction ratings against the hand test, measures every category on the same spread, cuts meta fit from 12% to 6% (it tracks tournament popularity more than how a deck plays), raises interaction from 8% to 12% (consistency goes from 18% to 14%, since it overlaps with going first and floor), re-rates the written interaction score for board and engine interaction only, and adds turn versatility. Three written ratings that contradicted their deck's own notes or odds were corrected: Branded Dracotail resilience 8.0 → 7.0, 8 Axis consistency 7.5 → 6.5 and Swordsoul Tenyi consistency 8.0 → 7.5. Every deck's written interaction rating was redone for board and engine interaction, from its documented end board. The November-to-December comparison on the home page re-scores November's lists the same way.</p>" +
       "<p><strong>Why these numbers differ from the collection AI reports.</strong> Each report scored its decks against the other decks in the same collection, so an 8.6 in one report and an 8.2 in another aren't on the same scale. Some reports were also written against earlier decklists. Their brick rates range from 1% (a simulation) to 16% (estimates). Here all 21 decks use the same rules and the current lists, so a score means the same thing across collections. The reports' win-rate figures were estimates, so they aren't repeated here.</p>" +
       "<p><strong>December 2026 update.</strong> Seven decks were rebuilt for December: Scareclaw Kashtira, Horus Mitsurugi, Synchron, Branded Dracotail, Dinomorphia Ryzeal, Spright Dogmatika and 8 Axis. Their odds, role lists and breakers were redone from the new lists and their ratings reviewed; the other 14 decks carry over from the November edition.</p>" +
       "<p><strong>November 2026 update.</strong> Every deck changed for November. All odds were recalculated from the new lists, role lists and breaker counts were updated card by card, and ratings were revised only where a change moved them (most often interaction and going second, as decks swapped weak cards for hand traps and breakers).</p>" +

@@ -142,8 +142,10 @@ def odds(decklist, roles, deck_name):
         thru1   plays through one hand trap: line value 1.5 or more
         surv5   builds its full board against the opponent's hand traps: line value 1 plays through
                 none, 1.5 through one, 2 through two, 2.5 through three or more
+        play1i5 / play2i5   a play plus at least one / two interaction cards that work going first
       going second (6 cards):
         strong6 a play, at least one breaker and two or more interaction cards (breakers count as interaction)
+        play2i6 a play plus two or more interaction cards (breakers count as interaction)
     """
     q = {}
     for g in ("monsters", "spells", "traps"):
@@ -181,26 +183,34 @@ def odds(decklist, roles, deck_name):
         need = lambda h: 1 if h == 0 else 1.5 if h == 1 else 2 if h == 2 else 2.5
         return sum(p for h, p in enumerate(opp) if L >= need(h))
     h5, h6 = hands(5), hands(6)
-    r = dict(brick5=0, starter5=0, ideal5=0, thru1=0, surv5=0, int6=0, int6x2=0, breaker6=0, strong6=0)
+    r = dict(brick5=0, starter5=0, ideal5=0, thru1=0, surv5=0, play1i5=0, play2i5=0,
+             int6=0, int6x2=0, breaker6=0, strong6=0, play2i6=0)
     for w, (s, e, x, xi, b), (s1, e1, _, x1, _b) in h5:
         r["brick5"] += w * (not (s >= 1 or e >= 2)); r["starter5"] += w * (s >= 1)
         r["ideal5"] += w * ((s >= 1 or e >= 2) and x >= 1)
         L = s1 + e1 / 2
         r["thru1"] += w * (L >= 1.5); r["surv5"] += w * through(L)
+        r["play1i5"] += w * (L >= 1 and x1 >= 1); r["play2i5"] += w * (L >= 1 and x1 >= 2)
     for w, (s, e, x, xi, b), _ in h6:
         r["int6"] += w * (x >= 1); r["int6x2"] += w * (x >= 2); r["breaker6"] += w * (b >= 1)
         r["strong6"] += w * (s + e / 2 >= 1 and b >= 1 and xi >= 2)
+        r["play2i6"] += w * (s + e / 2 >= 1 and xi >= 2)
     out = {"S": sum(q.get(n, 0) for n in roles["starters"]), "E": sum(q.get(n, 0) for n in roles["pieces"]),
            "I": sum(q.get(n, 0) for n in roles["interaction"]), "B": sum(q.get(n, 0) for n in br)}
-    out.update({k: pct(v, 6 if k in ("int6", "int6x2", "breaker6", "strong6") else 5) for k, v in r.items()})
+    out.update({k: pct(v, 6 if k in ("int6", "int6x2", "breaker6", "strong6", "play2i6") else 5) for k, v in r.items()})
     out.update({"starters": roles["starters"], "pieces": roles["pieces"], "interaction": roles["interaction"],
                 "breakers": sorted(br)})
     return out
 
 # ---------------------------------------------------------------- scoring model
 # Overall score, in four steps (settings live in content/analysis.json under "model"):
-#  1. Going first and going second blend the written rating (g1, g2 in analysis.json) 50/50 with a hand-test
-#     anchor on a fixed scale: g1 from surv5 (50% -> 5.5, 100% -> 9.5), g2 from strong6 (20% -> 5.5, 75% -> 9.5).
+#  1. Going first, going second and interaction blend the written rating (g1, g2, int in analysis.json) 50/50
+#     (the written int rating covers only board and engine interaction; the hand test covers interaction in hand)
+#     with a hand-test anchor on a fixed scale:
+#       g1  from surv5 (50% -> 5.5, 100% -> 9.5)
+#       g2  from strong6 (20% -> 5.5, 75% -> 9.5)
+#       int half going first: play1i5 (50% -> 5.5, 100% -> 9.5) and play2i5 (10% -> 5.5, 80% -> 9.5), equally;
+#           half going second: play2i6 (50% -> 5.5, 95% -> 9.5)
 #  2. Every category is put on the same spread: (rating - reference average) / reference spread, using the
 #     reference values frozen in model.reference, so one deck's score never depends on the other decks.
 #  3. The weighted sum of those, with turn versatility (the weaker of going first and going second) mixed in.
@@ -208,10 +218,17 @@ def odds(decklist, roles, deck_name):
 def anchor(v, lo_pct, hi_pct):
     return round(min(10.0, max(1.0, 5.5 + (v - lo_pct) * 4 / (hi_pct - lo_pct))), 2)
 
+ANCHORED = ("g1", "g2", "int")
+def hand_test_ratings(o):
+    return {"g1": anchor(o["surv5"], 50, 100), "g2": anchor(o["strong6"], 20, 75),
+            "int": round(0.25 * anchor(o["play1i5"], 50, 100) + 0.25 * anchor(o["play2i5"], 10, 80)
+                         + 0.5 * anchor(o["play2i6"], 50, 95), 2)}
+
 def score_deck(a, o, model):
-    g1a, g2a = anchor(o["surv5"], 50, 100), anchor(o["strong6"], 20, 75)
-    a["g1j"], a["g2j"], a["g1a"], a["g2a"] = a["g1"], a["g2"], g1a, g2a
-    a["g1"], a["g2"] = round((a["g1j"] + g1a) / 2, 2), round((a["g2j"] + g2a) / 2, 2)
+    test = hand_test_ratings(o)
+    for k in ANCHORED:               # written rating kept as <k>j, hand-test rating as <k>a, the blend replaces <k>
+        a[k + "j"], a[k + "a"] = a[k], test[k]
+        a[k] = round((a[k + "j"] + test[k]) / 2, 2)
     w, ref, v = model["weights"], model["reference"], model["versatility"]
     z = {k: (a[k] - ref[k][0]) / ref[k][1] for k in w}
     raw = (1 - v) * sum(w[k] * z[k] for k in w) + v * min(z["g1"], z["g2"])
@@ -454,7 +471,7 @@ def build(allow_offline):
         a["odds"] = odds(decklists[slug], a.pop("roles"), names_by_slug.get(slug, slug))
         a["overall"] = score_deck(a, a["odds"], model)
         a["tier"] = letter_tier(a["overall"])
-        for k, lab in (("g1", "going first"), ("g2", "going second")):
+        for k, lab in (("g1", "going first"), ("g2", "going second")):   # written int covers board interaction, a different thing from the hand test
             if abs(a[k + "j"] - a[k + "a"]) >= 1.5 and not a.get("anchorNotes", {}).get(k):
                 warn(f"{names_by_slug.get(slug, slug)}: the written {lab} rating ({a[k + 'j']}) and the hand test ({a[k + 'a']}) are "
                      f"{abs(a[k + 'j'] - a[k + 'a']):.1f} apart; review the rating or the role lists, or give the reason in the deck's \"anchorNotes\" in content/analysis.json")
