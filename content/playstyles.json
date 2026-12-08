@@ -103,7 +103,9 @@
   },
   "dinomorphia-ryzeal": {
    "style": "stun",
-   "why": "Trap-Fusion floodgates that lock the opponent down while its bosses grow off low Life Points."
+   "why": "Trap-Fusion floodgates that lock the opponent down while its bosses grow off low Life Points.",
+   "also": "control",
+   "alsoWhy": "Ryzeal Detonator destroys a card each time the opponent activates something, once per material, with no once-per-turn limit, and Ryzeal Duo Drive's materials shrink their monsters' ATK by 100 each."
   },
   "metalmorph-fiendsmith": {
    "style": "control",
