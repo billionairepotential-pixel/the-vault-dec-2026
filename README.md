@@ -25,12 +25,30 @@ Open the **Actions** tab and click the latest run to see its summary. It lists w
 
 If a run fails (a red ✗), the live site is left as it was. The summary says what to fix.
 
+## How decks are scored (since 8 December 2026)
+
+Every build re-scores every deck the same way, so a list change is scored like the rest of the collection with no extra steps.
+
+1. **Hand test.** The build works out, exactly over every possible hand, how often the deck:
+   - builds its full board going first against an opponent holding a normal number of hand traps (12 in 40 cards), and plays through at least one;
+   - opens a strong going-second hand: a play, a board breaker and two or more interaction cards.
+
+   It uses each deck's role lists in `content/analysis.json` (starters, engine pieces, interaction and **breakers**, now named card by card). Cards that do nothing going first are listed in `DEAD_GOING_FIRST` in `build/build.py`.
+2. **Going first and going second** blend your written rating 50/50 with the hand test, on a fixed scale (full board through hand traps: 50% = 5.5, 100% = 9.5; strong going-second hand: 20% = 5.5, 75% = 9.5). Write your own judgment in `g1` and `g2`; the page shows the written rating, the hand-test rating and the blend.
+3. **Same spread for every category.** Each rating is measured against fixed December 2026 reference values (`model.reference`), so a wide-ranging category like meta can't outweigh its weight, and one deck's score never shifts when another deck changes.
+4. **Weights:** consistency 18%, going first 17%, going second 17%, ceiling 12%, floor 12%, resilience 10%, interaction 8%, meta fit 6%. **Turn versatility** (the weaker of going first and going second) makes up 10% of the score, so a deck can't hide one bad side of the coin flip.
+5. The result is shown on the same scale as before, and the letter tier (A 7.70+, B+ 7.50+, B 6.60+, C below) follows from it.
+
+**When you update a deck:** sort any new card into the role lists (the build lists cards that aren't sorted), add it to `breakers` if it breaks boards, and review the deck's written ratings. If your written going-first or going-second rating is 1.5 or more away from the hand test, the build flags it. Change the rating, or keep it and give the reason under `"anchorNotes": {"g2": "..."}` for that deck; the reason is shown on the page and the flag stops.
+
+To change the weights, versatility share or reference values, edit `model` at the top of `content/analysis.json`. Leave `model.reference` alone unless you mean to re-base every score.
+
 ## Changing text on the site
 
 | To change | Edit |
 |---|---|
 | Chapter titles, definitions and intros; deck names, labels, taglines, best opening hands | `content/decks.json` |
-| Collection report: ratings, verdicts, hand-odds roles, breaker counts | `content/analysis.json` |
+| Collection report: ratings, verdicts, hand-odds roles (starters, pieces, interaction, breakers), scoring model | `content/analysis.json` |
 | Deck notes (engine, combo lines, strengths, weaknesses) | `content/notes.json` |
 | Factoids page: playstyle definitions and which playstyle each deck is filed under | `content/playstyles.json` |
 | Factoids page: anime eras, which decks belong to each, and archetype debut dates | `content/eras.json` |

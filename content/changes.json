@@ -20,7 +20,7 @@
   "Branded Dracotail swaps Droll & Lock Bird and both Mulcharmy Purulia for three Infinite Impermanence, so its interaction now works going first as well. Dinomorphia Ryzeal cuts Droll & Lock Bird and Ghost Belle for two Super Polymerization; in the Extra Deck, a Rexterm, a Kentregina, Psychic End Punisher and Dharc make way for Garura, Starving Venom, Mudragon and Favorite HERO Flame Wingman.",
   "Spright Dogmatika brings back three Ash Blossom for Gordian Slicer ×2 and Enemy Controller, trading three board breakers for interaction that also works going first. 8 Axis does the same with three Ash Blossom for Evenly Matched ×2 and its second Raigeki, doubling its going-first hand traps alongside Effect Veiler."
  ],
- "rankNote": "Scareclaw adds a starter and a sixth board breaker without losing interaction (still 17 pieces), and Four Heavenly Dragons lets Super Polymerization remove two monsters and work going first, which lifts it from 7.94 to 8.01. Horus Mitsurugi gains a second Ritual negate, two Nibiru and three more interaction cards, which lifts it from 6.89 to 7.37. Synchron goes from five board breakers to eight and from 15 to 17 interaction pieces while keeping its 15 starters, which lifts it from 6.39 to 6.85 and off the bottom of the ranking. Branded Dracotail's three Infinite Impermanence raise its going-first and interaction scores, lifting it from 7.91 to 8.08 and to #1. Dinomorphia Ryzeal goes from one board breaker to three, lifting it from 7.52 to 7.69 (#9 to #5). Spright Dogmatika goes from 7.53 to 7.61 (#7 to #6): Ash Blossom lifts its going-first score, but fewer breakers lower its going-second score. 8 Axis goes from 7.11 to 7.38 (#13 to #11) on the same trade.",
+ "rankNote": "Both editions are scored with the December 2026 scoring model (November's lists re-scored the same way), so these changes come from the lists alone. Horus Mitsurugi's second Ritual negate, two Nibiru and three more interaction cards make it the biggest gain. Synchron's move from five board breakers to eight, and from 15 to 17 interaction pieces with its 15 starters kept, lifts it out of the bottom three. Scareclaw adds a starter and a sixth board breaker without losing interaction, and Four Heavenly Dragons lets Super Polymerization remove two monsters and work going first. Branded Dracotail's three Infinite Impermanence raise its going-first and interaction scores, and Dinomorphia Ryzeal goes from one board breaker to three. Spright Dogmatika and 8 Axis traded breakers for Ash Blossom, which lifts going first and lowers going second; 8 Axis stays last because its going first is still the weakest in the collection.",
  "watch": "What to watch: Harpie's Feather Duster gives Scareclaw a sixth board breaker, so it now holds one in 65.0% of 6-card going-second hands (up from 57.7%), and Terraforming takes its brick rate from 2.0% to 1.7%. Dinomorphia Ryzeal now sees a board breaker in 39.4% of 6-card hands, up from 15.0%. Spright and 8 Axis gave up breakers for Ash Blossom: they now see one in 76.4% and 84.5% of 6-card hands, down from 87.6% and 92.3%.",
  "decks": [
   {
@@ -63,7 +63,7 @@
     ]
    ],
    "oldRank": 1,
-   "oldOverall": 7.94,
+   "oldOverall": 8.05,
    "oldOdds": {
     "S": 20,
     "I": 17,
@@ -150,8 +150,8 @@
      1
     ]
    ],
-   "oldRank": 18,
-   "oldOverall": 6.89,
+   "oldRank": 19,
+   "oldOverall": 6.64,
    "oldOdds": {
     "S": 16,
     "I": 10,
@@ -238,8 +238,8 @@
      1
     ]
    ],
-   "oldRank": 21,
-   "oldOverall": 6.39,
+   "oldRank": 20,
+   "oldOverall": 6.63,
    "oldOdds": {
     "S": 15,
     "I": 15,
@@ -270,8 +270,8 @@
      2
     ]
    ],
-   "oldRank": 2,
-   "oldOverall": 7.91,
+   "oldRank": 4,
+   "oldOverall": 7.73,
    "oldOdds": {
     "S": 18,
     "I": 14,
@@ -334,8 +334,8 @@
      1
     ]
    ],
-   "oldRank": 9,
-   "oldOverall": 7.52,
+   "oldRank": 11,
+   "oldOverall": 7.25,
    "oldOdds": {
     "S": 17,
     "I": 20,
@@ -366,8 +366,8 @@
      2
     ]
    ],
-   "oldRank": 7,
-   "oldOverall": 7.53,
+   "oldRank": 10,
+   "oldOverall": 7.45,
    "oldOdds": {
     "S": 14,
     "I": 21,
@@ -398,8 +398,8 @@
      1
     ]
    ],
-   "oldRank": 13,
-   "oldOverall": 7.11,
+   "oldRank": 21,
+   "oldOverall": 6.58,
    "oldOdds": {
     "S": 8,
     "I": 12,

@@ -21,8 +21,8 @@ What the build does:
     deck's "updated" date is set to today
   * fills in card text for cards new to a deck (copied from another deck that runs the
     card, or imported from YGOPRODeck and flagged for checking against Konami's database)
-  * recalculates card counts, the Extra Deck breakdown, exact hand odds, overall scores
-    and the ranking
+  * recalculates card counts, the Extra Deck breakdown, exact hand odds and the hand test,
+    then the overall scores, letter tiers and the ranking (see "scoring model" below)
   * checks the result and prints anything that needs a human look
 
 Usage:  python build/build.py [--dist DIR] [--offline-ok]
@@ -125,43 +125,100 @@ def card_entry_from_api(c):
             "fl": ban or "Unlimited", "ocg": "", "mat": mat, "fx": fx, "src": "ygoprodeck",
             "n": [{"l": "Source", "h": "<ul>\n<li>Card text imported automatically from YGOPRODeck. Check it against Konami's official card database.</li>\n</ul>"}]}
 
-# ---------------------------------------------------------------- hand odds (exact, hypergeometric)
+# ---------------------------------------------------------------- hand odds and hand test (exact, hypergeometric)
+# Cards that do nothing in a going-first opening hand (they need an opponent's board or a Battle Phase).
+# The hand test ignores them when it judges a going-first hand. Add a card here if it is dead going first.
+DEAD_GOING_FIRST = {"Evenly Matched", "Harpie's Feather Duster", "Lightning Storm", "Raigeki", "Dark Ruler No More",
+                    "Gameciel, the Sea Turtle Kaiju", "Dogoran, the Mad Flame Kaiju", "Gadarla, the Mystery Dust Kaiju",
+                    "Interrupted Kaiju Slumber", "The Winged Dragon of Ra - Sphere Mode", "Mulcharmy Purulia",
+                    "Alpha, the Master of Beasts", "Gordian Slicer", "Enemy Controller"}
+OPP_DECK, OPP_HAND_TRAPS = 40, 12      # the opponent the hand test plays against: 12 hand traps in 40 cards, 5-card hand
+
 def odds(decklist, roles, deck_name):
+    """Exact opening-hand odds and the hand test, over every possible hand.
+
+    Line value of a hand = starters + half the engine pieces (two pieces make one start).
+      going first (5 cards, cards in DEAD_GOING_FIRST ignored):
+        thru1   plays through one hand trap: line value 1.5 or more
+        surv5   builds its full board against the opponent's hand traps: line value 1 plays through
+                none, 1.5 through one, 2 through two, 2.5 through three or more
+      going second (6 cards):
+        strong6 a play, at least one breaker and two or more interaction cards (breakers count as interaction)
+    """
     q = {}
     for g in ("monsters", "spells", "traps"):
         for c in decklist[g]: q[c["n"]] = q.get(c["n"], 0) + c["q"]
     N = sum(q.values())
-    st, pc, it = set(roles["starters"]), set(roles["pieces"]), set(roles["interaction"])
-    for name in sorted((st | pc | it) - set(q)):
+    st, pc, it, br = set(roles["starters"]), set(roles["pieces"]), set(roles["interaction"]), set(roles.get("breakers", []))
+    for name in sorted((st | pc | it | br) - set(q)):
         warn(f"{deck_name}: the hand-odds role lists still name {name}, which is no longer in the Main Deck")
+    # each card's roles: starter, piece, interaction (role list), interaction for the hand test (role list or breaker), breaker, dead going first
     groups = {}
     for name, n in q.items():
-        sig = (name in st, name in pc, name in it); groups[sig] = groups.get(sig, 0) + n
+        sig = (name in st, name in pc, name in it, name in it or name in br, name in br, name in DEAD_GOING_FIRST)
+        groups[sig] = groups.get(sig, 0) + n
     sigs = list(groups)
     C = lambda n, k: comb(n, k) if 0 <= k <= n else 0
-    def prob(hand, test):
-        acc = 0
-        def rec(i, left, w, s, e, x):
-            nonlocal acc
+    def hands(size):
+        """yield (ways, counts) for every hand, where counts sums each role over the hand"""
+        out = []
+        def rec(i, left, w, tot, tot1):
             if i == len(sigs):
-                if left == 0 and test(s, e, x): acc += w
+                if left == 0: out.append((w, tot, tot1))
                 return
             g = sigs[i]
             for k in range(left + 1):
                 ww = C(groups[g], k)
-                if ww: rec(i + 1, left - k, w * ww, s + k * g[0], e + k * g[1], x + k * g[2])
-        rec(0, hand, 1, 0, 0, 0)
-        return round(acc / C(N, hand) * 100, 1)
-    S = sum(q.get(n, 0) for n in roles["starters"]); E = sum(q.get(n, 0) for n in roles["pieces"])
-    I = sum(q.get(n, 0) for n in roles["interaction"]); B = roles["breakerCount"]
-    return {"S": S, "E": E, "I": I, "B": B,
-            "brick5": prob(5, lambda s, e, x: not (s >= 1 or e >= 2)),
-            "starter5": prob(5, lambda s, e, x: s >= 1),
-            "ideal5": prob(5, lambda s, e, x: (s >= 1 or e >= 2) and x >= 1),
-            "int6": prob(6, lambda s, e, x: x >= 1),
-            "int6x2": prob(6, lambda s, e, x: x >= 2),
-            "breaker6": round((1 - C(N - B, 6) / C(N, 6)) * 100, 1),
-            "starters": roles["starters"], "pieces": roles["pieces"], "interaction": roles["interaction"]}
+                if not ww: continue
+                live = 0 if g[5] else k                    # copies that count going first
+                rec(i + 1, left - k, w * ww,
+                    tuple(t + k * f for t, f in zip(tot, g[:5])), tuple(t + live * f for t, f in zip(tot1, g[:5])))
+        rec(0, size, 1, (0,) * 5, (0,) * 5)
+        return out
+    pct = lambda x, size: round(x / C(N, size) * 100, 1)
+    opp = [C(OPP_HAND_TRAPS, h) * C(OPP_DECK - OPP_HAND_TRAPS, 5 - h) / C(OPP_DECK, 5) for h in range(6)]
+    def through(L):          # chance the line value L builds the full board against the opponent's hand traps
+        need = lambda h: 1 if h == 0 else 1.5 if h == 1 else 2 if h == 2 else 2.5
+        return sum(p for h, p in enumerate(opp) if L >= need(h))
+    h5, h6 = hands(5), hands(6)
+    r = dict(brick5=0, starter5=0, ideal5=0, thru1=0, surv5=0, int6=0, int6x2=0, breaker6=0, strong6=0)
+    for w, (s, e, x, xi, b), (s1, e1, _, x1, _b) in h5:
+        r["brick5"] += w * (not (s >= 1 or e >= 2)); r["starter5"] += w * (s >= 1)
+        r["ideal5"] += w * ((s >= 1 or e >= 2) and x >= 1)
+        L = s1 + e1 / 2
+        r["thru1"] += w * (L >= 1.5); r["surv5"] += w * through(L)
+    for w, (s, e, x, xi, b), _ in h6:
+        r["int6"] += w * (x >= 1); r["int6x2"] += w * (x >= 2); r["breaker6"] += w * (b >= 1)
+        r["strong6"] += w * (s + e / 2 >= 1 and b >= 1 and xi >= 2)
+    out = {"S": sum(q.get(n, 0) for n in roles["starters"]), "E": sum(q.get(n, 0) for n in roles["pieces"]),
+           "I": sum(q.get(n, 0) for n in roles["interaction"]), "B": sum(q.get(n, 0) for n in br)}
+    out.update({k: pct(v, 6 if k in ("int6", "int6x2", "breaker6", "strong6") else 5) for k, v in r.items()})
+    out.update({"starters": roles["starters"], "pieces": roles["pieces"], "interaction": roles["interaction"],
+                "breakers": sorted(br)})
+    return out
+
+# ---------------------------------------------------------------- scoring model
+# Overall score, in four steps (settings live in content/analysis.json under "model"):
+#  1. Going first and going second blend the written rating (g1, g2 in analysis.json) 50/50 with a hand-test
+#     anchor on a fixed scale: g1 from surv5 (50% -> 5.5, 100% -> 9.5), g2 from strong6 (20% -> 5.5, 75% -> 9.5).
+#  2. Every category is put on the same spread: (rating - reference average) / reference spread, using the
+#     reference values frozen in model.reference, so one deck's score never depends on the other decks.
+#  3. The weighted sum of those, with turn versatility (the weaker of going first and going second) mixed in.
+#  4. Shown on the familiar scale: center + spread x result (tiers on the page use that scale).
+def anchor(v, lo_pct, hi_pct):
+    return round(min(10.0, max(1.0, 5.5 + (v - lo_pct) * 4 / (hi_pct - lo_pct))), 2)
+
+def score_deck(a, o, model):
+    g1a, g2a = anchor(o["surv5"], 50, 100), anchor(o["strong6"], 20, 75)
+    a["g1j"], a["g2j"], a["g1a"], a["g2a"] = a["g1"], a["g2"], g1a, g2a
+    a["g1"], a["g2"] = round((a["g1j"] + g1a) / 2, 2), round((a["g2j"] + g2a) / 2, 2)
+    w, ref, v = model["weights"], model["reference"], model["versatility"]
+    z = {k: (a[k] - ref[k][0]) / ref[k][1] for k in w}
+    raw = (1 - v) * sum(w[k] * z[k] for k in w) + v * min(z["g1"], z["g2"])
+    return round(model["center"] + model["spread"] * raw, 2)
+
+def letter_tier(overall):          # same cut-offs as the hand-set grades used before December 2026
+    return "A" if overall >= 7.7 else "B+" if overall >= 7.5 else "B" if overall >= 6.6 else "C"
 
 def breakdown(dl):
     n = lambda g: sum(c["q"] for c in dl[g])
@@ -371,7 +428,7 @@ def build(allow_offline):
                 if per.get(k, 0) < n: warn(f"{deck['name']}: best opening hand shows {n}× {k}, but the deck runs {per.get(k, 0)}")
             a = analysis["decks"].get(slug)
             if not a: error(f"{deck['name']}: no entry in content/analysis.json"); continue
-            roles = a["roles"]; inrole = set(roles["starters"]) | set(roles["pieces"]) | set(roles["interaction"])
+            roles = a["roles"]; inrole = set(roles["starters"]) | set(roles["pieces"]) | set(roles["interaction"]) | set(roles.get("breakers", []))
             fresh = [n for g in ("monsters", "spells", "traps") for c in dl[g] for n in [c["n"]] if n not in inrole and deck["updated"] > analysis["asOf"]]
             if fresh: warn(f"{deck['name']}: not counted as starter, engine piece or interaction: {', '.join(fresh)}")
             if deck["updated"] > analysis["asOf"]:
@@ -388,12 +445,19 @@ def build(allow_offline):
             d["main"] = sum(c["q"] for g in ("monsters", "spells", "traps") for c in dl[g])
             d["extra"] = sum(c["q"] for c in dl["extra"])
             d["breakdown"] = breakdown(dl)
-    w = analysis["weights"]
+    model = analysis["model"]
+    if abs(sum(model["weights"].values()) - 1) > 1e-6: error(f"content/analysis.json: model weights add up to {sum(model['weights'].values()):.2f}, not 1")
     page_analysis = json.loads(json.dumps(analysis))
+    page_analysis["weights"] = model["weights"]
     names_by_slug = {d["slug"]: d["name"] for col in decks["collections"] for d in col["decks"]}
     for slug, a in page_analysis["decks"].items():
-        a["overall"] = round(sum(w[k] * a[k] for k in w), 2)
         a["odds"] = odds(decklists[slug], a.pop("roles"), names_by_slug.get(slug, slug))
+        a["overall"] = score_deck(a, a["odds"], model)
+        a["tier"] = letter_tier(a["overall"])
+        for k, lab in (("g1", "going first"), ("g2", "going second")):
+            if abs(a[k + "j"] - a[k + "a"]) >= 1.5 and not a.get("anchorNotes", {}).get(k):
+                warn(f"{names_by_slug.get(slug, slug)}: the written {lab} rating ({a[k + 'j']}) and the hand test ({a[k + 'a']}) are "
+                     f"{abs(a[k + 'j'] - a[k + 'a']):.1f} apart; review the rating or the role lists, or give the reason in the deck's \"anchorNotes\" in content/analysis.json")
     prev = {s: i for i, s in enumerate(analysis.get("rank", []))}
     page_analysis["rank"] = sorted(page_analysis["decks"], key=lambda s: (-page_analysis["decks"][s]["overall"], prev.get(s, 99)))
     for i, s in enumerate(page_analysis["rank"]): page_analysis["decks"][s]["rank"] = i + 1
@@ -401,6 +465,7 @@ def build(allow_offline):
     for s in analysis["decks"]:
         analysis["decks"][s]["rank"] = page_analysis["decks"][s]["rank"]
         analysis["decks"][s]["overall"] = page_analysis["decks"][s]["overall"]
+        analysis["decks"][s]["tier"] = page_analysis["decks"][s]["tier"]
 
     # write sources back (only if something changed)
     save("content/decklists.json", decklists, indent=1); save("content/decks.json", decks)

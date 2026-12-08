@@ -1,36 +1,76 @@
 {
-  "weights": {
-    "cons": 0.18,
-    "ceil": 0.12,
-    "floor": 0.12,
-    "g1": 0.14,
-    "g2": 0.14,
-    "res": 0.1,
-    "int": 0.08,
-    "meta": 0.12
+  "model": {
+    "weights": {
+      "cons": 0.18,
+      "ceil": 0.12,
+      "floor": 0.12,
+      "g1": 0.17,
+      "g2": 0.17,
+      "res": 0.1,
+      "int": 0.08,
+      "meta": 0.06
+    },
+    "versatility": 0.1,
+    "reference": {
+      "cons": [
+        7.6333,
+        0.5702
+      ],
+      "ceil": [
+        8.2857,
+        0.589
+      ],
+      "floor": [
+        6.881,
+        0.6709
+      ],
+      "g1": [
+        7.9281,
+        0.5435
+      ],
+      "g2": [
+        7.5948,
+        0.7518
+      ],
+      "res": [
+        6.9524,
+        0.6344
+      ],
+      "int": [
+        8.0952,
+        0.8398
+      ],
+      "meta": [
+        5.3619,
+        1.0719
+      ]
+    },
+    "center": 7.4117,
+    "spread": 0.7539,
+    "note": "reference = December 2026 averages and spreads (frozen 2026-12-08); center/spread keep the December 2026 average score and spread the same as under the old weighted average"
   },
   "rank": [
-    "branded-dracotail",
     "scareclaw-kashtira",
-    "kashtira-maliss",
+    "metalmorph-fiendsmith",
+    "branded-dracotail",
+    "white-forest",
+    "gren-maju",
     "tenpai-wyrm",
     "dinomorphia-ryzeal",
+    "kashtira-maliss",
+    "runick-typhoon",
     "spright",
-    "white-forest",
-    "metalmorph-fiendsmith",
     "radiant-typhoon",
-    "gren-maju",
-    "8-axis",
     "horus-mitsurugi",
     "swordsoul-tenyi",
-    "runick-typhoon",
-    "blackwing-angelechy",
-    "ryu-ge-mitsurugi",
     "ignister",
-    "primite-blue-eyes",
-    "earthbound-resonator",
     "synchron",
-    "lunalight"
+    "earthbound-resonator",
+    "ryu-ge-mitsurugi",
+    "primite-blue-eyes",
+    "blackwing-angelechy",
+    "lunalight",
+    "8-axis"
   ],
   "decks": {
     "scareclaw-kashtira": {
@@ -43,8 +83,8 @@
       "int": 9.0,
       "meta": 5.5,
       "diff": 7,
-      "overall": 8.01,
-      "rank": 2,
+      "overall": 8.15,
+      "rank": 1,
       "tier": "A",
       "verdict": "The most complete deck in the collection: two opening engines, deep interaction (17 pieces), and an OTK going second. Super Polymerization into Four Heavenly Dragons now removes two monsters for one card.",
       "edge": "21 one-card starters (98.2% to open one, 1.7% brick rate), 17 interaction pieces and 6 board breakers; it's 93.2% to open both a play and interaction. Super Polymerization into Four Heavenly Dragons chains into Starving Venom, and it works going first from two of its own DARK Scareclaws.",
@@ -90,7 +130,11 @@
           "Infinite Impermanence",
           "Harpie's Feather Duster"
         ],
-        "breakerCount": 6
+        "breakers": [
+          "Harpie's Feather Duster",
+          "Nibiru, the Primal Being",
+          "Super Polymerization"
+        ]
       }
     },
     "branded-dracotail": {
@@ -99,12 +143,12 @@
       "floor": 7.0,
       "g1": 9.0,
       "g2": 7.5,
-      "res": 8.0,
+      "res": 7.0,
       "int": 8.5,
       "meta": 7.0,
       "diff": 8,
-      "overall": 8.08,
-      "rank": 1,
+      "overall": 7.83,
+      "rank": 3,
       "tier": "A",
       "verdict": "The best mix of ceiling and consistency in the collection (9.0 and 8.5). Two Fusion engines rarely get stopped by a single hand trap, and three Infinite Impermanence now give it interaction going first too.",
       "edge": "18 one-card starters (96.0%), Quick-Effect Fusions on the opponent's turn, and three Ash Blossom, three Infinite Impermanence and three Mulcharmy Fuwalos; it's 88.5% to open both a play and interaction.",
@@ -151,7 +195,9 @@
           "Mulcharmy Fuwalos",
           "Super Polymerization"
         ],
-        "breakerCount": 3
+        "breakers": [
+          "Super Polymerization"
+        ]
       }
     },
     "kashtira-maliss": {
@@ -164,9 +210,9 @@
       "int": 8.5,
       "meta": 6.5,
       "diff": 9,
-      "overall": 7.81,
-      "rank": 3,
-      "tier": "A",
+      "overall": 7.57,
+      "rank": 8,
+      "tier": "B+",
       "verdict": "A banish-loop Link deck with an unusually thick hand-trap suite. It's strong going first and holds up going second.",
       "edge": "14 interaction pieces plus Bystials, and the Kashtira package gives free bodies on an empty field.",
       "risk": "Two Nibiru are its only true going-second breakers (28.1% to see one in 6 cards), and the Link-only lock needs careful ordering.",
@@ -212,7 +258,9 @@
           "Droll & Lock Bird",
           "Infinite Impermanence"
         ],
-        "breakerCount": 2
+        "breakers": [
+          "Nibiru, the Primal Being"
+        ]
       }
     },
     "tenpai-wyrm": {
@@ -225,9 +273,9 @@
       "int": 8.0,
       "meta": 6.0,
       "diff": 9,
-      "overall": 7.74,
-      "rank": 4,
-      "tier": "A",
+      "overall": 7.59,
+      "rank": 6,
+      "tier": "B+",
       "verdict": "The biggest high roll in the collection: Swordsoul builds on the Main Phase, then Tenpai Synchros mid-Battle Phase for the kill.",
       "edge": "Ceiling 9.5. The Battle-Phase OTK can win going second through boards that Main-Phase decks can't break.",
       "risk": "Three Paidra lift it to 12 one-card starters (85.1%), but there are four engines to sequence, and Sky Striker Engage is Semi-Limited (this build already runs 2).",
@@ -273,7 +321,10 @@
           "Infinite Impermanence",
           "Swordsoul Blackout"
         ],
-        "breakerCount": 2
+        "breakers": [
+          "Lightning Storm",
+          "Nibiru, the Primal Being"
+        ]
       }
     },
     "spright": {
@@ -286,9 +337,9 @@
       "int": 9.5,
       "meta": 5.5,
       "diff": 6,
-      "overall": 7.61,
-      "rank": 6,
-      "tier": "B+",
+      "overall": 7.47,
+      "rank": 10,
+      "tier": "B",
       "verdict": "A hand-trap-first deck: twenty-one interaction pieces and a solid Level 2 combo when it goes first.",
       "edge": "21 interaction pieces (99.3% to see one in 6 cards) and 8 board breakers (76.4%), with three Ash Blossom back for Spell searches.",
       "risk": "The highest brick rate here. With only 4 engine pieces, a hand without a starter rarely recovers, and the Dogmatika locks clash with Spright plays.",
@@ -330,7 +381,12 @@
           "Spright Smashers",
           "Ash Blossom & Joyous Spring"
         ],
-        "breakerCount": 8
+        "breakers": [
+          "Evenly Matched",
+          "Forbidden Droplet",
+          "Harpie's Feather Duster",
+          "Nibiru, the Primal Being"
+        ]
       }
     },
     "radiant-typhoon": {
@@ -343,9 +399,9 @@
       "int": 6.5,
       "meta": 7.5,
       "diff": 8,
-      "overall": 7.53,
-      "rank": 9,
-      "tier": "B+",
+      "overall": 7.47,
+      "rank": 11,
+      "tier": "B",
       "verdict": "Three independent engines (Radiant Typhoon, Angelechy and Albaz Fusion), and the most going-second breakers of the Angelechy pair.",
       "edge": "Angelechy won YCS Orlando on November 7 and took 10 of its 32 top-cut spots, and a Radiant Typhoon deck made that top 8.",
       "risk": "No Traps, only 11 one-card starters (82.0%), and Meghala's WIND-only lock blocks every Angelechy and Fusion play that turn.",
@@ -387,7 +443,11 @@
           "Super Polymerization",
           "Forbidden Droplet"
         ],
-        "breakerCount": 7
+        "breakers": [
+          "Forbidden Droplet",
+          "Nibiru, the Primal Being",
+          "Super Polymerization"
+        ]
       }
     },
     "dinomorphia-ryzeal": {
@@ -400,8 +460,8 @@
       "int": 9.5,
       "meta": 6.0,
       "diff": 8,
-      "overall": 7.69,
-      "rank": 5,
+      "overall": 7.59,
+      "rank": 7,
       "tier": "B+",
       "verdict": "A Trap-lock control deck that spends Life Points as a resource. Only Spright has more interaction in the collection.",
       "edge": "95.5% to open a play plus interaction, the best here, and 90.9% to hold 2+ interaction going second. Rexterm's negation shuts down combo turns.",
@@ -447,7 +507,10 @@
           "Infinite Impermanence",
           "Nibiru, the Primal Being"
         ],
-        "breakerCount": 3
+        "breakers": [
+          "Nibiru, the Primal Being",
+          "Super Polymerization"
+        ]
       }
     },
     "white-forest": {
@@ -457,12 +520,12 @@
       "g1": 8.0,
       "g2": 8.0,
       "res": 7.0,
-      "int": 7.5,
+      "int": 8.5,
       "meta": 5.5,
       "diff": 8,
-      "overall": 7.56,
-      "rank": 7,
-      "tier": "B+",
+      "overall": 7.77,
+      "rank": 4,
+      "tier": "A",
       "verdict": "A high-ceiling Synchro and Fusion combo deck where Super Polymerization doubles as an extender and a going-second answer.",
       "edge": "Ceiling 9.0, 16 starters and two engines, and now 65.0% to hold a breaker going second (Fuwalos ×3, Droplet ×2, Super Polymerization ×3).",
       "risk": "Fuwalos and Droplet do little going first, and Witch's DARK Extra Deck lock punishes sequencing mistakes. Azamina Ilia Silvia is Forbidden.",
@@ -507,7 +570,11 @@
           "Super Polymerization",
           "Forbidden Droplet"
         ],
-        "breakerCount": 6
+        "breakers": [
+          "Forbidden Droplet",
+          "Nibiru, the Primal Being",
+          "Super Polymerization"
+        ]
       }
     },
     "horus-mitsurugi": {
@@ -520,7 +587,7 @@
       "int": 8.0,
       "meta": 5.5,
       "diff": 7,
-      "overall": 7.37,
+      "overall": 7.22,
       "rank": 12,
       "tier": "B",
       "verdict": "A grinding deck with three engines: GY recursion, Ritual board wipes, and a Fiendsmith line, now backed by 13 hand traps including two Nibiru and two Ghost Ogre.",
@@ -569,7 +636,9 @@
           "Ghost Ogre & Snow Rabbit",
           "Mitsurugi Great Purification"
         ],
-        "breakerCount": 2
+        "breakers": [
+          "Nibiru, the Primal Being"
+        ]
       }
     },
     "earthbound-resonator": {
@@ -582,8 +651,8 @@
       "int": 7.5,
       "meta": 4.5,
       "diff": 8,
-      "overall": 6.87,
-      "rank": 19,
+      "overall": 7.04,
+      "rank": 16,
       "tier": "B",
       "verdict": "A Red Dragon Archfiend Synchro grind deck with a separate Horus engine as insurance.",
       "edge": "Ceiling 8.5, and the Horus half builds a board even if the Resonator chain is stopped. Two Red Dragon Archfiend's Chains add a searchable multi-monster negate for going second.",
@@ -630,7 +699,11 @@
           "Infinite Impermanence",
           "Red Dragon Archfiend's Chains"
         ],
-        "breakerCount": 5
+        "breakers": [
+          "Nibiru, the Primal Being",
+          "Red Dragon Archfiend's Chains",
+          "Super Polymerization"
+        ]
       }
     },
     "ignister": {
@@ -643,8 +716,8 @@
       "int": 8.0,
       "meta": 4.5,
       "diff": 7,
-      "overall": 6.96,
-      "rank": 17,
+      "overall": 7.16,
+      "rank": 14,
       "tier": "B",
       "verdict": "A fast Cyberse Link combo with many one-card starters and a strong hand-trap suite.",
       "edge": "18 starters (96.0%) and 13 interaction pieces, plus five going-second breakers: Ra - Sphere Mode, two Dark Ruler No More and two Nibiru.",
@@ -689,7 +762,11 @@
           "The Winged Dragon of Ra - Sphere Mode",
           "Infinite Impermanence"
         ],
-        "breakerCount": 5
+        "breakers": [
+          "Dark Ruler No More",
+          "Nibiru, the Primal Being",
+          "The Winged Dragon of Ra - Sphere Mode"
+        ]
       }
     },
     "blackwing-angelechy": {
@@ -702,8 +779,8 @@
       "int": 7.0,
       "meta": 7.0,
       "diff": 7,
-      "overall": 7.01,
-      "rank": 15,
+      "overall": 6.89,
+      "rank": 19,
       "tier": "B",
       "verdict": "A Blackwing Synchro swarm with Angelechy as a parallel value engine. It's explosive going first.",
       "edge": "Ceiling 8.5, and it shares the Angelechy engine that won YCS Orlando.",
@@ -747,11 +824,14 @@
           "Nibiru, the Primal Being",
           "Effect Veiler"
         ],
-        "breakerCount": 4
+        "breakers": [
+          "Nibiru, the Primal Being",
+          "Super Polymerization"
+        ]
       }
     },
     "swordsoul-tenyi": {
-      "cons": 8.0,
+      "cons": 7.5,
       "ceil": 7.5,
       "floor": 8.0,
       "g1": 7.0,
@@ -760,7 +840,7 @@
       "int": 9.0,
       "meta": 4.5,
       "diff": 6,
-      "overall": 7.29,
+      "overall": 7.22,
       "rank": 13,
       "tier": "B",
       "verdict": "A grinding control deck with deep interaction (tied for third-most), now with 11 one-card starters thanks to its Adventurer engine.",
@@ -808,7 +888,11 @@
           "Swordsoul Blackout",
           "Evenly Matched"
         ],
-        "breakerCount": 4
+        "breakers": [
+          "Evenly Matched",
+          "Harpie's Feather Duster",
+          "Nibiru, the Primal Being"
+        ]
       }
     },
     "primite-blue-eyes": {
@@ -865,7 +949,9 @@
           "Lightning Storm",
           "Majesty of the White Dragons"
         ],
-        "breakerCount": 2
+        "breakers": [
+          "Lightning Storm"
+        ]
       }
     },
     "runick-typhoon": {
@@ -878,9 +964,9 @@
       "int": 8.5,
       "meta": 5.0,
       "diff": 8,
-      "overall": 7.2,
-      "rank": 14,
-      "tier": "B",
+      "overall": 7.52,
+      "rank": 9,
+      "tier": "B+",
       "verdict": "A floodgate control deck that wins by milling. It never bricks, and three Super Polymerization now give it unrespondable monster removal going second.",
       "edge": "0% brick rate, Inspector Boarder plus Dimensional Fissure lock out decks that use the Extra Deck or GY heavily, and 6 board breakers make it 65.0% to see one in 6 cards.",
       "risk": "Inspector Boarder limits your own Fusions too, Super Polymerization only works when their monsters' Types or Attributes fit one of the four Fusions, and with Runick Allure and Mystical Space Typhoon cut it mills more slowly and has less backrow removal.",
@@ -926,7 +1012,11 @@
           "Harpie's Feather Duster",
           "Super Polymerization"
         ],
-        "breakerCount": 6
+        "breakers": [
+          "Forbidden Droplet",
+          "Harpie's Feather Duster",
+          "Super Polymerization"
+        ]
       }
     },
     "metalmorph-fiendsmith": {
@@ -939,9 +1029,9 @@
       "int": 8.5,
       "meta": 3.8,
       "diff": 7,
-      "overall": 7.55,
-      "rank": 8,
-      "tier": "B+",
+      "overall": 7.87,
+      "rank": 2,
+      "tier": "A",
       "verdict": "A Max Metalmorph Trap toolbox whose Branded engine now makes the Dragon and Fiend it Tributes, with no dead Red-Eyes cards left.",
       "edge": "17 one-card starters (94.9%), 15 interaction pieces and 6 breakers, and bosses that come out at Trap speed, which avoids Extra Deck hate.",
       "risk": "The key card is still a Trap, Ash Blossom on Branded Fusion or Aluber's search stops the Branded half, and Branded turns lock the Extra Deck to Fusions.",
@@ -985,7 +1075,12 @@
           "The Fallen & The Virtuous",
           "Time Engine"
         ],
-        "breakerCount": 6
+        "breakers": [
+          "Forbidden Droplet",
+          "Nibiru, the Primal Being",
+          "Super Polymerization",
+          "Time Engine"
+        ]
       }
     },
     "gren-maju": {
@@ -998,11 +1093,11 @@
       "int": 7.5,
       "meta": 5.5,
       "diff": 9,
-      "overall": 7.42,
-      "rank": 10,
-      "tier": "B",
+      "overall": 7.7,
+      "rank": 5,
+      "tier": "A",
       "verdict": "A layered floodgate lock with two banish-scaling attackers. Twelve monsters and fewer overlapping floodgates mean it sets up the lock far more often.",
-      "edge": "Going first 9.0: Inspector Boarder, Dimensional Fissure and Macro Cosmos shut out GY decks and most monster effects, and every interaction piece is a Spell or Trap that still works under the lock.",
+      "edge": "Strong going first: Inspector Boarder, Dimensional Fissure and Macro Cosmos shut out GY decks and most monster effects, and every interaction piece is a Spell or Trap that still works under the lock.",
       "risk": "Its floodgates still restrict its own cards, Spell/Trap removal undoes the lock, and only Solemn Judgment answers a Feather Duster.",
       "nat": [
         "Unlikely to top cut",
@@ -1042,7 +1137,13 @@
           "Solemn Judgment",
           "Solemn Strike"
         ],
-        "breakerCount": 10
+        "breakers": [
+          "Evenly Matched",
+          "Gameciel, the Sea Turtle Kaiju",
+          "Harpie's Feather Duster",
+          "Raigeki",
+          "Super Polymerization"
+        ]
       }
     },
     "ryu-ge-mitsurugi": {
@@ -1055,8 +1156,8 @@
       "int": 7.5,
       "meta": 5.0,
       "diff": 8,
-      "overall": 6.98,
-      "rank": 16,
+      "overall": 6.95,
+      "rank": 17,
       "tier": "B",
       "verdict": "A Level 10 Pendulum control deck plus a Mitsurugi Ritual engine, closing with Xyz and Link Monsters. A Kaiju package now gives it real answers going second.",
       "edge": "Ceiling 8.5. Four going-second breakers (Kaiju Slumber, Dogoran, Gameciel, Nibiru) and 12 interaction pieces, with Magatama Set for the opponent's turn.",
@@ -1106,7 +1207,12 @@
           "Dogoran, the Mad Flame Kaiju",
           "Gameciel, the Sea Turtle Kaiju"
         ],
-        "breakerCount": 4
+        "breakers": [
+          "Dogoran, the Mad Flame Kaiju",
+          "Gameciel, the Sea Turtle Kaiju",
+          "Interrupted Kaiju Slumber",
+          "Nibiru, the Primal Being"
+        ]
       }
     },
     "synchron": {
@@ -1119,8 +1225,8 @@
       "int": 9.0,
       "meta": 3.5,
       "diff": 7,
-      "overall": 6.85,
-      "rank": 20,
+      "overall": 7.05,
+      "rank": 15,
       "tier": "B",
       "verdict": "A Synchron toolbox with a heavy going-second package: Junk Speeder lines going first, eight Spell and Trap breakers going second.",
       "edge": "15 one-card starters (91.9% to open one), 17 interaction pieces and 8 board breakers (76.4% to see one in 6 cards), with Clear Wing FHD, PEP and Chengying adding removal from the Extra Deck.",
@@ -1165,7 +1271,11 @@
           "Bystial Magnamhut",
           "Bystial Druiswurm"
         ],
-        "breakerCount": 8
+        "breakers": [
+          "Evenly Matched",
+          "Forbidden Droplet",
+          "Super Polymerization"
+        ]
       }
     },
     "lunalight": {
@@ -1175,11 +1285,11 @@
       "g1": 7.0,
       "g2": 7.5,
       "res": 6.0,
-      "int": 7.5,
+      "int": 7.0,
       "meta": 3.8,
       "diff": 7,
-      "overall": 6.79,
-      "rank": 21,
+      "overall": 6.87,
+      "rank": 20,
       "tier": "B",
       "verdict": "The Lunalight Fusion engine at full ratios, going straight to Liger Dancer through Kaleido Chick, now with a real going-second package.",
       "edge": "14 one-card starters plus Pot of Prosperity, Serenade Dance lines with no Extra Deck lock, and up to three Liger Dancers that wipe every Special Summoned monster.",
@@ -1225,21 +1335,25 @@
           "Gameciel, the Sea Turtle Kaiju",
           "Forbidden Droplet"
         ],
-        "breakerCount": 3
+        "breakers": [
+          "Forbidden Droplet",
+          "Gameciel, the Sea Turtle Kaiju",
+          "Nibiru, the Primal Being"
+        ]
       }
     },
     "8-axis": {
-      "cons": 7.5,
+      "cons": 6.5,
       "ceil": 8.5,
       "floor": 7.0,
       "g1": 7.0,
       "g2": 8.5,
       "res": 6.0,
-      "int": 8.5,
+      "int": 7.5,
       "meta": 6.0,
       "diff": 6,
-      "overall": 7.38,
-      "rank": 11,
+      "overall": 6.77,
+      "rank": 21,
       "tier": "B",
       "verdict": "A dedicated going-second deck: clear the board with one-sided breakers, then two free Level 8s make a 9,000 ATK Numeron. Ash Blossom and Effect Veiler give it six hand traps for the opponent's turn.",
       "edge": "Going second 8.5: ten breakers (84.5% to see one in 6 cards), including four Kaiju that Tribute past protection, and any two Level 8s are lethal through Draglubion into Numeron.",
@@ -1281,7 +1395,15 @@
           "Harpie's Feather Duster",
           "Ash Blossom & Joyous Spring"
         ],
-        "breakerCount": 10
+        "breakers": [
+          "Dogoran, the Mad Flame Kaiju",
+          "Gadarla, the Mystery Dust Kaiju",
+          "Gameciel, the Sea Turtle Kaiju",
+          "Harpie's Feather Duster",
+          "Interrupted Kaiju Slumber",
+          "Lightning Storm",
+          "Raigeki"
+        ]
       }
     }
   },
