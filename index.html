@@ -546,6 +546,46 @@
   .guest-extras .guest-profile .insight .k{font-size:1.1rem;}
   .guest-extras .insight p{font-size:0.88rem;color:var(--parchment-dim);line-height:1.55;}
   .guest-extras .guest-sub{font-size:1.15rem;margin-top:32px;}
+  /* Brother's Decks: playstyle / era / debut cards */
+  .gp-heading{margin-top:44px;}
+  .gp-heading .chapter-no{font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);}
+  .gp-heading .guest-sub{font-family:var(--font-display);font-size:clamp(1.5rem,3vw,2rem);margin-top:6px;}
+  .gp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px;margin-top:20px;}
+  .gp-card{position:relative;border:1px solid var(--line);border-radius:6px;overflow:hidden;
+    background:linear-gradient(180deg,var(--ink-card),var(--ink-raised, #15130f));
+    box-shadow:0 18px 40px -24px rgba(0,0,0,0.9);transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease;}
+  .gp-card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,transparent,var(--gold-bright),transparent);z-index:2;}
+  .gp-card:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 24px 50px -22px rgba(201,162,75,0.35);}
+  .gp-head{position:relative;display:block;width:100%;height:150px;padding:0;border:0;cursor:pointer;background:#000;overflow:hidden;color:inherit;text-align:left;}
+  .gp-head img{width:100%;height:100%;object-fit:cover;object-position:center 22%;filter:brightness(0.6) saturate(1.1);transform:scale(1.04);transition:transform .6s ease,filter .4s ease;}
+  .gp-card:hover .gp-head img{transform:scale(1.1);filter:brightness(0.75) saturate(1.2);}
+  .gp-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,10,8,0) 20%,rgba(11,10,8,0.92) 100%);}
+  .gp-title{position:absolute;left:20px;right:20px;bottom:14px;}
+  .gp-kicker{font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold-bright);text-shadow:0 1px 6px #000;}
+  .gp-title h4{font-family:var(--font-display);font-size:1.7rem;line-height:1.1;margin-top:4px;text-shadow:0 2px 14px rgba(0,0,0,0.95);}
+  .gp-body{padding:6px 20px 22px;}
+  .gp-block{padding-top:16px;margin-top:16px;border-top:1px dashed var(--line);}
+  .gp-block:first-child{border-top:0;margin-top:4px;}
+  .gp-label{display:block;font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--parchment-faint);margin-bottom:10px;}
+  .gp-block p{font-size:0.88rem;line-height:1.6;color:var(--parchment-dim);margin-top:10px;}
+  .gp-block .gp-also b{color:var(--parchment);font-weight:600;}
+  .gp-badges{display:flex;flex-wrap:wrap;gap:8px;}
+  .gp-badge{font-family:var(--font-mono);font-size:0.68rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;
+    padding:7px 13px;border-radius:999px;border:1px solid var(--gold);color:var(--gold-bright);background:rgba(201,162,75,0.08);}
+  .gp-badge.is-main{background:linear-gradient(135deg,var(--gold-bright),var(--gold));color:var(--ink);border-color:var(--gold-bright);box-shadow:0 0 18px rgba(232,198,121,0.35);}
+  .gp-era{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:4px;
+    background:radial-gradient(120% 140% at 0% 0%,rgba(232,198,121,0.18),transparent 60%),rgba(255,255,255,0.02);border:1px solid rgba(201,162,75,0.4);}
+  .gp-era-name{font-family:var(--font-display);font-size:1.45rem;line-height:1;color:var(--gold-bright);}
+  .gp-era-years{font-family:var(--font-mono);font-size:0.68rem;letter-spacing:0.08em;color:var(--parchment-dim);white-space:nowrap;}
+  .gp-era.is-none{background:transparent;border-style:dashed;border-color:var(--line);}
+  .gp-era.is-none .gp-era-name{color:var(--parchment-dim);font-size:1.2rem;}
+  .gp-era-mech{display:inline-block;margin-top:8px;font-family:var(--font-mono);font-size:0.62rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);}
+  .gp-timeline{list-style:none;margin:0;padding:0 0 0 2px;position:relative;}
+  .gp-timeline::before{content:"";position:absolute;left:21px;top:8px;bottom:8px;width:1px;background:linear-gradient(var(--gold),rgba(201,162,75,0.15));}
+  .gp-timeline li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;padding:6px 0;position:relative;}
+  .gp-year{position:relative;z-index:1;font-family:var(--font-mono);font-size:0.66rem;font-weight:600;text-align:center;padding:4px 0;border-radius:3px;background:var(--ink);border:1px solid var(--gold);color:var(--gold-bright);}
+  .gp-timeline b{display:block;font-family:var(--font-display);font-size:1.05rem;color:var(--parchment);}
+  .gp-timeline li span:not(.gp-year){font-size:0.78rem;color:var(--parchment-faint);}
   .guest-tiles .collection-tile .chapter-no{font-size:0.6rem;letter-spacing:0.1em;}
 
   /* ---------- Factoids page ---------- */
@@ -2807,24 +2847,45 @@ function asset(path){
     (PS.styles || []).forEach(function(x){ styleName[x.id] = x.name; });
     var E = G.eras || {}, eraName = {};
     (E.eras || []).forEach(function(x){ eraName[x.id] = x.name + " (" + x.years + ")"; });
-    var grid = el("div", {class: "insights guest-profile"});
+    var grid = el("div", {class: "gp-grid"});
     slugs.forEach(function(s){
-      var box = el("div", {class: "insight"});
-      box.appendChild(text("h4", null, nm(s)));
+      var card = el("article", {class: "gp-card"});
+      var head = el("button", {class: "gp-head", type: "button", "data-deck": s, "aria-label": "Open " + nm(s) + " decklist"}, [
+        el("img", {src: asset("art/" + s + ".png"), alt: "", loading: "lazy"}),
+        el("div", {class: "gp-scrim"}),
+        el("div", {class: "gp-title"}, [text("span", "gp-kicker", DECK_INDEX[s].deck.style || ""), text("h4", null, nm(s))])
+      ]);
+      card.appendChild(head);
+      var body = el("div", {class: "gp-body"});
+      function block(label, kids){ var b = el("div", {class: "gp-block"}, [text("span", "gp-label", label)]); kids.forEach(function(k){ if (k) b.appendChild(k); }); body.appendChild(b); }
       var p = PS.decks && PS.decks[s];
       if (p){
-        box.appendChild(text("div", "k", styleName[p.style] + (p.also ? " + " + styleName[p.also] : "")));
-        box.appendChild(text("p", null, p.why));
-        if (p.also) box.appendChild(text("p", null, "Also " + styleName[p.also] + ": " + p.alsoWhy));
+        var badges = el("div", {class: "gp-badges"}, [text("span", "gp-badge is-main", styleName[p.style])]);
+        if (p.also) badges.appendChild(text("span", "gp-badge", "+ " + styleName[p.also]));
+        block("Playstyle", [badges, text("p", null, p.why), p.also ? el("p", {class: "gp-also"}, [text("b", null, styleName[p.also] + ": "), document.createTextNode(p.alsoWhy)]) : null]);
       }
       var er = E.decks && E.decks[s], sk = E.skip && E.skip[s];
-      if (er) box.appendChild(text("p", null, "Anime era: " + eraName[er.era] + ". " + er.tie));
-      else if (sk) box.appendChild(text("p", null, "Anime era: none. " + sk));
+      if (er){
+        var ex = (E.eras || []).filter(function(x){ return x.id === er.era; })[0] || {};
+        block("Anime era", [el("div", {class: "gp-era"}, [text("span", "gp-era-name", ex.name || er.era), text("span", "gp-era-years", ex.years || "")]),
+          ex.mech ? text("span", "gp-era-mech", ex.mech) : null, text("p", null, er.tie)]);
+      } else if (sk){
+        block("Anime era", [el("div", {class: "gp-era is-none"}, [text("span", "gp-era-name", "No anime deck"), text("span", "gp-era-years", "Not in the anime")]), text("p", null, sk)]);
+      }
       var rel = E.release && E.release[s];
-      if (rel) box.appendChild(text("p", null, "Archetype debut (TCG): " + rel.map(function(a){ return a.a + " " + fmtD(a.date) + " (" + a.card + ")"; }).join(" · ") + "."));
-      grid.appendChild(box);
+      if (rel){
+        var tl = el("ol", {class: "gp-timeline"});
+        rel.slice().sort(function(a, z){ return a.date < z.date ? -1 : 1; }).forEach(function(a){
+          tl.appendChild(el("li", null, [text("span", "gp-year", a.date.slice(0, 4)),
+            el("div", null, [text("b", null, a.a), text("span", null, fmtD(a.date) + " · " + a.card)])]));
+        });
+        block("Archetype debut (TCG)", [tl]);
+      }
+      card.appendChild(body);
+      grid.appendChild(card);
     });
-    s3.appendChild(text("h4", "guest-sub", "Playstyle, anime era and debut"));
+    var gh = el("div", {class: "gp-heading"}, [text("span", "chapter-no", "Identity"), text("h4", "guest-sub", "Playstyle, anime era and debut")]);
+    s3.appendChild(gh);
     s3.appendChild(grid);
     wrap.appendChild(s3);
     page.appendChild(wrap);
