@@ -542,7 +542,17 @@ def build(allow_offline):
     # render the page
     js = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = open(P("build/template.html"), encoding="utf8").read()
-    for key, val in {"COLLECTIONS": js(collections), "DECKLISTS": js({s: decklists[s] for s in all_slugs}), "GUESTS": js(guest_page),
+    # reference guides: reference-guides/<slug>_referenceGuide.pdf (personal viewing) and
+    # reference-guides/<slug>_referenceGuide_forClaudeAi.md (for uploading to an AI)
+    refguides = {}
+    for slug in all_slugs:
+        pdf = P("reference-guides", f"{slug}_referenceGuide.pdf"); md = P("reference-guides", f"{slug}_referenceGuide_forClaudeAi.md")
+        if not (os.path.exists(pdf) and os.path.exists(md)):
+            warn(f"{slug}: no reference guide pair in reference-guides/ (needs both the .pdf and the _forClaudeAi.md)"); continue
+        head = open(md, encoding="utf8").readline()
+        m = re.search(r"\(v([0-9][0-9.]*)\)", head)
+        refguides[slug] = {"pdf": os.path.getsize(pdf), "md": os.path.getsize(md), "v": m.group(1) if m else None}
+    for key, val in {"COLLECTIONS": js(collections), "DECKLISTS": js({s: decklists[s] for s in all_slugs}), "GUESTS": js(guest_page), "REFGUIDES": js(refguides),
                      "YDK": js(dict(sorted(ydk_out.items()))), "NOTES": js(notes), "ANALYSIS": js(page_analysis),
                      "FACTOIDS": js(factoids(slugs, decklists, cards)),
                      "PLAYSTYLES": js(playstyles(slugs)),

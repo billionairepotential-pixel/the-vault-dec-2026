@@ -513,6 +513,18 @@
     border:1px solid var(--line);color:var(--parchment-dim);padding:5px 10px;border-radius:999px;
     background:var(--ink-raised);
   }
+  .refguide{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;}
+  .refguide .kc-label{flex-basis:100%;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--parchment-dim);opacity:.75;}
+  .rg-links{display:flex;gap:8px;}
+  .rg-btn{display:inline-flex;align-items:baseline;gap:8px;padding:7px 12px;border:1px solid var(--gold);border-radius:3px;
+    color:var(--gold-bright);text-decoration:none;background:rgba(201,162,75,0.07);font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.04em;
+    transition:background .2s,color .2s,transform .2s;}
+  .rg-btn b{font-weight:600;letter-spacing:0.08em;}
+  .rg-btn span{color:var(--parchment-faint);font-size:0.62rem;}
+  .rg-btn:hover{background:var(--gold);color:var(--ink);transform:translateY(-1px);}
+  .rg-btn:hover span{color:var(--ink);}
+  .rg-note{flex:1 1 220px;font-size:0.78rem;line-height:1.5;color:var(--parchment-faint);margin:0;}
+  .rg-note b{color:var(--parchment-dim);font-weight:600;}
   .deck-foot{
     display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;
     margin-top:auto;padding-top:14px;border-top:1px solid var(--line);
@@ -1247,6 +1259,9 @@ function asset(path){
   var ERAS = /*@ERAS@*/null;
   /* Guest chapter: decks shown on their own page, outside the collection (no scores, factoids or guides). */
   var GUESTS = /*@GUESTS@*/null;
+  /* Reference guides per deck: {slug: {pdf: bytes, md: bytes, v: version}} — files in reference-guides/ */
+  var REFGUIDES = /*@REFGUIDES@*/null;
+  var LIVE_URL = "https://billionairepotential-pixel.github.io/the-vault-dec-2026/";
   var DECK_INDEX = {};
   var totalDecks = COLLECTIONS.reduce(function(n, c){ return n + c.decks.length; }, 0);
 
@@ -1341,6 +1356,26 @@ function asset(path){
 
   /* ---------- Chapter pages ---------- */
   var mount = document.getElementById("chapterMount");
+  /* Reference guide downloads: the PDF is for reading, the Markdown copy is for uploading to an AI.
+     Offline copies link to the live site, so the big PDFs don't have to ship with them. */
+  function refGuideBlock(slug){
+    var R = REFGUIDES && REFGUIDES[slug]; if (!R) return null;
+    var base = (WEB_IMAGES ? "" : LIVE_URL) + "reference-guides/" + slug + "_referenceGuide";
+    function mb(n){ return n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB"; }
+    var pdf = el("a", {class: "rg-btn", href: base + ".pdf", target: "_blank", rel: "noopener",
+      title: "Reference guide (PDF) — for personal viewing"});
+    pdf.innerHTML = "<b>PDF</b><span>" + mb(R.pdf) + "</span>";
+    var md = el("a", {class: "rg-btn", href: base + "_forClaudeAi.md", download: "", target: "_blank", rel: "noopener",
+      title: "Reference guide (Markdown) — upload it to an AI so it understands the deck"});
+    md.innerHTML = "<b>MD</b><span>" + mb(R.md) + "</span>";
+    var box = el("div", {class: "refguide"});
+    box.appendChild(text("span", "kc-label", "Reference guide" + (R.v ? " · v" + R.v : "")));
+    box.appendChild(el("div", {class: "rg-links"}, [pdf, md]));
+    var note = el("p", {class: "rg-note"});
+    note.innerHTML = "<b>PDF</b> — for personal viewing. <b>MD</b> — for future AI uploads, to help an AI understand the deck.";
+    box.appendChild(note);
+    return box;
+  }
   function renderChapter(c, guest){
     var section = el("section", {id: "page-" + c.id, hidden: "hidden", class: guest ? "is-guest" : null});
     var head = el("div", {class: "chapter-head"});
@@ -1399,6 +1434,7 @@ function asset(path){
         d.style ? text("span", "deck-style", d.style) : null,
         text("p", "tagline", d.tagline),
         chips,
+        refGuideBlock(d.slug),
         foot
       ]);
       card.appendChild(artWrap);

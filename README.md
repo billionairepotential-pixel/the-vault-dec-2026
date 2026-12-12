@@ -66,6 +66,15 @@ Photos go in `art/` (deck photos) and `cards/` (card photos) at full quality. Th
 
 The `guests` block at the end of `content/decks.json` is a separate page for my brother's decks (Aromage Rikka, D/D/D, Odd-Eyes Z-ARC). Their lists come from `ydk/aromage-rikka.ydk`, `ydk/ddd.ydk` and `ydk/odd-eyes-z-arc.ydk` and their photos from `art/`, and they update the same way as any other deck: upload a new `.ydk` with the same file name. Guest decks have decklists, card text and `.ydk` downloads, plus their own analysis and factoids at the bottom of their page: they are scored with the same model and hand test (ratings, verdicts and role lists under `"guests"` in `content/analysis.json`), shown with where they would place among the collection, and counted the same way as the Factoids page (playstyles under `"guests"` in `content/playstyles.json`, anime eras and debut dates under `"guests"` in `content/eras.json`). They stay out of the collection's ranking and Factoids page, and the home page still counts twenty-one decks. Each also has a visual guide: its slides are under the deck's slug in `data/guides.json` (written from the brother's reference guides), and its card pictures are a sprite sheet in `cards/<slug>.webp` made from YGOPRODeck's card images (280×408 per card, 8 per row). To add a guest deck, add it to `guests.decks` with its own slug and put its `.ydk` and photo in `ydk/` and `art/`.
 
+## Reference guides
+
+Every deck card links to its reference guide in two formats, kept in `reference-guides/`:
+
+- `<slug>_referenceGuide.pdf` — **for personal viewing** (opens in the browser).
+- `<slug>_referenceGuide_forClaudeAi.md` — **for future AI uploads**: give this file to an AI so it understands the deck.
+
+To update a guide, replace both files with the same names (the slug is the deck's slug in `content/decks.json`, e.g. `horus-mitsurugi`). The build reads the version from the Markdown title line (`(v8.0)`) and the file sizes, and warns when a deck is missing either file. The offline copies link to these files on the live site instead of including them.
+
 ## Offline copies
 
 The [offline release](https://github.com/billionairepotential-pixel/the-vault-dec-2026/releases/tag/offline) always has the latest:
