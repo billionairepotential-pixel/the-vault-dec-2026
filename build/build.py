@@ -455,6 +455,12 @@ def build(allow_offline):
                 continue
             for k, n in kc.items():
                 if per.get(k, 0) < n: warn(f"{deck['name']}: best opening hand shows {n}× {k}, but the deck runs {per.get(k, 0)}")
+            eb = deck.get("endBoard")
+            if not eb: warn(f"{deck['name']}: no ideal end board (\"endBoard\") in content/decks.json")
+            else:
+                for c in eb.get("cards", []):
+                    if c.get("z", "field") not in ("field", "set", "hand", "gy"): error(f"{deck['name']}: end board zone \"{c.get('z')}\" should be field, set, hand or gy")
+                    if c["n"] not in per: warn(f"{deck['name']}: the ideal end board shows {c['n']}, which isn't in the deck")
             a = analysis["decks"].get(slug)
             if not a: error(f"{deck['name']}: no entry in content/analysis.json"); continue
             roles = a["roles"]; inrole = set(roles["starters"]) | set(roles["pieces"]) | set(roles["interaction"]) | set(roles.get("breakers", []))

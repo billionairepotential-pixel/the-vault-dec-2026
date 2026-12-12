@@ -20,7 +20,29 @@
             "Ash Blossom & Joyous Spring",
             "Super Polymerization"
           ],
-          "updated": "2026-11-11"
+          "updated": "2026-11-11",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "Diabell, Queen of the White Forest",
+                "z": "field"
+              },
+              {
+                "n": "Diabellze the White Witch",
+                "z": "field"
+              },
+              {
+                "n": "Diabellstar Vengeance",
+                "z": "field"
+              },
+              {
+                "n": "Witch of the White Forest",
+                "z": "hand"
+              }
+            ],
+            "note": "Diabellze stops their effects destroying your monsters. When they activate something, the Queen discards Witch to bring out Silvera, which flips their face-up monsters face-down. Vengeance can pay half your LP to destroy 1 of their cards."
+          }
         },
         {
           "slug": "horus-mitsurugi",
@@ -34,7 +56,37 @@
             "Mitsurugi Ritual",
             "Infinite Impermanence"
           ],
-          "updated": "2026-12-07"
+          "updated": "2026-12-07",
+          "endBoard": {
+            "line": "Lines A + B",
+            "cards": [
+              {
+                "n": "Ame no Murakumo no Mitsurugi",
+                "z": "field"
+              },
+              {
+                "n": "Futsu no Mitama no Mitsurugi",
+                "z": "field"
+              },
+              {
+                "n": "Imsety, Glory of Horus",
+                "z": "field"
+              },
+              {
+                "n": "Hapi, Guidance of Horus",
+                "z": "field"
+              },
+              {
+                "n": "King's Sarcophagus",
+                "z": "field"
+              },
+              {
+                "n": "Walls of the Imperial Tomb",
+                "z": "field"
+              }
+            ],
+            "note": "The guide's normal going-first board. Murakumo makes their first activation each turn cost a discard or be negated, Futsu revives a Reptile when they Special Summon, and effects that destroy without targeting can't destroy Imsety or Hapi."
+          }
         },
         {
           "slug": "kashtira-maliss",
@@ -48,7 +100,25 @@
             "Ash Blossom & Joyous Spring",
             "Infinite Impermanence"
           ],
-          "updated": "2026-11-11"
+          "updated": "2026-11-11",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "Maliss <Q> Hearts Crypter",
+                "z": "field"
+              },
+              {
+                "n": "Maliss <Q> Red Ransom",
+                "z": "field"
+              },
+              {
+                "n": "Maliss in Underground",
+                "z": "field"
+              }
+            ],
+            "note": "Hearts Crypter can banish 1 card on the field on either turn, and that can't be negated. Underground makes their monsters attack only your Maliss Links. You keep your other 4 cards in hand."
+          }
         },
         {
           "slug": "runick-typhoon",
@@ -62,7 +132,33 @@
             "Runick Tip",
             "Runick Flashing Fire"
           ],
-          "updated": "2026-11-30"
+          "updated": "2026-11-30",
+          "endBoard": {
+            "line": "Plan A",
+            "cards": [
+              {
+                "n": "Inspector Boarder",
+                "z": "field"
+              },
+              {
+                "n": "Munin the Runick Wings",
+                "z": "field"
+              },
+              {
+                "n": "Runick Fountain",
+                "z": "field"
+              },
+              {
+                "n": "Super Polymerization",
+                "z": "set"
+              },
+              {
+                "n": "Runick Flashing Fire",
+                "z": "hand"
+              }
+            ],
+            "note": "Boarder limits how many monster effects they can activate. On their turn Flashing Fire destroys a Special Summoned monster, Super Polymerization fuses away 2 of their monsters with no response, and Fountain recycles your used Runick Spells to draw."
+          }
         },
         {
           "slug": "ryu-ge-mitsurugi",
@@ -76,7 +172,29 @@
             "Mitsurugi Magatama",
             "Infinite Impermanence"
           ],
-          "updated": "2026-11-17"
+          "updated": "2026-11-17",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "Ame no Murakumo no Mitsurugi",
+                "z": "field"
+              },
+              {
+                "n": "Futsu no Mitama no Mitsurugi",
+                "z": "field"
+              },
+              {
+                "n": "Mitsurugi no Mikoto, Saji",
+                "z": "field"
+              },
+              {
+                "n": "Mitsurugi Magatama",
+                "z": "set"
+              }
+            ],
+            "note": "Murakumo makes their activations cost a discard or be negated, and Futsu revives a Reptile when they Special Summon. On their Main Phase, Magatama Tributes Saji to destroy 1 face-up card, and Saji searches again."
+          }
         }
       ]
     },
@@ -99,7 +217,29 @@
             "Ash Blossom & Joyous Spring",
             "Infinite Impermanence"
           ],
-          "updated": "2026-12-07"
+          "updated": "2026-12-07",
+          "endBoard": {
+            "line": "Line B",
+            "cards": [
+              {
+                "n": "Scareclaw Tri-Heart",
+                "z": "field"
+              },
+              {
+                "n": "Kashtira Fenrir",
+                "z": "field"
+              },
+              {
+                "n": "Scareclaw Acro",
+                "z": "field"
+              },
+              {
+                "n": "Scareclaw Astra",
+                "z": "field"
+              }
+            ],
+            "note": "Scareclaw Kashtira arrives on their turn. Any monster that battles your Scareclaw or Kashtira monsters has its effects negated for that turn."
+          }
         },
         {
           "slug": "earthbound-resonator",
@@ -113,7 +253,29 @@
             "Ash Blossom & Joyous Spring",
             "Infinite Impermanence"
           ],
-          "updated": "2026-11-14"
+          "updated": "2026-11-14",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "The Crimson King",
+                "z": "field"
+              },
+              {
+                "n": "Scarred Dragon Archfiend",
+                "z": "field"
+              },
+              {
+                "n": "Crimson Gaia",
+                "z": "field"
+              },
+              {
+                "n": "Earthbound Immortal Red Nova",
+                "z": "hand"
+              }
+            ],
+            "note": "When they activate a monster effect, Crimson King banishes itself to Summon Red Dragon Archfiend at double ATK. In either Main Phase, Red Nova turns Scarred into Red Nova Dragon."
+          }
         },
         {
           "slug": "primite-blue-eyes",
@@ -127,7 +289,25 @@
             "Ash Blossom & Joyous Spring",
             "Infinite Impermanence"
           ],
-          "updated": "2026-11-14"
+          "updated": "2026-11-14",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "Blue-Eyes Spirit Dragon",
+                "z": "field"
+              },
+              {
+                "n": "Blue-Eyes White Dragon",
+                "z": "field"
+              },
+              {
+                "n": "True Light",
+                "z": "field"
+              }
+            ],
+            "note": "Spirit Dragon negates a GY effect once per turn and stops either player Special Summoning 2+ monsters at once. On either turn it can become Lightstorm Dragon or Crimson Dragon. True Light stops them targeting Blue-Eyes White Dragon."
+          }
         },
         {
           "slug": "swordsoul-tenyi",
@@ -141,7 +321,21 @@
             "Ash Blossom & Joyous Spring",
             "Infinite Impermanence"
           ],
-          "updated": "2026-11-30"
+          "updated": "2026-11-30",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "Swordsoul Grandmaster - Chixiao",
+                "z": "field"
+              },
+              {
+                "n": "Swordsoul Supreme Sovereign - Chengying",
+                "z": "field"
+              }
+            ],
+            "note": "On their turn Chixiao banishes Mo Ye or Taia from your GY to negate a monster's effects, and that banish makes Chengying remove 1 card from their field and 1 from their GY."
+          }
         }
       ]
     },
@@ -164,7 +358,25 @@
             "Ash Blossom & Joyous Spring",
             "Infinite Impermanence"
           ],
-          "updated": "2026-11-11"
+          "updated": "2026-11-11",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "Swordsoul Sinister Sovereign - Qixing Longyuan",
+                "z": "field"
+              },
+              {
+                "n": "Swordsoul Grandmaster - Chixiao",
+                "z": "field"
+              },
+              {
+                "n": "Swordsoul Blackout",
+                "z": "set"
+              }
+            ],
+            "note": "Qixing banishes a monster they Special Summon and a Spell or Trap they activate, for 1200 damage each time. Chixiao negates a monster by banishing Taia or Mo Ye from your GY."
+          }
         },
         {
           "slug": "synchron",
@@ -178,7 +390,33 @@
             "Infinite Impermanence",
             "Forbidden Droplet"
           ],
-          "updated": "2026-12-07"
+          "updated": "2026-12-07",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "Clear Wing Synchro Dragon",
+                "z": "field"
+              },
+              {
+                "n": "Accel Synchro Stardust Dragon",
+                "z": "field"
+              },
+              {
+                "n": "Scrap Synchron",
+                "z": "field"
+              },
+              {
+                "n": "Stardust Synchron",
+                "z": "field"
+              },
+              {
+                "n": "Assault Synchron",
+                "z": "field"
+              }
+            ],
+            "note": "Clear Wing negates a Level 5+ monster effect. On their turn Accel becomes Stardust Dragon (negates destruction), then Scrap + Clear Wing make Draco Berserker (banishes a monster effect)."
+          }
         },
         {
           "slug": "ignister",
@@ -192,7 +430,33 @@
             "Ash Blossom & Joyous Spring",
             "Infinite Impermanence"
           ],
-          "updated": "2026-11-17"
+          "updated": "2026-11-17",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "Allied Code Talker @Ignister",
+                "z": "field"
+              },
+              {
+                "n": "Transcode Talker",
+                "z": "field"
+              },
+              {
+                "n": "Wind Pegasus @Ignister",
+                "z": "field"
+              },
+              {
+                "n": "Achichi @Ignister",
+                "z": "hand"
+              },
+              {
+                "n": "A.I. Meet You",
+                "z": "hand"
+              }
+            ],
+            "note": "When they activate a card or effect, Allied Tributes Transcode to negate it and banish that card. Linked to each other, Allied and Transcode gain 500 ATK and can't be targeted."
+          }
         }
       ]
     },
@@ -214,7 +478,21 @@
             "Effect Veiler",
             "Super Polymerization"
           ],
-          "updated": "2026-12-07"
+          "updated": "2026-12-07",
+          "endBoard": {
+            "line": "Line B",
+            "cards": [
+              {
+                "n": "Mirrorjade the Iceblade Dragon",
+                "z": "field"
+              },
+              {
+                "n": "Aluber the Jester of Despia",
+                "z": "gy"
+              }
+            ],
+            "note": "On their turn Mirrorjade banishes a monster and you fuse away another. If they remove Mirrorjade with a card effect, it destroys all their monsters in the End Phase and Aluber comes back to negate a monster."
+          }
         },
         {
           "slug": "dinomorphia-ryzeal",
@@ -227,7 +505,25 @@
             "Effect Veiler",
             "Super Polymerization"
           ],
-          "updated": "2026-12-07"
+          "updated": "2026-12-07",
+          "endBoard": {
+            "line": "Line B",
+            "cards": [
+              {
+                "n": "Ryzeal Detonator",
+                "z": "field"
+              },
+              {
+                "n": "Ryzeal Duo Drive",
+                "z": "field"
+              },
+              {
+                "n": "Ice Ryzeal",
+                "z": "hand"
+              }
+            ],
+            "note": "When they activate a card or effect, Detonator detaches a material to destroy 1 card on the field. It can also detach to protect your Xyz Monsters from destruction."
+          }
         },
         {
           "slug": "metalmorph-fiendsmith",
@@ -240,7 +536,21 @@
             "Infinite Impermanence",
             "Ash Blossom & Joyous Spring"
           ],
-          "updated": "2026-11-17"
+          "updated": "2026-11-17",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "Metalzoa X",
+                "z": "field"
+              },
+              {
+                "n": "Red-Eyes Metal Claws Dragon",
+                "z": "field"
+              }
+            ],
+            "note": "Twice per turn, when they activate a monster effect or a Spell, Metalzoa X (3400, protected) destroys 1 of their face-up monsters. Your Normal Summon is still free, and Metal Claws is ready to become Fullmetal next turn."
+          }
         }
       ]
     },
@@ -262,7 +572,29 @@
             "Ash Blossom & Joyous Spring",
             "Infinite Impermanence"
           ],
-          "updated": "2026-11-11"
+          "updated": "2026-11-11",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "Blackwing Full Armor Master",
+                "z": "field"
+              },
+              {
+                "n": "Black-Winged Assault Dragon",
+                "z": "field"
+              },
+              {
+                "n": "Black Feather Whirlwind",
+                "z": "field"
+              },
+              {
+                "n": "Blackwing - Vata the Emblem of Wandering",
+                "z": "hand"
+              }
+            ],
+            "note": "Each monster effect they activate deals 700 damage and gives that monster a Wedge Counter. Full Armor Master takes control of one on your turn, and with 4 counters Assault Dragon can destroy the whole field."
+          }
         },
         {
           "slug": "radiant-typhoon",
@@ -275,7 +607,29 @@
             "Mystical Space Typhoon",
             "Ash Blossom & Joyous Spring"
           ],
-          "updated": "2026-11-14"
+          "updated": "2026-11-14",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "Radiant Typhoon Eldam",
+                "z": "field"
+              },
+              {
+                "n": "Radiant Typhoon Meghala",
+                "z": "field"
+              },
+              {
+                "n": "Radiant Typhoon Fonix, the Great Flame",
+                "z": "field"
+              },
+              {
+                "n": "Mystical Space Typhoon",
+                "z": "set"
+              }
+            ],
+            "note": "On their turn, Mystical Space Typhoon and Fonix together remove up to 3 of their cards."
+          }
         },
         {
           "slug": "lunalight",
@@ -288,7 +642,25 @@
             "Ash Blossom & Joyous Spring",
             "Infinite Impermanence"
           ],
-          "updated": "2026-11-17"
+          "updated": "2026-11-17",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "Lunalight Liger Dancer",
+                "z": "field"
+              },
+              {
+                "n": "Polymerization",
+                "z": "hand"
+              },
+              {
+                "n": "Lunalight Gold Leo",
+                "z": "hand"
+              }
+            ],
+            "note": "Liger Dancer (3800) is unaffected by every card that isn't a Lunalight. On either turn it sends a Lunalight from your Extra Deck to destroy all their Special Summoned monsters."
+          }
         }
       ]
     },
@@ -310,7 +682,29 @@
             "Infinite Impermanence",
             "Evenly Matched"
           ],
-          "updated": "2026-12-07"
+          "updated": "2026-12-07",
+          "endBoard": {
+            "line": "Line A",
+            "cards": [
+              {
+                "n": "Gigantic Spright",
+                "z": "field"
+              },
+              {
+                "n": "Spright Red",
+                "z": "field"
+              },
+              {
+                "n": "Spright Carrot",
+                "z": "field"
+              },
+              {
+                "n": "Spright Smashers",
+                "z": "set"
+              }
+            ],
+            "note": "Red Tributes Gigantic to negate and destroy a monster. Carrot Tributes another 2 to negate a Spell or Trap. Smashers banishes one of their cards."
+          }
         },
         {
           "slug": "gren-maju",
@@ -323,7 +717,29 @@
             "Macro Cosmos",
             "Solemn Judgment"
           ],
-          "updated": "2026-12-01"
+          "updated": "2026-12-01",
+          "endBoard": {
+            "line": "Plan A",
+            "cards": [
+              {
+                "n": "Inspector Boarder",
+                "z": "field"
+              },
+              {
+                "n": "Dimensional Fissure",
+                "z": "field"
+              },
+              {
+                "n": "Macro Cosmos",
+                "z": "field"
+              },
+              {
+                "n": "Solemn Judgment",
+                "z": "set"
+              }
+            ],
+            "note": "With no Ritual, Fusion, Synchro, Xyz, Pendulum or Link Monster on the field, they can't activate monster effects at all, and every card they lose is banished. Solemn Judgment answers anything else they try."
+          }
         },
         {
           "slug": "8-axis",
@@ -336,7 +752,33 @@
             "Gizmek Orochi, the Serpentron Sky Slasher",
             "Imsety, Glory of Horus"
           ],
-          "updated": "2026-12-07"
+          "updated": "2026-12-07",
+          "endBoard": {
+            "line": "Plan C",
+            "cards": [
+              {
+                "n": "Kashtira Fenrir",
+                "z": "field"
+              },
+              {
+                "n": "Imsety, Glory of Horus",
+                "z": "field"
+              },
+              {
+                "n": "Hapi, Guidance of Horus",
+                "z": "field"
+              },
+              {
+                "n": "King's Sarcophagus",
+                "z": "field"
+              },
+              {
+                "n": "Ash Blossom & Joyous Spring",
+                "z": "hand"
+              }
+            ],
+            "note": "The guide's going-first plan (8 Axis is built mostly to go second). Fenrir banishes a face-up card face-down when they activate a monster effect. You can turn Imsety + Hapi into Number 23: Lancelot for a negate instead."
+          }
         }
       ]
     }

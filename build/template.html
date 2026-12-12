@@ -513,6 +513,13 @@
     border:1px solid var(--line);color:var(--parchment-dim);padding:5px 10px;border-radius:999px;
     background:var(--ink-raised);
   }
+  .end-board{display:flex;flex-direction:column;gap:8px;}
+  .end-board .kc-label{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--parchment-dim);opacity:.75;}
+  .eb-chips{display:flex;flex-wrap:wrap;gap:8px;}
+  .eb-chip{border-color:rgba(201,162,75,.55);color:var(--parchment);background:rgba(201,162,75,.08);display:inline-flex;align-items:baseline;gap:7px;}
+  .eb-chip.eb-off{border-style:dashed;border-color:var(--line);color:var(--parchment-dim);background:var(--ink-raised);}
+  .eb-zone{font-style:normal;font-size:0.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);opacity:.85;}
+  .eb-note{margin:0;font-size:0.84rem;line-height:1.6;color:var(--parchment-faint);max-width:68ch;}
   .refguide{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;}
   .refguide .kc-label{flex-basis:100%;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--parchment-dim);opacity:.75;}
   .rg-links{display:flex;gap:8px;}
@@ -1543,6 +1550,23 @@ function asset(path){
         Object.keys(kc).forEach(function(k){ chips.appendChild(text("span", "chip", kc[k] > 1 ? k + " ×" + kc[k] : k)); });
       }
 
+      /* Ideal end board: the board the deck's main going-first line ends on, as its reference guide states it. */
+      var endBoard = null, EB = d.endBoard;
+      if (EB && EB.cards && EB.cards.length){
+        var ZONE = {set: "Set", hand: "in hand", gy: "in GY"};
+        endBoard = el("div", {class: "end-board", "aria-label": "Ideal end board"});
+        endBoard.appendChild(text("span", "kc-label", "Ideal end board" + (EB.line ? " · " + EB.line + " of the guide" : "")));
+        var ebChips = el("div", {class: "eb-chips"});
+        EB.cards.forEach(function(c){
+          var chip = el("span", {class: "chip eb-chip" + (c.z && c.z !== "field" ? " eb-off" : "")});
+          chip.appendChild(document.createTextNode(c.n));
+          if (ZONE[c.z]) chip.appendChild(text("em", "eb-zone", ZONE[c.z]));
+          ebChips.appendChild(chip);
+        });
+        endBoard.appendChild(ebChips);
+        if (EB.note) endBoard.appendChild(text("p", "eb-note", EB.note));
+      }
+
       var counts = el("div", {class: "deck-counts"});
       counts.innerHTML = "<b>" + d.main + "</b> Main &nbsp;·&nbsp; <b>" + d.extra + "</b> Extra<br>" + d.breakdown;
       if (d.updated) counts.appendChild(text("span", "deck-updated", "List updated " + fmtDate(d.updated)));
@@ -1571,6 +1595,7 @@ function asset(path){
         d.style ? text("span", "deck-style", d.style) : null,
         text("p", "tagline", d.tagline),
         chips,
+        guest ? null : endBoard,
         refGuideBlock(d.slug),
         guest ? null : flyerBlock(d),
         foot

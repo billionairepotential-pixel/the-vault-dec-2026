@@ -75,6 +75,16 @@ Every deck card links to its reference guide in two formats, kept in `reference-
 
 To update a guide, replace both files with the same names (the slug is the deck's slug in `content/decks.json`, e.g. `horus-mitsurugi`). The build reads the version from the Markdown title line (`(v8.0)`) and the file sizes, and warns when a deck is missing either file. The offline copies link to these files on the live site instead of including them.
 
+## Ideal end board
+
+Each collection deck card shows an **Ideal end board** under "Best opening hand": the board its main going-first line ends on, taken from the deck's reference guide (the label names the line). It lives in `content/decks.json` as `endBoard`:
+
+```json
+"endBoard": {"line": "Line A", "cards": [{"n": "Card name", "z": "field"}], "note": "What the board does on their turn."}
+```
+
+`z` is `field`, `set`, `hand` or `gy`. The build warns if a card isn't in the deck. When a deck's combo lines change, update this too.
+
 ## Flyers
 
 Each collection deck shows its flyers on its card: the portrait **Deck Profile** and the two-slide **alternate flyer** (title slide, then decklist slide). Click a preview to view it full screen, or use ↓ to download it.
