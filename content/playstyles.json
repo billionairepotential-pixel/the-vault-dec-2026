@@ -145,5 +145,23 @@
    "style": "aggro",
    "why": "A going-second Rank 8 OTK into a 9,000 ATK Numeron Dragon."
   }
+ },
+ "guests": {
+  "aromage-rikka": {
+   "style": "control",
+   "why": "Keeps its Life Points ahead, then uses every LP gain to fuel Dried Winds removal and Aroma Garden, with Rikka Princess as a negate."
+  },
+  "ddd": {
+   "style": "combo",
+   "also": "control",
+   "why": "Long Pendulum, Fusion and Contract chains from Dark Contract with the Gate or Machinex into a board of D/D/D kings.",
+   "alsoWhy": "Dark Contract with the Witch, D/D/D Headhunt and Machinex destroy or steal the opponent's cards on their turn."
+  },
+  "odd-eyes-z-arc": {
+   "style": "combo",
+   "also": "aggro",
+   "why": "Pendulum Summons that climb into Fusion, Synchro and Xyz Dragons, searched by the Four Heavenly Dragons, Astrograph Sorcerer and Spiral Flame Strike.",
+   "alsoWhy": "Pendulum Summoned Odd-Eyes Pendulum Dragon, Four Heavenly Dragons gains ATK from the Pendulum Scales and doubles the battle damage it deals."
+  }
  }
 }

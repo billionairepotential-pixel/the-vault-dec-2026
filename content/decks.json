@@ -346,7 +346,7 @@
     "no": "Guest chapter",
     "title": "Brother's Decks",
     "family": "Guest chapter — the three decks my brother plays.",
-    "intro": "Three decks built for my brother: Aromage Rikka, D/D/D and Odd-Eyes Z-ARC. They sit outside the twenty-one-deck collection, so they aren't scored on the Analysis page or counted in the Factoids.",
+    "intro": "Three decks built for my brother: Aromage Rikka, D/D/D and Odd-Eyes Z-ARC. They sit outside the twenty-one-deck collection, so they're scored and counted further down this page with the same methods, but kept off the collection's Analysis and Factoids pages.",
     "decks": [
       {
         "slug": "aromage-rikka",

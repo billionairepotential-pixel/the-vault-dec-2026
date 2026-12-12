@@ -541,6 +541,11 @@
   .guest-tiles .collection-tile .art{aspect-ratio:4/5;}
   .guest-tiles .collection-tile .meta{padding:14px;}
   .guest-tiles .collection-tile h3{font-size:1.05rem;}
+  .guest-extras .an-section > .chapter-no{font-family:var(--font-mono);font-size:0.7rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:8px;}
+  .guest-extras .insight .k{font-family:var(--font-display);font-size:1.6rem;line-height:1.1;color:var(--gold-bright);}
+  .guest-extras .guest-profile .insight .k{font-size:1.1rem;}
+  .guest-extras .insight p{font-size:0.88rem;color:var(--parchment-dim);line-height:1.55;}
+  .guest-extras .guest-sub{font-size:1.15rem;margin-top:32px;}
   .guest-tiles .collection-tile .chapter-no{font-size:0.6rem;letter-spacing:0.1em;}
 
   /* ---------- Factoids page ---------- */
@@ -2686,6 +2691,140 @@ function asset(path){
   });
   var rT = null;
   window.addEventListener("resize", function(){ if (gEl.hidden || !gSlides.length) return; clearTimeout(rT); rT = setTimeout(renderSlide, 120); });
+
+  /* ---------- Brother's Decks: analysis and factoids for the guest chapter ----------
+     Scored with the same model and hand test as the collection, but kept out of its ranking. */
+  (function renderGuestExtras(){
+    var G = GUESTS; if (!G || !G.analysis) return;
+    var page = document.getElementById("page-" + G.id); if (!page) return;
+    var GA = G.analysis, slugs = G.decks.map(function(d){ return d.slug; }).filter(function(s){ return GA[s]; });
+    function nm(s){ return DECK_INDEX[s].deck.name; }
+    function list(a){ return a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]; }
+    function fmtD(iso){ var m = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]; return m[+iso.slice(5, 7) - 1] + " " + (+iso.slice(8, 10)) + ", " + iso.slice(0, 4); }
+    function ord(n){ var v = n % 100; return n + (v >= 11 && v <= 13 ? "th" : ["th","st","nd","rd"][n % 10] || "th"); }
+    var LBL = {cons: "Consistency", ceil: "Ceiling", floor: "Floor", g1: "Going first", g2: "Going second",
+               res: "Resilience", int: "Interaction", meta: "Meta fit"};
+    var wrap = el("div", {class: "guest-extras"});
+
+    /* 1. scores */
+    var s1 = el("section", {class: "an-section", id: "guest-analysis"});
+    s1.appendChild(text("span", "chapter-no", "Analysis"));
+    s1.appendChild(text("h3", null, "How the three decks score"));
+    s1.appendChild(text("p", "sub", "Scored exactly like the collection: the same eight ratings, turn versatility and exact hand test, on the same scale. They are kept out of the collection's ranking, so each deck shows where it would place among the " + G.collectionSize + " collection decks instead."));
+    var order = slugs.slice().sort(function(a, z){ return GA[z].overall - GA[a].overall; });
+    order.forEach(function(s, i){
+      var d = GA[s], tr = tierOf(d.overall);
+      s1.appendChild(el("div", {class: "rank-row"}, [
+        text("span", "rk", String(i + 1)),
+        el("div", {class: "nm"}, [deckBtn(s), text("small", null, tr.t + " · " + tr.d + " · would place " + ord(d.wouldRank) + " of " + (G.collectionSize + 1))]),
+        bar(d.overall, 10), text("span", "val", d.overall.toFixed(2))
+      ]));
+    });
+    wrap.appendChild(s1);
+
+    /* 2. deck by deck (same layout as the Analysis page) */
+    var s2 = el("section", {class: "an-section"});
+    s2.appendChild(text("h3", null, "Deck by deck"));
+    s2.appendChild(text("p", "sub", "Going first, going second and interaction blend the written rating 50/50 with the hand test. Predictions assume an experienced pilot in the current format."));
+    order.forEach(function(s){
+      var d = GA[s], tr = tierOf(d.overall), o = d.odds;
+      var card = el("article", {class: "deck-an", id: "an-" + s});
+      var h4 = el("h4"); h4.appendChild(deckBtn(s));
+      card.appendChild(el("div", {class: "deck-an-head"}, [
+        text("div", "big", "#" + d.wouldRank),
+        el("div", null, [h4, text("div", "meta", tr.t + " · " + tr.d + " · would place " + ord(d.wouldRank) + " among the collection")]),
+        el("div", {class: "score-badge"}, [text("div", "n", d.overall.toFixed(2)), text("div", "t", "Overall")])
+      ]));
+      var left = el("div"), rs = el("div", {class: "ratings"});
+      Object.keys(LBL).forEach(function(k){
+        rs.appendChild(el("div", {class: "rating"}, [text("span", "l", LBL[k]), bar(d[k], 10), text("span", "v", d[k].toFixed(1))]));
+      });
+      rs.appendChild(el("div", {class: "rating is-info"}, [text("span", "l", "Difficulty"), bar(d.diff, 10), text("span", "v", String(d.diff))]));
+      left.appendChild(rs);
+      var od = el("div", {class: "odds"});
+      [[o.brick5, "brick rate (5 cards)"], [o.starter5, "one-card starter in opening 5"], [o.ideal5, "play + interaction in opening 5"],
+       [o.int6, "interaction in 6 going second"], [o.int6x2, "2+ interaction in 6"], [o.breaker6, "board breaker in 6"],
+       [o.thru1, "plays through one hand trap (5 cards)"], [o.surv5, "full board through hand traps (5 cards)"], [o.strong6, "strong going-second hand (6 cards)"]]
+      .forEach(function(x){ od.appendChild(el("div", {class: "odd"}, [text("div", "n", x[0].toFixed(1) + "%"), text("div", "l", x[1])])); });
+      left.appendChild(od);
+      var right = el("div", {class: "an-text"});
+      right.appendChild(text("p", "verdict", d.verdict));
+      [["Edge", d.edge], ["Risk", d.risk]].forEach(function(p){ var e = el("p", {class: "pair"}); e.appendChild(text("b", null, p[0])); e.appendChild(document.createTextNode(p[1])); right.appendChild(e); });
+      var pr = el("div", {class: "preds"});
+      [["Nationals / YCS", d.nat], ["Regionals", d.reg], ["Locals", d.loc]].forEach(function(p){
+        if (p[1]) pr.appendChild(el("div", {class: "pred"}, [text("div", "lvl", p[0]), text("div", "out", p[1][0]), text("p", null, p[1][1])]));
+      });
+      right.appendChild(pr);
+      var ht = el("p", {class: "pair"}); ht.appendChild(text("b", null, "Hand test"));
+      ht.appendChild(document.createTextNode("Going first: written " + d.g1j.toFixed(1) + ", hand test " + d.g1a.toFixed(2) + ". Going second: written " + d.g2j.toFixed(1) + ", hand test " + d.g2a.toFixed(2) + ". Interaction: written " + d.intj.toFixed(1) + ", hand test " + d.inta.toFixed(2) + "."));
+      right.appendChild(ht);
+      card.appendChild(el("div", {class: "deck-an-body"}, [left, right]));
+      var det = el("details", {class: "counted"});
+      det.appendChild(text("summary", null, "How the odds were counted"));
+      var colsEl = el("div", {class: "cols"});
+      [["Starters (" + o.S + ")", o.starters], ["Engine pieces (" + o.E + ")", o.pieces], ["Interaction (" + o.I + ")", o.interaction], ["Board breakers (" + o.B + ")", o.breakers]].forEach(function(g){
+        var ul = el("ul"); g[1].forEach(function(n){ ul.appendChild(text("li", null, n)); });
+        colsEl.appendChild(el("div", null, [text("h5", null, g[0]), ul]));
+      });
+      det.appendChild(colsEl); card.appendChild(det);
+      s2.appendChild(card);
+    });
+    wrap.appendChild(s2);
+
+    /* 3. factoids */
+    var F = G.factoids, s3 = el("section", {class: "an-section", id: "guest-factoids"});
+    s3.appendChild(text("span", "chapter-no", "Factoids"));
+    s3.appendChild(text("h3", null, "The three decks by the numbers"));
+    s3.appendChild(text("p", "sub", "Counted from the decklists above, the same way as the collection's Factoids page."));
+    var ins = el("div", {class: "insights"});
+    function insight(big, title, body){ ins.appendChild(el("div", {class: "insight"}, [text("div", "k", big), text("h4", null, title), text("p", null, body)])); }
+    if (F){
+      F.lead.forEach(function(L){
+        var top = L.ranked[0];
+        insight(top ? top[0] : "—", nm(L.slug) + ": leading Type",
+          L.monsters + " monsters across " + L.types + " Type" + (L.types === 1 ? "" : "s") + ": " + L.ranked.map(function(r){ return r[1] + " " + r[0]; }).join(", ") + ".");
+      });
+      var used = F.types.filter(function(t){ return t.q; });
+      insight(String(used.length), "Monster Types between them",
+        "Together the three decks use " + list(used.map(function(t){ return t.t + " (" + t.q + ")"; })) + ". The other " + (F.types.length - used.length) + " Types don't appear.");
+      F.methods.filter(function(m){ return m.q; }).forEach(function(m){
+        insight(String(m.q), m.m + " cards",
+          m.cards + " different " + m.m + " card" + (m.cards === 1 ? "" : "s") + ": " + list(m.decks.map(function(x){ return x[1] + " in " + nm(x[0]); })) + ".");
+      });
+      var ht = F.handTraps.filter(function(h){ return h.q; });
+      if (ht.length) insight(String(ht.reduce(function(n, h){ return n + h.q; }, 0)), "Hand traps to keep all three built",
+        "Keeping all three decks built at once takes " + list(ht.map(function(h){ return h.q + " " + h.n; })) + ". " +
+        list(F.handTrapsByDeck.map(function(x){ return nm(x[0]) + " runs " + x[1]; })) + ".");
+    }
+    s3.appendChild(ins);
+
+    /* playstyle, era and debut, deck by deck */
+    var PS = G.playstyles || {}, styleName = {};
+    (PS.styles || []).forEach(function(x){ styleName[x.id] = x.name; });
+    var E = G.eras || {}, eraName = {};
+    (E.eras || []).forEach(function(x){ eraName[x.id] = x.name + " (" + x.years + ")"; });
+    var grid = el("div", {class: "insights guest-profile"});
+    slugs.forEach(function(s){
+      var box = el("div", {class: "insight"});
+      box.appendChild(text("h4", null, nm(s)));
+      var p = PS.decks && PS.decks[s];
+      if (p){
+        box.appendChild(text("div", "k", styleName[p.style] + (p.also ? " + " + styleName[p.also] : "")));
+        box.appendChild(text("p", null, p.why));
+        if (p.also) box.appendChild(text("p", null, "Also " + styleName[p.also] + ": " + p.alsoWhy));
+      }
+      var er = E.decks && E.decks[s], sk = E.skip && E.skip[s];
+      if (er) box.appendChild(text("p", null, "Anime era: " + eraName[er.era] + ". " + er.tie));
+      else if (sk) box.appendChild(text("p", null, "Anime era: none. " + sk));
+      var rel = E.release && E.release[s];
+      if (rel) box.appendChild(text("p", null, "Archetype debut (TCG): " + rel.map(function(a){ return a.a + " " + fmtD(a.date) + " (" + a.card + ")"; }).join(" · ") + "."));
+      grid.appendChild(box);
+    });
+    s3.appendChild(text("h4", "guest-sub", "Playstyle, anime era and debut"));
+    s3.appendChild(grid);
+    wrap.appendChild(s3);
+    page.appendChild(wrap);
+  })();
 
   /* ---------- Router ---------- */
   var validIds = ["home", "analysis", "factoids"].concat(COLLECTIONS.map(function(c){ return c.id; }), GUESTS ? [GUESTS.id] : []);

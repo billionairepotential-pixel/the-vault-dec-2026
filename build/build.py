@@ -494,6 +494,37 @@ def build(allow_offline):
             if abs(a[k + "j"] - a[k + "a"]) >= 1.5 and not a.get("anchorNotes", {}).get(k):
                 warn(f"{names_by_slug.get(slug, slug)}: the written {lab} rating ({a[k + 'j']}) and the hand test ({a[k + 'a']}) are "
                      f"{abs(a[k + 'j'] - a[k + 'a']):.1f} apart; review the rating or the role lists, or give the reason in the deck's \"anchorNotes\" in content/analysis.json")
+    if guest_page:                                   # guest chapter: same model and hand test, kept out of the ranking
+        ga = json.loads(json.dumps(analysis.get("guests", {})))
+        ga.pop("_readme", None)
+        overalls = sorted((a["overall"] for a in page_analysis["decks"].values()), reverse=True)
+        gnames = {d["slug"]: d["name"] for d in guest_page["decks"]}
+        for slug in guest_slugs:
+            a = ga.get(slug)
+            if not a: warn(f"{gnames[slug]}: no entry under \"guests\" in content/analysis.json, so it has no analysis on its page"); continue
+            a["odds"] = odds(decklists[slug], a.pop("roles"), gnames[slug])
+            a["overall"] = score_deck(a, a["odds"], model)
+            a["tier"] = letter_tier(a["overall"])
+            a["wouldRank"] = 1 + sum(1 for x in overalls if x > a["overall"])
+            for k, lab in (("g1", "going first"), ("g2", "going second")):
+                if abs(a[k + "j"] - a[k + "a"]) >= 1.5 and not a.get("anchorNotes", {}).get(k):
+                    warn(f"{gnames[slug]}: the written {lab} rating ({a[k + 'j']}) and the hand test ({a[k + 'a']}) are {abs(a[k + 'j'] - a[k + 'a']):.1f} apart")
+            fresh = [c["n"] for g in ("monsters", "spells", "traps") for c in decklists[slug][g]
+                     if c["n"] not in set(a["odds"]["starters"]) | set(a["odds"]["pieces"]) | set(a["odds"]["interaction"]) | set(a["odds"]["breakers"])]
+            if fresh: warn(f"{gnames[slug]}: not counted as starter, engine piece or interaction: {', '.join(fresh)}")
+        guest_page["analysis"] = {s: ga[s] for s in guest_slugs if s in ga}
+        guest_page["collectionSize"] = len(overalls)
+        guest_page["factoids"] = factoids(guest_slugs, decklists, cards)
+        ps = load("content/playstyles.json") if os.path.exists(P("content/playstyles.json")) else {}
+        ids = {x["id"] for x in ps.get("styles", [])}
+        for slug, x in ps.get("guests", {}).items():
+            if x["style"] not in ids or x.get("also", x["style"]) not in ids: error(f"playstyles: guest {slug} names an unknown playstyle")
+        guest_page["playstyles"] = {"styles": ps.get("styles", []), "decks": ps.get("guests", {})}
+        er = load("content/eras.json") if os.path.exists(P("content/eras.json")) else {}
+        eids = {x["id"] for x in er.get("eras", [])}
+        for slug, x in er.get("guests", {}).get("decks", {}).items():
+            if x["era"] not in eids: error(f"eras: guest {slug} names an unknown era ({x['era']})")
+        guest_page["eras"] = {"eras": er.get("eras", []), **er.get("guests", {})}
     prev = {s: i for i, s in enumerate(analysis.get("rank", []))}
     page_analysis["rank"] = sorted(page_analysis["decks"], key=lambda s: (-page_analysis["decks"][s]["overall"], prev.get(s, 99)))
     for i, s in enumerate(page_analysis["rank"]): page_analysis["decks"][s]["rank"] = i + 1

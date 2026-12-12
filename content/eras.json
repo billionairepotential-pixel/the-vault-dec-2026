@@ -303,5 +303,53 @@
       "gren-maju": "Built around Gren Maju Da Eiza, a single card (TCG 2004-03-01), not an archetype.",
       "8-axis": "A generic Rank 8 toolbox with no single archetype."
     }
+  },
+  "guests": {
+    "decks": {
+      "ddd": {
+        "era": "arcv",
+        "tie": "D/D/D, Declan Akaba's deck."
+      },
+      "odd-eyes-z-arc": {
+        "era": "arcv",
+        "tie": "Odd-Eyes, Yuya Sakaki's signature monsters, and Supreme King Z-ARC."
+      }
+    },
+    "skip": {
+      "aromage-rikka": "Aroma debuted in the TCG during ARC-V (Clash of Rebellions), but no anime character plays it; Spectre uses it only in the Link Evolution video game."
+    },
+    "release": {
+      "aromage-rikka": [
+        {
+          "a": "Aroma",
+          "date": "2015-08-06",
+          "card": "Aromage Bergamot"
+        },
+        {
+          "a": "Rikka",
+          "date": "2020-04-03",
+          "card": "Erica the Rikka Fairy"
+        }
+      ],
+      "ddd": [
+        {
+          "a": "D/D",
+          "date": "2015-05-28",
+          "card": "D/D/D Dragon King Pendragon"
+        }
+      ],
+      "odd-eyes-z-arc": [
+        {
+          "a": "Odd-Eyes",
+          "date": "2014-07-10",
+          "card": "Odd-Eyes Dragon"
+        },
+        {
+          "a": "Supreme King",
+          "date": "2017-05-04",
+          "card": "Supreme King Dragon Darkwurm"
+        }
+      ]
+    }
   }
 }

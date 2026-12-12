@@ -1407,5 +1407,190 @@
       }
     }
   },
-  "asOf": "2026-12-07"
+  "asOf": "2026-12-07",
+  "guests": {
+    "_readme": "Brother's Decks (guest chapter): scored with the same model and hand test as the collection, but kept out of the ranking. 'wouldRank' is worked out by the build.",
+    "aromage-rikka": {
+      "cons": 7.0,
+      "ceil": 7.0,
+      "floor": 6.0,
+      "g1": 7.0,
+      "g2": 6.5,
+      "res": 7.0,
+      "int": 7.0,
+      "meta": 3.0,
+      "diff": 7,
+      "verdict": "A Life Point control deck: Aroma monsters keep its LP ahead, Rikka Plants add a negate, and the Winds Continuous Traps turn every LP gain into removal.",
+      "edge": "12 one-card starters with Rikka Petal, Rikka Glamour and Lonefire Blossom to dig, and a back row that keeps working turn after turn: Dried Winds destroys a monster each time it gains LP, Blessed Winds recycles Aroma monsters, and Aroma Garden keeps the LP lead.",
+      "risk": "Its end board has only soft interruptions (Rikka Princess, Dried Winds and Aromage Marjoram), so a deck that plays through one negate can run it over, and Harpie's Feather Duster or Lightning Storm on the Winds takes the engine apart.",
+      "nat": [
+        "Unlikely to top cut",
+        "The interruptions are too few and too slow for current Tier 1 boards."
+      ],
+      "reg": [
+        "X-3 range",
+        "Wins games against decks that struggle with grind, but it rarely ends turns with enough disruption."
+      ],
+      "loc": [
+        "Top 8 possible",
+        "Unusual to play against, and the Winds lock frustrates casual and rogue decks."
+      ],
+      "roles": {
+        "starters": [
+          "Aromalilith Rosalina",
+          "Lonefire Blossom",
+          "Rikka Petal",
+          "Rikka Glamour",
+          "One for One"
+        ],
+        "pieces": [
+          "Aromage Laurel",
+          "Rikka Princess",
+          "Aromaseraphy Angelica",
+          "Aromage Marjoram",
+          "Aroma Garden",
+          "Aroma Gardening",
+          "Terraforming",
+          "Aroma Blend",
+          "Humid Winds",
+          "Blessed Winds"
+        ],
+        "interaction": [
+          "Ash Blossom & Joyous Spring",
+          "Ghost Ogre & Snow Rabbit",
+          "Infinite Impermanence",
+          "Evenly Matched",
+          "Dark Ruler No More",
+          "Lightning Storm",
+          "Harpie's Feather Duster",
+          "Dried Winds"
+        ],
+        "breakers": [
+          "Evenly Matched",
+          "Dark Ruler No More",
+          "Lightning Storm",
+          "Harpie's Feather Duster"
+        ]
+      }
+    },
+    "ddd": {
+      "cons": 7.5,
+      "ceil": 8.5,
+      "floor": 6.0,
+      "g1": 8.0,
+      "g2": 6.0,
+      "res": 6.5,
+      "int": 8.0,
+      "meta": 4.0,
+      "diff": 9,
+      "verdict": "A long D/D/D Pendulum combo: Dark Contract with the Gate and Zero Doom Queen Machinex start the chain, and a full Extra Deck of D/D/D kings ends it with removal and negates.",
+      "edge": "13 one-card starters and 20 engine pieces mean almost every hand has a play (0.3% bricks), and Machinex, Dark Contract with the Witch and D/D/D Headhunt give it removal and monster theft on the opponent's turn.",
+      "risk": "Only six hand traps and one board breaker (Supreme King Kaiser) going second, the Dark Contracts cost 1000 LP each Standby Phase, and Ash Blossom on Dark Contract with the Gate or Copernicus slows the whole line.",
+      "nat": [
+        "Unlikely to top cut",
+        "Strong going first, but its going-second game is thin against current boards."
+      ],
+      "reg": [
+        "Top 64 possible",
+        "A practised pilot can win many going-first games."
+      ],
+      "loc": [
+        "Top 8 regular",
+        "Few local decks can play through a full D/D/D board."
+      ],
+      "roles": {
+        "starters": [
+          "Dark Contract with the Gate",
+          "D/D Savant Kepler",
+          "D/D Savant Copernicus",
+          "D/D/D Zero Doom Queen Machinex",
+          "One for One"
+        ],
+        "pieces": [
+          "D/D Count Surveyor",
+          "D/D Savant Thomas",
+          "D/D Savant Newton",
+          "D/D Gryphon",
+          "D/D Defense Soldier",
+          "D/D Lance Soldier",
+          "D/D Swirl Slime",
+          "D/D Scale Surveyor",
+          "D/D Necro Slime",
+          "Go! - D/D/D Divine Zero King Rage",
+          "D/D/D Oblivion King Abyss Ragnarok",
+          "D/D/D Supreme King Kaiser",
+          "Foolish Burial",
+          "Dark Contract with the Zero King",
+          "Dark Contract with the Swamp King"
+        ],
+        "interaction": [
+          "Ash Blossom & Joyous Spring",
+          "Infinite Impermanence",
+          "D/D/D Headhunt",
+          "Dark Contract with the Witch"
+        ],
+        "breakers": [
+          "D/D/D Supreme King Kaiser"
+        ]
+      }
+    },
+    "odd-eyes-z-arc": {
+      "cons": 7.5,
+      "ceil": 8.0,
+      "floor": 6.5,
+      "g1": 8.0,
+      "g2": 6.0,
+      "res": 7.5,
+      "int": 7.0,
+      "meta": 3.5,
+      "diff": 8,
+      "verdict": "A Pendulum combo deck built on Odd-Eyes and the Magicians, with the Four Heavenly Dragons and the Supreme King cards turning a Pendulum Summon into Fusion, Synchro and Xyz Dragons.",
+      "edge": "17 one-card starters (94.3% to open one), searches from Odd-Eyes Pendulum Dragon, Four Heavenly Dragons, Astrograph Sorcerer and Spiral Flame Strike, and Pendulum Monsters that return to the Extra Deck so the deck can summon them again next turn.",
+      "risk": "Two Dark Ruler No More are its only true board breakers going second, much of its interaction comes from monster effects on the field that a single negate can stop, and the line is long enough that Ash Blossom on an early search hurts.",
+      "nat": [
+        "Unlikely to top cut",
+        "Few board breakers, and its end board is softer than current Tier 1 decks."
+      ],
+      "reg": [
+        "X-3 range",
+        "Consistent and resilient, but outclassed by the top decks."
+      ],
+      "loc": [
+        "Top 8 possible",
+        "Consistent openings and strong Dragons make it a solid locals deck."
+      ],
+      "roles": {
+        "starters": [
+          "Odd-Eyes Pendulum Dragon, Four Heavenly Dragons",
+          "Astrograph Sorcerer, the Starfrost Magician",
+          "Performapal Skullcrobat Joker",
+          "Pendulum Call",
+          "Spiral Flame Strike",
+          "Supreme King Dragon Darkwurm",
+          "Odd-Eyes Revolution Dragon"
+        ],
+        "pieces": [
+          "Odd-Eyes Arc Pendulum Dragon",
+          "Horoscope Sorcerer, the Stargazer Magician",
+          "Oafdragon Magician",
+          "Black Fang Magician",
+          "Harmonizing Magician",
+          "Supreme King Gate Zero",
+          "Duelist Alliance",
+          "Sky Iris",
+          "Odd-Eyes Fusion",
+          "Soul of the Supreme King"
+        ],
+        "interaction": [
+          "Ghost Ogre & Snow Rabbit",
+          "Effect Veiler",
+          "Infinite Impermanence",
+          "Dark Ruler No More"
+        ],
+        "breakers": [
+          "Dark Ruler No More"
+        ]
+      }
+    }
+  }
 }
