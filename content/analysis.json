@@ -1420,20 +1420,20 @@
       "int": 7.5,
       "meta": 4.5,
       "diff": 7,
-      "verdict": "A Life Point control deck: Aroma monsters keep its LP ahead, Rikka Plants add a negate, and the Winds Continuous Traps turn every LP gain into removal.",
-      "edge": "12 one-card starters with Rikka Petal, Rikka Glamour and Lonefire Blossom to dig, and a back row that keeps working turn after turn: Dried Winds destroys a monster each time it gains LP, Blessed Winds recycles Aroma monsters, and Aroma Garden keeps the LP lead.",
-      "risk": "Its end board has only soft interruptions (Rikka Princess, Dried Winds and Aromage Marjoram), so a deck that plays through one negate can run it over, and Harpie's Feather Duster or Lightning Storm on the Winds takes the engine apart.",
+      "verdict": "A Life Point control deck with real reach: Aroma monsters keep its LP ahead, Rikka Plants add a negate, the Winds Continuous Traps turn every LP gain into removal, and four board breakers give it a going-second plan.",
+      "edge": "12 one-card starters with Rikka Petal, Rikka Glamour and Lonefire Blossom to dig (1.3% bricks), a back row that keeps working turn after turn (Dried Winds destroys a monster on each LP gain, Blessed Winds recycles Aroma monsters), and Evenly Matched, Dark Ruler No More, Lightning Storm and Harpie's Feather Duster going second.",
+      "risk": "Its interruptions depend on gaining LP first, so Ash Blossom or Infinite Impermanence on the opening Rosalina or Rikka Petal cuts the turn short, and a well-timed Feather Duster or Lightning Storm on the Winds takes the engine apart.",
       "nat": [
         "Unlikely to top cut",
-        "The interruptions are too few and too slow for current Tier 1 boards."
+        "The LP engine is slower than current Tier 1 decks and its board has fewer hard negates."
       ],
       "reg": [
-        "X-3 range",
-        "Wins games against decks that struggle with grind, but it rarely ends turns with enough disruption."
+        "Top 64 possible",
+        "Hand traps, four breakers and the Winds lock win rounds against decks that can't grind."
       ],
       "loc": [
-        "Top 8 possible",
-        "Unusual to play against, and the Winds lock frustrates casual and rogue decks."
+        "Top 8 regular",
+        "Unusual to play against, and few local decks handle the Winds lock well."
       ],
       "roles": {
         "starters": [
@@ -1485,14 +1485,14 @@
       "diff": 9,
       "verdict": "A long D/D/D Pendulum combo: Dark Contract with the Gate and Zero Doom Queen Machinex start the chain, and a full Extra Deck of D/D/D kings ends it with removal and negates.",
       "edge": "13 one-card starters and 20 engine pieces mean almost every hand has a play (0.3% bricks), and Machinex, Dark Contract with the Witch and D/D/D Headhunt give it removal and monster theft on the opponent's turn.",
-      "risk": "Only six hand traps and one board breaker (Supreme King Kaiser) going second, the Dark Contracts cost 1000 LP each Standby Phase, and Ash Blossom on Dark Contract with the Gate or Copernicus slows the whole line.",
+      "risk": "Ash Blossom on Dark Contract with the Gate or Copernicus slows the whole line, the Dark Contracts cost 1000 LP each Standby Phase, and the hand test counts only Supreme King Kaiser as a board breaker, so going second leans on Witch, Headhunt and Machinex once its turn is under way.",
       "nat": [
         "Unlikely to top cut",
         "Strong going first, but its going-second game is thin against current boards."
       ],
       "reg": [
-        "Top 64 possible",
-        "A practised pilot can win many going-first games."
+        "Top 32 possible",
+        "A practised pilot wins most going-first games, and Witch and Headhunt keep it in going-second games."
       ],
       "loc": [
         "Top 8 regular",
@@ -1549,18 +1549,18 @@
       "diff": 8,
       "verdict": "A Pendulum combo deck built on Odd-Eyes and the Magicians, with the Four Heavenly Dragons and the Supreme King cards turning a Pendulum Summon into Fusion, Synchro and Xyz Dragons.",
       "edge": "17 one-card starters (94.3% to open one), searches from Odd-Eyes Pendulum Dragon, Four Heavenly Dragons, Astrograph Sorcerer and Spiral Flame Strike, and Pendulum Monsters that return to the Extra Deck so the deck can summon them again next turn.",
-      "risk": "Two Dark Ruler No More are its only true board breakers going second, much of its interaction comes from monster effects on the field that a single negate can stop, and the line is long enough that Ash Blossom on an early search hurts.",
+      "risk": "Only Dark Ruler No More counts as a board breaker in the hand test, so going second it needs Spiral Flame Strike, Black Fang Magician or the Four Heavenly Dragons lines to land after its Pendulum Summon, and Ash Blossom on an early search shortens the combo.",
       "nat": [
         "Unlikely to top cut",
-        "Few board breakers, and its end board is softer than current Tier 1 decks."
+        "Strong Dragons, but its end board is softer than current Tier 1 decks."
       ],
       "reg": [
-        "X-3 range",
-        "Consistent and resilient, but outclassed by the top decks."
+        "Top 64 possible",
+        "Consistent and resilient, with enough removal from its Dragons to win rounds."
       ],
       "loc": [
-        "Top 8 possible",
-        "Consistent openings and strong Dragons make it a solid locals deck."
+        "Top 8 regular",
+        "Consistent openings and repeat Pendulum Summons make it a strong locals deck."
       ],
       "roles": {
         "starters": [
