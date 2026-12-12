@@ -1553,9 +1553,9 @@ function asset(path){
       /* Ideal end board: the board the deck's main going-first line ends on, as its reference guide states it. */
       var endBoard = null, EB = d.endBoard;
       if (EB && EB.cards && EB.cards.length){
-        var ZONE = {set: "Set", hand: "in hand", gy: "in GY"};
+        var ZONE = {set: "Set", hand: "in hand", gy: "in GY", xd: "face-up in Extra Deck"};
         endBoard = el("div", {class: "end-board", "aria-label": "Ideal end board"});
-        endBoard.appendChild(text("span", "kc-label", "Ideal end board" + (EB.line ? " · " + EB.line + " of the guide" : "")));
+        endBoard.appendChild(text("span", "kc-label", "Ideal end board" + (EB.line ? " · " + (/^(Line|Plan)/.test(EB.line) ? EB.line + " of the guide" : EB.line) : "")));
         var ebChips = el("div", {class: "eb-chips"});
         EB.cards.forEach(function(c){
           var chip = el("span", {class: "chip eb-chip" + (c.z && c.z !== "field" ? " eb-off" : "")});
@@ -1595,7 +1595,7 @@ function asset(path){
         d.style ? text("span", "deck-style", d.style) : null,
         text("p", "tagline", d.tagline),
         chips,
-        guest ? null : endBoard,
+        endBoard,
         refGuideBlock(d.slug),
         guest ? null : flyerBlock(d),
         foot

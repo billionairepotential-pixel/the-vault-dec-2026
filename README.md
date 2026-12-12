@@ -83,7 +83,7 @@ Each collection deck card shows an **Ideal end board** under "Best opening hand"
 "endBoard": {"line": "Line A", "cards": [{"n": "Card name", "z": "field"}], "note": "What the board does on their turn."}
 ```
 
-`z` is `field`, `set`, `hand` or `gy`. The build warns if a card isn't in the deck. When a deck's combo lines change, update this too.
+`z` is `field`, `set`, `hand`, `gy` or `xd` (face-up in the Extra Deck). Brother's Decks use the same fields, plus `keyCards` for the best opening hand. The build warns if a card isn't in the deck. When a deck's combo lines change, update this too.
 
 ## Flyers
 

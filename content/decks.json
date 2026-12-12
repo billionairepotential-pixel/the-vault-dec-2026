@@ -795,21 +795,132 @@
         "name": "Aromage Rikka",
         "style": "Plant · Life Point gain",
         "tagline": "Aroma Plant monsters that profit from gaining Life Points, with a Rikka Plant package; it aims to end on Aromaseraphy Sweet Marjoram, Aromaseraphy Jasmine and Aromalilith Magnolia behind Aroma Garden, Aroma Gardening and the Dried and Blessed Winds.",
-        "updated": "2026-12-11"
+        "updated": "2026-12-11",
+        "keyCards": [
+          "Lonefire Blossom",
+          "Aroma Blend",
+          "Aromaseraphy Angelica",
+          "Ash Blossom & Joyous Spring",
+          "Infinite Impermanence"
+        ],
+        "endBoard": {
+          "line": "his own target board",
+          "cards": [
+            {
+              "n": "Aromage Laurel",
+              "z": "field"
+            },
+            {
+              "n": "Aromaseraphy Sweet Marjoram",
+              "z": "field"
+            },
+            {
+              "n": "Aromaseraphy Jasmine",
+              "z": "field"
+            },
+            {
+              "n": "Aromalilith Magnolia",
+              "z": "field"
+            },
+            {
+              "n": "Aroma Garden",
+              "z": "field"
+            },
+            {
+              "n": "Aroma Gardening",
+              "z": "field"
+            },
+            {
+              "n": "Dried Winds",
+              "z": "field"
+            },
+            {
+              "n": "Blessed Winds",
+              "z": "field"
+            }
+          ],
+          "note": "The board your brother named as his target, with Laurel in the slot Bergamot had before it was cut. Every LP gain lets Sweet Marjoram and Dried Winds destroy their cards, and once your LP are higher they can't target your Plants. Line C of the guide gets Sweet Marjoram, Dried Winds and Blessed Winds down on turn one."
+        }
       },
       {
         "slug": "ddd",
         "name": "D/D/D",
         "style": "Fiend · Pendulum",
         "tagline": "D/D Fiend Pendulums fed by Dark Contract Spells and Traps, climbing into a full Extra Deck of D/D/D kings.",
-        "updated": "2026-12-05"
+        "updated": "2026-12-05",
+        "keyCards": [
+          "D/D/D Zero Doom Queen Machinex",
+          "D/D Savant Kepler",
+          "D/D Count Surveyor",
+          "Ash Blossom & Joyous Spring",
+          "Infinite Impermanence"
+        ],
+        "endBoard": {
+          "line": "Line B",
+          "cards": [
+            {
+              "n": "D/D Savant Thomas",
+              "z": "field"
+            },
+            {
+              "n": "D/D/D Oblivion King Abyss Ragnarok",
+              "z": "field"
+            },
+            {
+              "n": "D/D Savant Kepler",
+              "z": "field"
+            },
+            {
+              "n": "Dark Contract with the Gate",
+              "z": "field"
+            },
+            {
+              "n": "D/D/D Zero Doom Queen Machinex",
+              "z": "xd"
+            }
+          ],
+          "note": "Kepler stays as a Scale 10 and your Normal Summon is still free. With Machinex face-up in the Extra Deck, destroying one of your own Contracts brings it back as a 3000-ATK monster that destroys a card."
+        }
       },
       {
         "slug": "odd-eyes-z-arc",
         "name": "Odd-Eyes Z-ARC",
         "style": "Dragon · Pendulum",
         "tagline": "Odd-Eyes and Magician Pendulums searched by Duelist Alliance, Pendulum Call and Astrograph Sorcerer, with Supreme King Gate Zero and Darkwurm for the Z-ARC side and the Four Heavenly Dragons in the Extra Deck.",
-        "updated": "2026-12-11"
+        "updated": "2026-12-11",
+        "keyCards": [
+          "Performapal Skullcrobat Joker",
+          "Odd-Eyes Pendulum Dragon, Four Heavenly Dragons",
+          "Horoscope Sorcerer, the Stargazer Magician",
+          "Infinite Impermanence",
+          "Ghost Ogre & Snow Rabbit"
+        ],
+        "endBoard": {
+          "line": "Line A",
+          "cards": [
+            {
+              "n": "Odd-Eyes Pendulum Dragon, Four Heavenly Dragons",
+              "z": "field"
+            },
+            {
+              "n": "Performapal Skullcrobat Joker",
+              "z": "field"
+            },
+            {
+              "n": "Horoscope Sorcerer, the Stargazer Magician",
+              "z": "field"
+            },
+            {
+              "n": "Harmonizing Magician",
+              "z": "field"
+            },
+            {
+              "n": "Astrograph Sorcerer, the Starfrost Magician",
+              "z": "xd"
+            }
+          ],
+          "note": "Four Heavenly Dragons has 4700 ATK and doubles its battle damage, with Horoscope (Scale 1) and Harmonizing (Scale 8) set for the next Pendulum Summon."
+        }
       }
     ]
   }
