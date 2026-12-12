@@ -62,7 +62,7 @@ Don't edit `index.html` or `content/decklists.json` directly. The build rewrites
 
 Photos go in `art/` (deck photos) and `cards/` (card photos) at full quality. The build makes smaller copies in `web/` for the live site, so it loads quickly; don't edit `web/` by hand.
 
-## Brother's Decks (guest chapter)
+## Joey's Decks (guest chapter)
 
 The `guests` block at the end of `content/decks.json` is a separate page for my brother's decks (Aromage Rikka, D/D/D, Odd-Eyes Z-ARC). Their lists come from `ydk/aromage-rikka.ydk`, `ydk/ddd.ydk` and `ydk/odd-eyes-z-arc.ydk` and their photos from `art/`, and they update the same way as any other deck: upload a new `.ydk` with the same file name. Guest decks have decklists, card text and `.ydk` downloads, plus their own analysis and factoids at the bottom of their page: they are scored with the same model and hand test (ratings, verdicts and role lists under `"guests"` in `content/analysis.json`), shown with where they would place among the collection, and counted the same way as the Factoids page (playstyles under `"guests"` in `content/playstyles.json`, anime eras and debut dates under `"guests"` in `content/eras.json`). They stay out of the collection's ranking and Factoids page, and the home page still counts twenty-one decks. Each also has a visual guide: its slides are under the deck's slug in `data/guides.json` (written from the brother's reference guides), and its card pictures are a sprite sheet in `cards/<slug>.webp` made from YGOPRODeck's card images (280×408 per card, 8 per row). To add a guest deck, add it to `guests.decks` with its own slug and put its `.ydk` and photo in `ydk/` and `art/`.
 
@@ -83,11 +83,11 @@ Each collection deck card shows an **Ideal end board** under "Best opening hand"
 "endBoard": {"line": "Line A", "cards": [{"n": "Card name", "z": "field"}], "note": "What the board does on their turn."}
 ```
 
-`z` is `field`, `set`, `hand`, `gy` or `xd` (face-up in the Extra Deck). Brother's Decks use the same fields, plus `keyCards` for the best opening hand. The build warns if a card isn't in the deck. When a deck's combo lines change, update this too.
+`z` is `field`, `set`, `hand`, `gy` or `xd` (face-up in the Extra Deck). Joey's Decks use the same fields, plus `keyCards` for the best opening hand. The build warns if a card isn't in the deck. When a deck's combo lines change, update this too.
 
 ## Flyers
 
-Each deck (the collection and the Brother's Decks chapter) shows its flyers on its card: the portrait **Deck Profile** and the two-slide **alternate flyer** (title slide, then decklist slide). Click a preview to view it full screen, or use ↓ to download it.
+Each deck (the collection and the Joey's Decks chapter) shows its flyers on its card: the portrait **Deck Profile** and the two-slide **alternate flyer** (title slide, then decklist slide). Click a preview to view it full screen, or use ↓ to download it.
 
 - Files: `flyers/<deck-id>/profile.webp`, `alternate-1.webp` (title slide) and `alternate-2.webp` (decklist slide). They are WebP at quality 82, full resolution.
 - To replace one, save the new image over it as `.webp` with the same name. The build makes the small previews in `web/flyers/` itself.

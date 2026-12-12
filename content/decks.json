@@ -786,9 +786,9 @@
   "guests": {
     "id": "brother",
     "no": "Guest chapter",
-    "title": "Brother's Decks",
-    "family": "Guest chapter — the three decks my brother plays.",
-    "intro": "Three decks built for my brother: Aromage Rikka, D/D/D and Odd-Eyes Z-ARC. They sit outside the twenty-one-deck collection, so they're scored and counted further down this page with the same methods, but kept off the collection's Analysis and Factoids pages.",
+    "title": "Joey's Decks",
+    "family": "Guest chapter — the three decks my brother Joey plays.",
+    "intro": "Three decks built for my brother Joey: Aromage Rikka, D/D/D and Odd-Eyes Z-ARC. They sit outside the twenty-one-deck collection, so they're scored and counted further down this page with the same methods, but kept off the collection's Analysis and Factoids pages.",
     "decks": [
       {
         "slug": "aromage-rikka",
@@ -839,7 +839,7 @@
               "z": "field"
             }
           ],
-          "note": "The board your brother named as his target, with Laurel in the slot Bergamot had before it was cut. Every LP gain lets Sweet Marjoram and Dried Winds destroy their cards, and once your LP are higher they can't target your Plants. Line C of the guide gets Sweet Marjoram, Dried Winds and Blessed Winds down on turn one."
+          "note": "The board Joey named as his target, with Laurel in the slot Bergamot had before it was cut. Every LP gain lets Sweet Marjoram and Dried Winds destroy their cards, and once your LP are higher they can't target your Plants. Line C of the guide gets Sweet Marjoram, Dried Winds and Blessed Winds down on turn one."
         }
       },
       {
