@@ -356,15 +356,23 @@ def build(allow_offline):
         return known[pw]
 
     slugs = [d["slug"] for col in decks["collections"] for d in col["decks"]]
+    # Guest chapter (content/decks.json "guests"): decks shown on their own page, outside the collection.
+    # They get decklists, card text and .ydk downloads, but no scores, hand odds, factoids or visual guides.
+    guest = decks.get("guests")
+    guest_slugs = [d["slug"] for d in guest["decks"]] if guest else []
+    for s in guest_slugs:
+        if s in slugs: error(f"{s}: used both in the collection and in the guest chapter")
+    all_slugs = slugs + guest_slugs
     for f in sorted(os.listdir(P("ydk"))):
-        if f.endswith(".ydk") and f[:-4] not in slugs:
+        if f.endswith(".ydk") and f[:-4] not in all_slugs:
             warn(f"ydk/{f} doesn't match any deck in content/decks.json, so it isn't on the site (check the file name)")
     all_entries = {}                              # card name -> viewer entry from any deck (for reuse)
     for slug in cards:
         for name, e in cards[slug].items(): all_entries.setdefault(name, e)
 
     ydk_out = {}
-    for col in decks["collections"]:
+    for col in decks["collections"] + ([guest] if guest else []):
+        is_guest = col is guest
         for deck in col["decks"]:
             slug = deck["slug"]
             path = P("ydk", slug + ".ydk")
@@ -441,6 +449,10 @@ def build(allow_offline):
                     warn(f"{deck['name']}: runs {n}× {name}, which is {fl} in the TCG (per the card text file; confirm against the current Forbidden & Limited List)")
             kc = {}
             for k in deck.get("keyCards", []): kc[k] = kc.get(k, 0) + 1
+            if is_guest:
+                for k, n in kc.items():
+                    if per.get(k, 0) < n: warn(f"{deck['name']}: best opening hand shows {n}× {k}, but the deck runs {per.get(k, 0)}")
+                continue
             for k, n in kc.items():
                 if per.get(k, 0) < n: warn(f"{deck['name']}: best opening hand shows {n}× {k}, but the deck runs {per.get(k, 0)}")
             a = analysis["decks"].get(slug)
@@ -458,6 +470,13 @@ def build(allow_offline):
     collections = json.loads(json.dumps(decks["collections"]))
     for col in collections:
         for d in col["decks"]:
+            dl = decklists[d["slug"]]
+            d["main"] = sum(c["q"] for g in ("monsters", "spells", "traps") for c in dl[g])
+            d["extra"] = sum(c["q"] for c in dl["extra"])
+            d["breakdown"] = breakdown(dl)
+    guest_page = json.loads(json.dumps(guest)) if guest else None
+    if guest_page:
+        for d in guest_page["decks"]:
             dl = decklists[d["slug"]]
             d["main"] = sum(c["q"] for g in ("monsters", "spells", "traps") for c in dl[g])
             d["extra"] = sum(c["q"] for c in dl["extra"])
@@ -492,7 +511,7 @@ def build(allow_offline):
     # render the page
     js = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     page = open(P("build/template.html"), encoding="utf8").read()
-    for key, val in {"COLLECTIONS": js(collections), "DECKLISTS": js({s: decklists[s] for s in slugs}),
+    for key, val in {"COLLECTIONS": js(collections), "DECKLISTS": js({s: decklists[s] for s in all_slugs}), "GUESTS": js(guest_page),
                      "YDK": js(dict(sorted(ydk_out.items()))), "NOTES": js(notes), "ANALYSIS": js(page_analysis),
                      "FACTOIDS": js(factoids(slugs, decklists, cards)),
                      "PLAYSTYLES": js(playstyles(slugs)),

@@ -3870,5 +3870,570 @@
     "t": "Link"
    }
   ]
+ },
+ "aromage-rikka": {
+  "monsters": [
+   {
+    "q": 3,
+    "n": "Aromalilith Rosalina",
+    "t": "Tuner"
+   },
+   {
+    "q": 3,
+    "n": "Aromage Laurel",
+    "t": "Effect"
+   },
+   {
+    "q": 1,
+    "n": "Aromaseraphy Angelica",
+    "t": "Tuner"
+   },
+   {
+    "q": 3,
+    "n": "Lonefire Blossom",
+    "t": "Effect"
+   },
+   {
+    "q": 3,
+    "n": "Rikka Princess",
+    "t": "Effect"
+   },
+   {
+    "q": 3,
+    "n": "Rikka Petal",
+    "t": "Effect"
+   },
+   {
+    "q": 2,
+    "n": "Aromage Marjoram",
+    "t": "Effect"
+   },
+   {
+    "q": 3,
+    "n": "Ash Blossom & Joyous Spring",
+    "t": "Tuner"
+   },
+   {
+    "q": 1,
+    "n": "Ghost Ogre & Snow Rabbit",
+    "t": "Tuner"
+   }
+  ],
+  "spells": [
+   {
+    "q": 1,
+    "n": "One for One",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 2,
+    "n": "Aroma Blend",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 1,
+    "n": "Terraforming",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 1,
+    "n": "Aroma Garden",
+    "t": "Field Spell"
+   },
+   {
+    "q": 1,
+    "n": "Aroma Gardening",
+    "t": "Continuous Spell"
+   },
+   {
+    "q": 2,
+    "n": "Rikka Glamour",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 1,
+    "n": "Dark Ruler No More",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 1,
+    "n": "Lightning Storm",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 1,
+    "n": "Harpie's Feather Duster",
+    "t": "Normal Spell"
+   }
+  ],
+  "traps": [
+   {
+    "q": 3,
+    "n": "Infinite Impermanence",
+    "t": "Normal Trap"
+   },
+   {
+    "q": 1,
+    "n": "Humid Winds",
+    "t": "Continuous Trap"
+   },
+   {
+    "q": 1,
+    "n": "Dried Winds",
+    "t": "Continuous Trap"
+   },
+   {
+    "q": 1,
+    "n": "Blessed Winds",
+    "t": "Continuous Trap"
+   },
+   {
+    "q": 1,
+    "n": "Evenly Matched",
+    "t": "Normal Trap"
+   }
+  ],
+  "extra": [
+   {
+    "q": 2,
+    "n": "Aromaseraphy Sweet Marjoram",
+    "t": "Synchro"
+   },
+   {
+    "q": 2,
+    "n": "Aromaseraphy Rosemary",
+    "t": "Synchro"
+   },
+   {
+    "q": 2,
+    "n": "Aromaseraphy Jasmine",
+    "t": "Link"
+   },
+   {
+    "q": 2,
+    "n": "Rikka Queen Strenna",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Aromalilith Rosemary",
+    "t": "Link"
+   },
+   {
+    "q": 1,
+    "n": "Aromalilith Magnolia",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "Teardrop the Rikka Queen",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Sacred Tree Beast, Hyperyton",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Periallis, Empress of Blossoms",
+    "t": "Synchro"
+   },
+   {
+    "q": 1,
+    "n": "Sylvan Dancepione",
+    "t": "Link"
+   },
+   {
+    "q": 1,
+    "n": "Circle of the Fairies",
+    "t": "Synchro"
+   }
+  ]
+ },
+ "ddd": {
+  "monsters": [
+   {
+    "q": 1,
+    "n": "Go! - D/D/D Divine Zero King Rage",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 1,
+    "n": "D/D Savant Newton",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 3,
+    "n": "D/D/D Zero Doom Queen Machinex",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D Oblivion King Abyss Ragnarok",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 3,
+    "n": "D/D Count Surveyor",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 1,
+    "n": "D/D Savant Thomas",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 3,
+    "n": "D/D Gryphon",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 1,
+    "n": "D/D Defense Soldier",
+    "t": "Effect"
+   },
+   {
+    "q": 3,
+    "n": "D/D Savant Copernicus",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 3,
+    "n": "Ash Blossom & Joyous Spring",
+    "t": "Tuner"
+   },
+   {
+    "q": 1,
+    "n": "D/D Lance Soldier",
+    "t": "Tuner"
+   },
+   {
+    "q": 2,
+    "n": "D/D Swirl Slime",
+    "t": "Effect"
+   },
+   {
+    "q": 1,
+    "n": "D/D Scale Surveyor",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 1,
+    "n": "D/D Necro Slime",
+    "t": "Effect"
+   },
+   {
+    "q": 3,
+    "n": "D/D Savant Kepler",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D Supreme King Kaiser",
+    "t": "Effect"
+   }
+  ],
+  "spells": [
+   {
+    "q": 1,
+    "n": "One for One",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 1,
+    "n": "Foolish Burial",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 1,
+    "n": "Dark Contract with the Zero King",
+    "t": "Continuous Spell"
+   },
+   {
+    "q": 3,
+    "n": "Dark Contract with the Gate",
+    "t": "Continuous Spell"
+   },
+   {
+    "q": 1,
+    "n": "Dark Contract with the Swamp King",
+    "t": "Continuous Spell"
+   }
+  ],
+  "traps": [
+   {
+    "q": 3,
+    "n": "Infinite Impermanence",
+    "t": "Normal Trap"
+   },
+   {
+    "q": 2,
+    "n": "D/D/D Headhunt",
+    "t": "Normal Trap"
+   },
+   {
+    "q": 1,
+    "n": "Dark Contract with the Witch",
+    "t": "Continuous Trap"
+   }
+  ],
+  "extra": [
+   {
+    "q": 1,
+    "n": "D/D/D/D Dimensional King Arc Crisis",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D Super Doom King Purple Armageddon",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D Wave Oblivion King Caesar Ragnarok",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D Flame High King Genghis",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D Alfred the Divine Sage King",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D Super Doom King Bright Armageddon",
+    "t": "Synchro"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D Cursed King Siegfried",
+    "t": "Synchro"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D First King Clovis",
+    "t": "Synchro"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D Deviser King Deus Machinex",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D Duo-Dawn King Kali Yuga",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D Super Doom King Dark Armageddon",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D Wise King Solomon",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "D/D/D Sky King Zeus Ragnarok",
+    "t": "Link"
+   },
+   {
+    "q": 2,
+    "n": "D/D/D Abyss King Gilgamesh",
+    "t": "Link"
+   }
+  ]
+ },
+ "odd-eyes-z-arc": {
+  "monsters": [
+   {
+    "q": 3,
+    "n": "Odd-Eyes Arc Pendulum Dragon",
+    "t": "Pendulum Normal"
+   },
+   {
+    "q": 2,
+    "n": "Odd-Eyes Revolution Dragon",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 3,
+    "n": "Astrograph Sorcerer, the Starfrost Magician",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 3,
+    "n": "Odd-Eyes Pendulum Dragon, Four Heavenly Dragons",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 1,
+    "n": "Oafdragon Magician",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 3,
+    "n": "Horoscope Sorcerer, the Stargazer Magician",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 3,
+    "n": "Performapal Skullcrobat Joker",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 1,
+    "n": "Black Fang Magician",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 2,
+    "n": "Harmonizing Magician",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 2,
+    "n": "Ghost Ogre & Snow Rabbit",
+    "t": "Tuner"
+   },
+   {
+    "q": 1,
+    "n": "Supreme King Gate Zero",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 1,
+    "n": "Supreme King Dragon Darkwurm",
+    "t": "Pendulum Effect"
+   },
+   {
+    "q": 1,
+    "n": "Effect Veiler",
+    "t": "Tuner"
+   }
+  ],
+  "spells": [
+   {
+    "q": 2,
+    "n": "Duelist Alliance",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 2,
+    "n": "Pendulum Call",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 3,
+    "n": "Spiral Flame Strike",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 1,
+    "n": "Sky Iris",
+    "t": "Field Spell"
+   },
+   {
+    "q": 1,
+    "n": "Odd-Eyes Fusion",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 2,
+    "n": "Dark Ruler No More",
+    "t": "Normal Spell"
+   }
+  ],
+  "traps": [
+   {
+    "q": 3,
+    "n": "Infinite Impermanence",
+    "t": "Normal Trap"
+   },
+   {
+    "q": 1,
+    "n": "Soul of the Supreme King",
+    "t": "Normal Trap"
+   }
+  ],
+  "extra": [
+   {
+    "q": 1,
+    "n": "Odd-Eyes Arcray Dragon",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "Supreme King Z-ARC",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "Starving Venom Fusion Dragon",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "Odd-Eyes Vortex Dragon",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "Supreme King Dragon Clear Wing",
+    "t": "Synchro"
+   },
+   {
+    "q": 1,
+    "n": "Clear Wing Synchro Dragon",
+    "t": "Synchro"
+   },
+   {
+    "q": 1,
+    "n": "Starving Venom Wing Dragon",
+    "t": "Fusion"
+   },
+   {
+    "q": 1,
+    "n": "Arc Rebellion Xyz Dragon",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Raider's Knight",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Supreme King Dragon Dark Rebellion",
+    "t": "Xyz"
+   },
+   {
+    "q": 2,
+    "n": "Odd-Eyes Override Dragon",
+    "t": "Link"
+   },
+   {
+    "q": 1,
+    "n": "Dark Rebellion Xyz Dragon, Four Heavenly Dragons",
+    "t": "Xyz"
+   },
+   {
+    "q": 1,
+    "n": "Clear Wing Synchro Dragon, Four Heavenly Dragons",
+    "t": "Synchro"
+   },
+   {
+    "q": 1,
+    "n": "Starving Venom Fusion Dragon, Four Heavenly Dragons",
+    "t": "Fusion"
+   }
+  ]
  }
 }

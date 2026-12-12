@@ -270,5 +270,378 @@
   "27118421": {
     "name": "Starving Venom Fusion Dragon, Four Heavenly Dragons",
     "type": "Fusion"
+  },
+  "14558129": {
+    "name": "Ash Blossom & Joyous Spring",
+    "type": "Tuner",
+    "note": "alternate-artwork passcode"
+  },
+  "2295441": {
+    "name": "One for One",
+    "type": "Normal Spell",
+    "note": "alternate-artwork passcode"
+  },
+  "90091225": {
+    "name": "Dark Rebellion Xyz Dragon, Four Heavenly Dragons",
+    "type": "Xyz",
+    "note": "alternate-artwork passcode"
+  },
+  "54603526": {
+    "name": "Clear Wing Synchro Dragon, Four Heavenly Dragons",
+    "type": "Synchro",
+    "note": "alternate-artwork passcode"
+  },
+  "27118422": {
+    "name": "Starving Venom Fusion Dragon, Four Heavenly Dragons",
+    "type": "Fusion",
+    "note": "alternate-artwork passcode"
+  },
+  "24689197": {
+    "name": "Aromalilith Rosalina",
+    "type": "Tuner"
+  },
+  "14169843": {
+    "name": "Aromage Laurel",
+    "type": "Effect"
+  },
+  "16759958": {
+    "name": "Aromaseraphy Angelica",
+    "type": "Tuner"
+  },
+  "48686504": {
+    "name": "Lonefire Blossom",
+    "type": "Effect"
+  },
+  "132308": {
+    "name": "Rikka Princess",
+    "type": "Effect"
+  },
+  "71734607": {
+    "name": "Rikka Petal",
+    "type": "Effect"
+  },
+  "40663548": {
+    "name": "Aromage Marjoram",
+    "type": "Effect"
+  },
+  "2295440": {
+    "name": "One for One",
+    "type": "Normal Spell"
+  },
+  "25861589": {
+    "name": "Aroma Blend",
+    "type": "Normal Spell"
+  },
+  "5050644": {
+    "name": "Aroma Garden",
+    "type": "Field Spell"
+  },
+  "29189613": {
+    "name": "Aroma Gardening",
+    "type": "Continuous Spell"
+  },
+  "69164989": {
+    "name": "Rikka Glamour",
+    "type": "Normal Spell"
+  },
+  "92266279": {
+    "name": "Humid Winds",
+    "type": "Continuous Trap"
+  },
+  "28265983": {
+    "name": "Dried Winds",
+    "type": "Continuous Trap"
+  },
+  "15177750": {
+    "name": "Blessed Winds",
+    "type": "Continuous Trap"
+  },
+  "79656239": {
+    "name": "Aromaseraphy Sweet Marjoram",
+    "type": "Synchro"
+  },
+  "38148100": {
+    "name": "Aromaseraphy Rosemary",
+    "type": "Synchro"
+  },
+  "21200905": {
+    "name": "Aromaseraphy Jasmine",
+    "type": "Link"
+  },
+  "3828844": {
+    "name": "Rikka Queen Strenna",
+    "type": "Xyz"
+  },
+  "30989084": {
+    "name": "Aromalilith Rosemary",
+    "type": "Link"
+  },
+  "73167098": {
+    "name": "Aromalilith Magnolia",
+    "type": "Fusion"
+  },
+  "33779875": {
+    "name": "Teardrop the Rikka Queen",
+    "type": "Xyz"
+  },
+  "9349094": {
+    "name": "Sacred Tree Beast, Hyperyton",
+    "type": "Xyz"
+  },
+  "72924435": {
+    "name": "Periallis, Empress of Blossoms",
+    "type": "Synchro"
+  },
+  "21903613": {
+    "name": "Sylvan Dancepione",
+    "type": "Link"
+  },
+  "12954226": {
+    "name": "Circle of the Fairies",
+    "type": "Synchro"
+  },
+  "40227329": {
+    "name": "Go! - D/D/D Divine Zero King Rage",
+    "type": "Pendulum Effect"
+  },
+  "19302550": {
+    "name": "D/D Savant Newton",
+    "type": "Pendulum Effect"
+  },
+  "20715411": {
+    "name": "D/D/D Zero Doom Queen Machinex",
+    "type": "Pendulum Effect"
+  },
+  "74069667": {
+    "name": "D/D/D Oblivion King Abyss Ragnarok",
+    "type": "Pendulum Effect"
+  },
+  "5997110": {
+    "name": "D/D Count Surveyor",
+    "type": "Pendulum Effect"
+  },
+  "41546": {
+    "name": "D/D Savant Thomas",
+    "type": "Pendulum Effect"
+  },
+  "28406301": {
+    "name": "D/D Gryphon",
+    "type": "Pendulum Effect"
+  },
+  "93317313": {
+    "name": "D/D Defense Soldier",
+    "type": "Effect"
+  },
+  "46796664": {
+    "name": "D/D Savant Copernicus",
+    "type": "Pendulum Effect"
+  },
+  "67322708": {
+    "name": "D/D Lance Soldier",
+    "type": "Tuner"
+  },
+  "45206713": {
+    "name": "D/D Swirl Slime",
+    "type": "Effect"
+  },
+  "42382265": {
+    "name": "D/D Scale Surveyor",
+    "type": "Pendulum Effect"
+  },
+  "72291412": {
+    "name": "D/D Necro Slime",
+    "type": "Effect"
+  },
+  "11609969": {
+    "name": "D/D Savant Kepler",
+    "type": "Pendulum Effect"
+  },
+  "44186624": {
+    "name": "D/D/D Supreme King Kaiser",
+    "type": "Effect"
+  },
+  "81439174": {
+    "name": "Foolish Burial",
+    "type": "Normal Spell"
+  },
+  "32665564": {
+    "name": "Dark Contract with the Zero King",
+    "type": "Continuous Spell"
+  },
+  "46372010": {
+    "name": "Dark Contract with the Gate",
+    "type": "Continuous Spell"
+  },
+  "73360025": {
+    "name": "Dark Contract with the Swamp King",
+    "type": "Continuous Spell"
+  },
+  "91781484": {
+    "name": "D/D/D Headhunt",
+    "type": "Normal Trap"
+  },
+  "9765723": {
+    "name": "Dark Contract with the Witch",
+    "type": "Continuous Trap"
+  },
+  "71398055": {
+    "name": "D/D/D/D Dimensional King Arc Crisis",
+    "type": "Fusion"
+  },
+  "84569886": {
+    "name": "D/D/D Super Doom King Purple Armageddon",
+    "type": "Fusion"
+  },
+  "27873305": {
+    "name": "D/D/D Wave Oblivion King Caesar Ragnarok",
+    "type": "Fusion"
+  },
+  "16006416": {
+    "name": "D/D/D Flame High King Genghis",
+    "type": "Fusion"
+  },
+  "11852093": {
+    "name": "D/D/D Alfred the Divine Sage King",
+    "type": "Fusion"
+  },
+  "72402069": {
+    "name": "D/D/D Super Doom King Bright Armageddon",
+    "type": "Synchro"
+  },
+  "44852429": {
+    "name": "D/D/D Cursed King Siegfried",
+    "type": "Synchro"
+  },
+  "70576413": {
+    "name": "D/D/D First King Clovis",
+    "type": "Synchro"
+  },
+  "46593546": {
+    "name": "D/D/D Deviser King Deus Machinex",
+    "type": "Xyz"
+  },
+  "15939229": {
+    "name": "D/D/D Duo-Dawn King Kali Yuga",
+    "type": "Xyz"
+  },
+  "18897163": {
+    "name": "D/D/D Super Doom King Dark Armageddon",
+    "type": "Xyz"
+  },
+  "32232538": {
+    "name": "D/D/D Wise King Solomon",
+    "type": "Xyz"
+  },
+  "30998403": {
+    "name": "D/D/D Sky King Zeus Ragnarok",
+    "type": "Link"
+  },
+  "9024198": {
+    "name": "D/D/D Abyss King Gilgamesh",
+    "type": "Link"
+  },
+  "14105623": {
+    "name": "Odd-Eyes Arc Pendulum Dragon",
+    "type": "Pendulum Normal"
+  },
+  "16306932": {
+    "name": "Odd-Eyes Revolution Dragon",
+    "type": "Pendulum Effect"
+  },
+  "48171151": {
+    "name": "Astrograph Sorcerer, the Starfrost Magician",
+    "type": "Pendulum Effect"
+  },
+  "75787708": {
+    "name": "Odd-Eyes Pendulum Dragon, Four Heavenly Dragons",
+    "type": "Pendulum Effect"
+  },
+  "14920218": {
+    "name": "Oafdragon Magician",
+    "type": "Pendulum Effect"
+  },
+  "1186447": {
+    "name": "Horoscope Sorcerer, the Stargazer Magician",
+    "type": "Pendulum Effect"
+  },
+  "40318957": {
+    "name": "Performapal Skullcrobat Joker",
+    "type": "Pendulum Effect"
+  },
+  "75672051": {
+    "name": "Black Fang Magician",
+    "type": "Pendulum Effect"
+  },
+  "73941492": {
+    "name": "Harmonizing Magician",
+    "type": "Pendulum Effect"
+  },
+  "37469904": {
+    "name": "Duelist Alliance",
+    "type": "Normal Spell"
+  },
+  "53208660": {
+    "name": "Pendulum Call",
+    "type": "Normal Spell"
+  },
+  "82768499": {
+    "name": "Spiral Flame Strike",
+    "type": "Normal Spell"
+  },
+  "27813661": {
+    "name": "Sky Iris",
+    "type": "Field Spell"
+  },
+  "96227613": {
+    "name": "Supreme King Gate Zero",
+    "type": "Pendulum Effect"
+  },
+  "48144509": {
+    "name": "Odd-Eyes Fusion",
+    "type": "Normal Spell"
+  },
+  "69610326": {
+    "name": "Supreme King Dragon Darkwurm",
+    "type": "Pendulum Effect"
+  },
+  "92428405": {
+    "name": "Soul of the Supreme King",
+    "type": "Normal Trap"
+  },
+  "6218704": {
+    "name": "Odd-Eyes Arcray Dragon",
+    "type": "Fusion"
+  },
+  "13331639": {
+    "name": "Supreme King Z-ARC",
+    "type": "Fusion"
+  },
+  "53262004": {
+    "name": "Odd-Eyes Vortex Dragon",
+    "type": "Fusion"
+  },
+  "70771599": {
+    "name": "Supreme King Dragon Clear Wing",
+    "type": "Synchro"
+  },
+  "5148778": {
+    "name": "Starving Venom Wing Dragon",
+    "type": "Fusion"
+  },
+  "64276752": {
+    "name": "Arc Rebellion Xyz Dragon",
+    "type": "Xyz"
+  },
+  "28781003": {
+    "name": "Raider's Knight",
+    "type": "Xyz"
+  },
+  "42160203": {
+    "name": "Supreme King Dragon Dark Rebellion",
+    "type": "Xyz"
+  },
+  "58083496": {
+    "name": "Odd-Eyes Override Dragon",
+    "type": "Link"
   }
 }

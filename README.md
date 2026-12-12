@@ -62,6 +62,10 @@ Don't edit `index.html` or `content/decklists.json` directly. The build rewrites
 
 Photos go in `art/` (deck photos) and `cards/` (card photos) at full quality. The build makes smaller copies in `web/` for the live site, so it loads quickly; don't edit `web/` by hand.
 
+## Brother's Decks (guest chapter)
+
+The `guests` block at the end of `content/decks.json` is a separate page for my brother's decks (Aromage Rikka, D/D/D, Odd-Eyes Z-ARC). Their lists come from `ydk/aromage-rikka.ydk`, `ydk/ddd.ydk` and `ydk/odd-eyes-z-arc.ydk` and their photos from `art/`, and they update the same way as any other deck: upload a new `.ydk` with the same file name. Guest decks have decklists, card text and `.ydk` downloads, but they are not scored, counted in the Factoids, or given visual guides, and the home page still counts twenty-one decks. To add a guest deck, add it to `guests.decks` with its own slug and put its `.ydk` and photo in `ydk/` and `art/`.
+
 ## Offline copies
 
 The [offline release](https://github.com/billionairepotential-pixel/the-vault-dec-2026/releases/tag/offline) always has the latest:

@@ -340,5 +340,35 @@
         }
       ]
     }
-  ]
+  ],
+  "guests": {
+    "id": "brother",
+    "no": "Guest chapter",
+    "title": "Brother's Decks",
+    "family": "Guest chapter — the three decks my brother plays.",
+    "intro": "Three decks built for my brother: Aromage Rikka, D/D/D and Odd-Eyes Z-ARC. They sit outside the twenty-one-deck collection, so they aren't scored on the Analysis page or counted in the Factoids.",
+    "decks": [
+      {
+        "slug": "aromage-rikka",
+        "name": "Aromage Rikka",
+        "style": "Plant · Life Point gain",
+        "tagline": "Aroma Plant monsters that profit from gaining Life Points, with a Rikka Plant package; it aims to end on Aromaseraphy Sweet Marjoram, Aromaseraphy Jasmine and Aromalilith Magnolia behind Aroma Garden, Aroma Gardening and the Dried and Blessed Winds.",
+        "updated": "2026-12-11"
+      },
+      {
+        "slug": "ddd",
+        "name": "D/D/D",
+        "style": "Fiend · Pendulum",
+        "tagline": "D/D Fiend Pendulums fed by Dark Contract Spells and Traps, climbing into a full Extra Deck of D/D/D kings.",
+        "updated": "2026-12-05"
+      },
+      {
+        "slug": "odd-eyes-z-arc",
+        "name": "Odd-Eyes Z-ARC",
+        "style": "Dragon · Pendulum",
+        "tagline": "Odd-Eyes and Magician Pendulums searched by Duelist Alliance, Pendulum Call and Astrograph Sorcerer, with Supreme King Gate Zero and Darkwurm for the Z-ARC side and the Four Heavenly Dragons in the Extra Deck.",
+        "updated": "2026-12-11"
+      }
+    ]
+  }
 }

@@ -429,6 +429,7 @@
     color:var(--parchment-dim);cursor:pointer;transition:border-color .2s, color .2s, background .2s;
   }
   .vtab:hover{color:var(--parchment);border-color:var(--parchment-faint);}
+  .vtab[hidden]{display:none;}
   .vtab[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink);}
 
   .viewer-notes[hidden]{display:none!important;}
@@ -512,6 +513,13 @@
   .teaser p{color:var(--parchment-dim);margin-top:14px;max-width:46ch;}
   .teaser .ydk-link{margin-top:22px;}
   .teaser-list{display:flex;flex-direction:column;gap:2px;}
+  .guest-teaser[hidden]{display:none;}
+  .guest-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-content:start;}
+  @media (max-width:560px){.guest-tiles{grid-template-columns:1fr;}}
+  .guest-tiles .collection-tile .art{aspect-ratio:4/5;}
+  .guest-tiles .collection-tile .meta{padding:14px;}
+  .guest-tiles .collection-tile h3{font-size:1.05rem;}
+  .guest-tiles .collection-tile .chapter-no{font-size:0.6rem;letter-spacing:0.1em;}
 
   /* ---------- Factoids page ---------- */
   .fx-teaser-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start;}
@@ -983,6 +991,15 @@
       </div>
       <div class="fx-teaser-grid" id="fxTeaser"></div>
     </div>
+    <div class="teaser guest-teaser" id="guestTeaser" hidden>
+      <div>
+        <span class="eyebrow"></span>
+        <h2></h2>
+        <p></p>
+        <button class="ydk-link" type="button"></button>
+      </div>
+      <div class="guest-tiles"></div>
+    </div>
     <div class="home-visits" id="homeVisits" hidden>
       <div class="stat"><div class="n" id="visitCount"></div><div class="l" id="visitLabel">Visits since Oct 2026</div></div>
     </div>
@@ -1157,6 +1174,8 @@ function asset(path){
   var FACTOIDS = /*@FACTOIDS@*/null;
   var PLAYSTYLES = /*@PLAYSTYLES@*/null;
   var ERAS = /*@ERAS@*/null;
+  /* Guest chapter: decks shown on their own page, outside the collection (no scores, factoids or guides). */
+  var GUESTS = /*@GUESTS@*/null;
   var DECK_INDEX = {};
   var totalDecks = COLLECTIONS.reduce(function(n, c){ return n + c.decks.length; }, 0);
 
@@ -1173,6 +1192,11 @@ function asset(path){
   var fxLink = el("button", {class: "nav-link is-analysis", "data-nav": "factoids"});
   fxLink.textContent = "Factoids";
   navLinks.appendChild(fxLink);
+  if (GUESTS){
+    var gLink = el("button", {class: "nav-link is-guest", "data-nav": GUESTS.id});
+    gLink.textContent = GUESTS.title;
+    navLinks.appendChild(gLink);
+  }
   // The link row scrolls sideways on narrow screens with its scrollbar hidden; fade whichever edge has more links.
   function navFade(){
     var max = navLinks.scrollWidth - navLinks.clientWidth;
@@ -1240,8 +1264,8 @@ function asset(path){
 
   /* ---------- Chapter pages ---------- */
   var mount = document.getElementById("chapterMount");
-  COLLECTIONS.forEach(function(c){
-    var section = el("section", {id: "page-" + c.id, hidden: "hidden"});
+  function renderChapter(c, guest){
+    var section = el("section", {id: "page-" + c.id, hidden: "hidden", class: guest ? "is-guest" : null});
     var head = el("div", {class: "chapter-head"});
     var back = el("button", {class: "back-link", "data-nav": "home"});
     back.innerHTML = "&larr;&nbsp; All collections";
@@ -1250,7 +1274,7 @@ function asset(path){
     head.appendChild(text("h2", null, c.title));
     if (c.family) head.appendChild(text("p", "chapter-family", c.family));
     head.appendChild(text("p", null, c.intro));
-    head.appendChild(text("div", "chapter-count", c.decks.length + " deck" + (c.decks.length === 1 ? "" : "s") + " in this collection"));
+    head.appendChild(text("div", "chapter-count", c.decks.length + " deck" + (c.decks.length === 1 ? "" : "s") + (guest ? " · not part of the collection" : " in this collection")));
     section.appendChild(head);
 
     var list = el("div", {class: "deck-list"});
@@ -1262,10 +1286,13 @@ function asset(path){
         text("span", "peek", "View decklist")
       ]);
       var artWrap = el("div", {class: "art-wrap"}, [artBtn]);
-      var chips = el("div", {class: "key-cards", "aria-label": "Best 5-card opening hand"});
-      chips.appendChild(text("span", "kc-label", "Best opening hand"));
-      var kc = {}; d.keyCards.forEach(function(k){ kc[k] = (kc[k] || 0) + 1; });
-      Object.keys(kc).forEach(function(k){ chips.appendChild(text("span", "chip", kc[k] > 1 ? k + " ×" + kc[k] : k)); });
+      var chips = null;
+      if (d.keyCards && d.keyCards.length){
+        chips = el("div", {class: "key-cards", "aria-label": "Best 5-card opening hand"});
+        chips.appendChild(text("span", "kc-label", "Best opening hand"));
+        var kc = {}; d.keyCards.forEach(function(k){ kc[k] = (kc[k] || 0) + 1; });
+        Object.keys(kc).forEach(function(k){ chips.appendChild(text("span", "chip", kc[k] > 1 ? k + " ×" + kc[k] : k)); });
+      }
 
       var counts = el("div", {class: "deck-counts"});
       counts.innerHTML = "<b>" + d.main + "</b> Main &nbsp;·&nbsp; <b>" + d.extra + "</b> Extra<br>" + d.breakdown;
@@ -1279,11 +1306,17 @@ function asset(path){
       viewBtn.textContent = "Full decklist";
       var guideA = el("a", {class: "guide-link", href: "#guide-" + d.slug});
       guideA.textContent = "Visual guide";
-      var foot = el("div", {class: "deck-foot"}, [counts, el("div", {class: "foot-actions"}, [viewBtn, guideA, ydk])]);
+      var dlBtn = null;
+      if (guest){
+        dlBtn = el("button", {class: "ydk-link", type: "button", "data-deck": d.slug, "data-view": "help",
+          title: "Download the .ydk file or copy a ydke:// link"});
+        dlBtn.textContent = "Get the .ydk";
+      }
+      var foot = el("div", {class: "deck-foot"}, [counts, el("div", {class: "foot-actions"}, guest ? [viewBtn, dlBtn] : [viewBtn, guideA, ydk])]);
       var titleBtn = el("button", {class: "deck-title-link", type: "button", "data-deck": d.slug});
       titleBtn.textContent = d.name;
       var title = el("h3", null, [titleBtn]);
-      DECK_INDEX[d.slug] = {deck: d, collection: c};
+      DECK_INDEX[d.slug] = {deck: d, collection: c, guest: !!guest};
       var body = el("div", {class: "deck-body"}, [
         title,
         d.style ? text("span", "deck-style", d.style) : null,
@@ -1297,7 +1330,28 @@ function asset(path){
     });
     section.appendChild(list);
     mount.appendChild(section);
-  });
+  }
+  COLLECTIONS.forEach(function(c){ renderChapter(c, false); });
+  if (GUESTS) renderChapter(GUESTS, true);
+
+  /* ---------- Home: guest chapter teaser ---------- */
+  (function(){
+    var t = document.getElementById("guestTeaser"); if (!GUESTS || !t) return;
+    t.querySelector(".eyebrow").textContent = GUESTS.no;
+    t.querySelector("h2").textContent = GUESTS.title;
+    t.querySelector("p").textContent = GUESTS.intro;
+    var ob = t.querySelector(".ydk-link"); ob.textContent = "Open " + GUESTS.title; ob.setAttribute("data-nav", GUESTS.id);
+    var g = t.querySelector(".guest-tiles");
+    GUESTS.decks.forEach(function(d){
+      var tile = el("button", {class: "collection-tile", type: "button", "data-deck": d.slug, "aria-label": "Open " + d.name + " decklist"});
+      tile.appendChild(el("img", {class: "art", src: asset("art/" + d.slug + ".png"), alt: "", loading: "lazy"}));
+      tile.appendChild(el("div", {class: "scrim"}));
+      tile.appendChild(el("div", {class: "meta"}, [text("span", "chapter-no", d.style || ""), text("h3", null, d.name),
+        text("span", "count", d.main + " Main · " + d.extra + " Extra")]));
+      g.appendChild(tile);
+    });
+    t.hidden = false;
+  })();
 
   /* ---------- Analysis ---------- */
   var RLABEL = {cons: "Consistency", ceil: "Ceiling", floor: "Floor", g1: "Going first", g2: "Going second",
@@ -1315,7 +1369,7 @@ function asset(path){
   }
   function copies(name){
     var n = 0;
-    Object.keys(DECKLISTS).forEach(function(s){ ["monsters","spells","traps"].forEach(function(z){
+    Object.keys(DECKLISTS).forEach(function(s){ if (DECK_INDEX[s] && DECK_INDEX[s].guest) return; ["monsters","spells","traps"].forEach(function(z){
       DECKLISTS[s][z].forEach(function(c){ if (c.n === name) n += c.q; }); }); });
     return n;
   }
@@ -1879,7 +1933,7 @@ function asset(path){
       });
       return box;
     }
-    var listsAsOf = Object.keys(DECK_INDEX).reduce(function(m, s){ var u = DECK_INDEX[s].deck.updated || ""; return u > m ? u : m; }, "");
+    var listsAsOf = Object.keys(DECK_INDEX).reduce(function(m, s){ var u = DECK_INDEX[s].guest ? "" : DECK_INDEX[s].deck.updated || ""; return u > m ? u : m; }, "");
     document.getElementById("fxAsOf").textContent = "Counted from the decklists as of " + listsAsOf + " · Main and Extra Deck";
 
     var used = F.types.filter(function(t){ return t.q > 0; }), unused = F.types.filter(function(t){ return t.q === 0; });
@@ -2602,7 +2656,7 @@ function asset(path){
   window.addEventListener("resize", function(){ if (gEl.hidden || !gSlides.length) return; clearTimeout(rT); rT = setTimeout(renderSlide, 120); });
 
   /* ---------- Router ---------- */
-  var validIds = ["home", "analysis", "factoids"].concat(COLLECTIONS.map(function(c){ return c.id; }));
+  var validIds = ["home", "analysis", "factoids"].concat(COLLECTIONS.map(function(c){ return c.id; }), GUESTS ? [GUESTS.id] : []);
   var currentPage = null;
 
   /* ---------- Screen choreography ----------
@@ -2626,8 +2680,8 @@ function asset(path){
     var body = card.querySelector(".deck-body"), chips = card.querySelector(".key-cards");
     card.classList.remove("ly-await");
     layer([card.querySelector(".art-wrap")], "ly-art", start);
-    var n = layer([body.children[0], body.children[1], chips.querySelector(".kc-label")], "ly", start + 1);
-    n = layer(Array.prototype.slice.call(chips.querySelectorAll(".chip")), "ly-q", n * 2);
+    var n = layer([body.children[0], body.children[1], chips ? chips.querySelector(".kc-label") : body.children[2]], "ly", start + 1);
+    if (chips) n = layer(Array.prototype.slice.call(chips.querySelectorAll(".chip")), "ly-q", n * 2);
     layer([body.lastElementChild], "ly", Math.ceil(n / 2));
   }
   var cardWatch = ("IntersectionObserver" in window) ? new IntersectionObserver(function(entries){
@@ -2722,7 +2776,7 @@ function asset(path){
   window.addEventListener("resize", function(){ sxCollect(); });
   function show(id){
     var guideSlug = null;
-    if (id.indexOf("guide-") === 0 && DECK_INDEX[id.slice(6)]){ guideSlug = id.slice(6); id = DECK_INDEX[guideSlug].collection.id; }
+    if (id.indexOf("guide-") === 0 && DECK_INDEX[id.slice(6)] && !DECK_INDEX[id.slice(6)].guest){ guideSlug = id.slice(6); id = DECK_INDEX[guideSlug].collection.id; }
     if (validIds.indexOf(id) === -1) id = "home";
     var samePage = (id === currentPage); currentPage = id;
     if (guideSlug) openGuide(guideSlug); else closeGuide();
@@ -2734,7 +2788,7 @@ function asset(path){
     document.getElementById("page-home").hidden = (id !== "home");
     document.getElementById("page-analysis").hidden = (id !== "analysis");
     document.getElementById("page-factoids").hidden = (id !== "factoids");
-    COLLECTIONS.forEach(function(c){
+    COLLECTIONS.concat(GUESTS ? [GUESTS] : []).forEach(function(c){
       document.getElementById("page-" + c.id).hidden = (id !== c.id);
     });
     document.querySelectorAll(".nav-link").forEach(function(l){
@@ -2790,7 +2844,7 @@ function asset(path){
   });
   document.querySelector(".viewer-tabs").addEventListener("keydown", function(e){
     if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-    var tabs = Array.prototype.slice.call(document.querySelectorAll(".vtab"));
+    var tabs = Array.prototype.slice.call(document.querySelectorAll(".vtab")).filter(function(t){ return !t.hidden; });
     var i = tabs.indexOf(document.activeElement); if (i < 0) return;
     var next = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
     setView(next.getAttribute("data-view")); next.focus(); e.preventDefault();
@@ -2974,6 +3028,9 @@ function asset(path){
     copyStatus.textContent = "";
     renderList(DECKLISTS[slug]);
     renderNotes(slug);
+    var notesTab = document.querySelector('.vtab[data-view="notes"]');
+    if (notesTab) notesTab.hidden = !!entry.guest;
+    if (entry.guest && view === "notes") view = "list";
     setView(view);
     lastFocused = trigger || document.activeElement;
     viewer.classList.add("is-open");
