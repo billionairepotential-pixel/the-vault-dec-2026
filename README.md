@@ -87,7 +87,7 @@ Each collection deck card shows an **Ideal end board** under "Best opening hand"
 
 ## Flyers
 
-Each collection deck shows its flyers on its card: the portrait **Deck Profile** and the two-slide **alternate flyer** (title slide, then decklist slide). Click a preview to view it full screen, or use ↓ to download it.
+Each deck (the collection and the Brother's Decks chapter) shows its flyers on its card: the portrait **Deck Profile** and the two-slide **alternate flyer** (title slide, then decklist slide). Click a preview to view it full screen, or use ↓ to download it.
 
 - Files: `flyers/<deck-id>/profile.webp`, `alternate-1.webp` (title slide) and `alternate-2.webp` (decklist slide). They are WebP at quality 82, full resolution.
 - To replace one, save the new image over it as `.webp` with the same name. The build makes the small previews in `web/flyers/` itself.
