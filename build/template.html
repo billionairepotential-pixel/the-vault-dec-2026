@@ -2758,6 +2758,10 @@ function asset(path){
       var ht = el("p", {class: "pair"}); ht.appendChild(text("b", null, "Hand test"));
       ht.appendChild(document.createTextNode("Going first: written " + d.g1j.toFixed(1) + ", hand test " + d.g1a.toFixed(2) + ". Going second: written " + d.g2j.toFixed(1) + ", hand test " + d.g2a.toFixed(2) + ". Interaction: written " + d.intj.toFixed(1) + ", hand test " + d.inta.toFixed(2) + "."));
       right.appendChild(ht);
+      [["g1", "Going first"], ["g2", "Going second"]].forEach(function(k){
+        var n = d.anchorNotes && d.anchorNotes[k[0]]; if (!n) return;
+        var e = el("p", {class: "pair"}); e.appendChild(text("b", null, k[1] + ": written rating kept")); e.appendChild(document.createTextNode(n)); right.appendChild(e);
+      });
       card.appendChild(el("div", {class: "deck-an-body"}, [left, right]));
       var det = el("details", {class: "counted"});
       det.appendChild(text("summary", null, "How the odds were counted"));

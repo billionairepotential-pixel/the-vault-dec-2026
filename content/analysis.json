@@ -1409,16 +1409,16 @@
   },
   "asOf": "2026-12-07",
   "guests": {
-    "_readme": "Brother's Decks (guest chapter): scored with the same model and hand test as the collection, but kept out of the ranking. 'wouldRank' is worked out by the build.",
+    "_readme": "Brother's Decks (guest chapter): scored with the same model and hand test as the collection, but kept out of the ranking. 'wouldRank' is worked out by the build. Written ratings: Aromage Rikka and Odd-Eyes Z-ARC from the Dec 11 ratings, D/D/D from the Dec 2 rating with meta fit 5.5.",
     "aromage-rikka": {
-      "cons": 7.0,
-      "ceil": 7.0,
-      "floor": 6.0,
-      "g1": 7.0,
-      "g2": 6.5,
+      "cons": 7.5,
+      "ceil": 7.5,
+      "floor": 7.5,
+      "g1": 7.5,
+      "g2": 7.0,
       "res": 7.0,
-      "int": 7.0,
-      "meta": 3.0,
+      "int": 7.5,
+      "meta": 4.5,
       "diff": 7,
       "verdict": "A Life Point control deck: Aroma monsters keep its LP ahead, Rikka Plants add a negate, and the Winds Continuous Traps turn every LP gain into removal.",
       "edge": "12 one-card starters with Rikka Petal, Rikka Glamour and Lonefire Blossom to dig, and a back row that keeps working turn after turn: Dried Winds destroys a monster each time it gains LP, Blessed Winds recycles Aroma monsters, and Aroma Garden keeps the LP lead.",
@@ -1474,14 +1474,14 @@
       }
     },
     "ddd": {
-      "cons": 7.5,
+      "cons": 8.0,
       "ceil": 8.5,
-      "floor": 6.0,
-      "g1": 8.0,
-      "g2": 6.0,
-      "res": 6.5,
-      "int": 8.0,
-      "meta": 4.0,
+      "floor": 7.0,
+      "g1": 8.5,
+      "g2": 7.0,
+      "res": 7.5,
+      "int": 7.5,
+      "meta": 5.5,
       "diff": 9,
       "verdict": "A long D/D/D Pendulum combo: Dark Contract with the Gate and Zero Doom Queen Machinex start the chain, and a full Extra Deck of D/D/D kings ends it with removal and negates.",
       "edge": "13 one-card starters and 20 engine pieces mean almost every hand has a play (0.3% bricks), and Machinex, Dark Contract with the Witch and D/D/D Headhunt give it removal and monster theft on the opponent's turn.",
@@ -1532,17 +1532,20 @@
         "breakers": [
           "D/D/D Supreme King Kaiser"
         ]
+      },
+      "anchorNotes": {
+        "g2": "Kept at 7.0 from the Dec 2 rating: the hand test counts only Supreme King Kaiser as a breaker, but Dark Contract with the Witch, D/D/D Headhunt and Machinex also destroy or steal cards going second."
       }
     },
     "odd-eyes-z-arc": {
-      "cons": 7.5,
-      "ceil": 8.0,
-      "floor": 6.5,
-      "g1": 8.0,
-      "g2": 6.0,
+      "cons": 8.0,
+      "ceil": 8.5,
+      "floor": 7.0,
+      "g1": 7.5,
+      "g2": 7.5,
       "res": 7.5,
-      "int": 7.0,
-      "meta": 3.5,
+      "int": 8.0,
+      "meta": 5.0,
       "diff": 8,
       "verdict": "A Pendulum combo deck built on Odd-Eyes and the Magicians, with the Four Heavenly Dragons and the Supreme King cards turning a Pendulum Summon into Fusion, Synchro and Xyz Dragons.",
       "edge": "17 one-card starters (94.3% to open one), searches from Odd-Eyes Pendulum Dragon, Four Heavenly Dragons, Astrograph Sorcerer and Spiral Flame Strike, and Pendulum Monsters that return to the Extra Deck so the deck can summon them again next turn.",
@@ -1590,6 +1593,10 @@
         "breakers": [
           "Dark Ruler No More"
         ]
+      },
+      "anchorNotes": {
+        "g1": "Kept at 7.5 from the Dec 11 rating: the hand test counts each searcher as a full start, but most lines need a second Pendulum piece before the deck can Pendulum Summon.",
+        "g2": "Kept at 7.5 from the Dec 11 rating: the hand test counts only Dark Ruler No More as a breaker, but Spiral Flame Strike, Black Fang Magician and the Four Heavenly Dragons Extra Deck also remove cards going second."
       }
     }
   }
