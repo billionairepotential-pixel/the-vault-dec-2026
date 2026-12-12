@@ -869,7 +869,7 @@
   .slide.is-flow{aspect-ratio:auto;width:min(880px, 100%);height:100%;max-height:none;overflow-y:auto;overscroll-behavior:contain;}
   .slide.is-flow .s-body{flex:1 0 auto;}   /* grow with the content and scroll, rather than squeeze it under the footer */
   .slide[data-col="method"]{--hue:#c9a24b;} .slide[data-col="playstyle-1"]{--hue:#c2553f;} .slide[data-col="playstyle-2"]{--hue:#3aa394;}
-  .slide[data-col="nostalgic-1"]{--hue:#9a68c9;} .slide[data-col="nostalgic-2"]{--hue:#4f84d6;} .slide[data-col="nostalgic-3"]{--hue:#62a85e;}
+  .slide[data-col="nostalgic-1"]{--hue:#9a68c9;} .slide[data-col="nostalgic-2"]{--hue:#4f84d6;} .slide[data-col="nostalgic-3"]{--hue:#62a85e;} .slide[data-col="brother"]{--hue:#d98a3a;}
   .s-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;}
   .s-kicker{font-family:var(--font-mono);font-size:max(0.6rem, 1.35cqw);letter-spacing:0.16em;text-transform:uppercase;color:var(--hue);}
   .s-mark{font-family:var(--font-display);font-size:max(0.7rem, 1.7cqw);color:var(--parchment-faint);white-space:nowrap;}
@@ -1389,7 +1389,7 @@ function asset(path){
           title: "Download the .ydk file or copy a ydke:// link"});
         dlBtn.textContent = "Get the .ydk";
       }
-      var foot = el("div", {class: "deck-foot"}, [counts, el("div", {class: "foot-actions"}, guest ? [viewBtn, dlBtn] : [viewBtn, guideA, ydk])]);
+      var foot = el("div", {class: "deck-foot"}, [counts, el("div", {class: "foot-actions"}, guest ? [viewBtn, guideA, dlBtn] : [viewBtn, guideA, ydk])]);
       var titleBtn = el("button", {class: "deck-title-link", type: "button", "data-deck": d.slug});
       titleBtn.textContent = d.name;
       var title = el("h3", null, [titleBtn]);
@@ -2378,9 +2378,11 @@ function asset(path){
 
   function buildSlides(slug){
     var g = GD.guides[slug], deck = DECK_INDEX[slug].deck, col = DECK_INDEX[slug].collection, S = [];
+    var isGuest = !!DECK_INDEX[slug].guest, AN = isGuest ? GUESTS.analysis[slug] : ANALYSIS.decks[slug], KC = deck.keyCards || [];
     function key(){
-      for (var i = 0; i < deck.keyCards.length; i++){ if (GD.rects[slug].r[deck.keyCards[i]]) return deck.keyCards[i]; }
-      return (ANALYSIS.decks[slug].odds.starters || [])[0];
+      for (var i = 0; i < KC.length; i++){ if (GD.rects[slug].r[KC[i]]) return KC[i]; }
+      if (g.plan && g.plan.open && g.plan.open.length && GD.rects[slug].r[g.plan.open[0].c]) return g.plan.open[0].c;
+      return (AN.odds.starters || [])[0];
     }
     S.push({k: "Visual guide", t: deck.name, f: function(b, W){
       var cov = el("div", {class: "cover"});
@@ -2401,7 +2403,7 @@ function asset(path){
         toc.appendChild(el("li", null, [bt]));
       });
       tocP.appendChild(toc); col2.appendChild(tocP);
-      var others = deck.keyCards.filter(function(n){ return GD.rects[slug].r[n]; });
+      var others = KC.filter(function(n){ return GD.rects[slug].r[n]; });
       if (others.length){
         var ks = el("div", {class: "s-panel", "data-optional": "1"}); ks.appendChild(text("p", "s-sub", "Best opening hand"));
         var st = el("div", {class: "strip"}); others.slice(0, 5).forEach(function(n){ var c = gcard(slug, n, W * 0.075); if (c) st.appendChild(c); });
@@ -2639,16 +2641,17 @@ function asset(path){
         sw.appendChild(p);
       });
       b.appendChild(sw);
-      var a = ANALYSIS.decks[slug];
-      b.appendChild(el("div", {class: "s-panel"}, [el("p", {class: "s-text dim", html:
-        "Collection ranking: <strong>#" + a.rank + "</strong> of " + ANALYSIS.rank.length + " · overall <strong>" + a.overall.toFixed(2) + "</strong> · " + esc(a.verdict)})]));
+      var a = AN;
+      b.appendChild(el("div", {class: "s-panel"}, [el("p", {class: "s-text dim", html: isGuest
+        ? "Not part of the collection ranking · would place <strong>#" + a.wouldRank + "</strong> of " + (GUESTS.collectionSize + 1) + " · overall <strong>" + a.overall.toFixed(2) + "</strong> · " + esc(a.verdict)
+        : "Collection ranking: <strong>#" + a.rank + "</strong> of " + ANALYSIS.rank.length + " · overall <strong>" + a.overall.toFixed(2) + "</strong> · " + esc(a.verdict)})]));
     }});
-    S.push({k: "The decklist", t: "40 Main · 15 Extra", f: function(b){
+    S.push({k: "The decklist", t: (deck.main || 40) + " Main · " + (deck.extra || 15) + " Extra", f: function(b){
       var fin = el("div", {class: "final"});
       fin.appendChild(el("img", {src: asset("art/" + slug + ".png"), alt: deck.name + " decklist"}));
       var open = el("button", {class: "ydk-link", type: "button", "data-guide-deck": slug}); open.textContent = "Open decklist";
       var notes = el("button", {class: "guide-link", type: "button", "data-guide-deck": slug, "data-view": "notes"}); notes.textContent = "Deck notes";
-      fin.appendChild(el("div", {class: "acts"}, [open, notes]));
+      fin.appendChild(el("div", {class: "acts"}, isGuest ? [open] : [open, notes]));
       b.appendChild(fin);
     }});
     return S;
@@ -3012,7 +3015,7 @@ function asset(path){
   window.addEventListener("resize", function(){ sxCollect(); });
   function show(id){
     var guideSlug = null;
-    if (id.indexOf("guide-") === 0 && DECK_INDEX[id.slice(6)] && !DECK_INDEX[id.slice(6)].guest){ guideSlug = id.slice(6); id = DECK_INDEX[guideSlug].collection.id; }
+    if (id.indexOf("guide-") === 0 && DECK_INDEX[id.slice(6)]){ guideSlug = id.slice(6); id = DECK_INDEX[guideSlug].collection.id; }
     if (validIds.indexOf(id) === -1) id = "home";
     var samePage = (id === currentPage); currentPage = id;
     if (guideSlug) openGuide(guideSlug); else closeGuide();
