@@ -75,6 +75,14 @@ Every deck card links to its reference guide in two formats, kept in `reference-
 
 To update a guide, replace both files with the same names (the slug is the deck's slug in `content/decks.json`, e.g. `horus-mitsurugi`). The build reads the version from the Markdown title line (`(v8.0)`) and the file sizes, and warns when a deck is missing either file. The offline copies link to these files on the live site instead of including them.
 
+## Flyers
+
+Each collection deck shows its flyers on its card: the portrait **Deck Profile** and the two-slide **alternate flyer** (title slide, then decklist slide). Click a preview to view it full screen, or use ↓ to download it.
+
+- Files: `flyers/<deck-id>/profile.webp`, `alternate-1.webp` (title slide) and `alternate-2.webp` (decklist slide). They are WebP at quality 82, full resolution.
+- To replace one, save the new image over it as `.webp` with the same name. The build makes the small previews in `web/flyers/` itself.
+- Offline copies include the previews and link to the live site for the full-size flyers.
+
 ## Offline copies
 
 The [offline release](https://github.com/billionairepotential-pixel/the-vault-dec-2026/releases/tag/offline) always has the latest:

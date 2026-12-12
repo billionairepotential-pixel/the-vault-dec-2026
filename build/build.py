@@ -552,7 +552,22 @@ def build(allow_offline):
         head = open(md, encoding="utf8").readline()
         m = re.search(r"\(v([0-9][0-9.]*)\)", head)
         refguides[slug] = {"pdf": os.path.getsize(pdf), "md": os.path.getsize(md), "v": m.group(1) if m else None}
-    for key, val in {"COLLECTIONS": js(collections), "DECKLISTS": js({s: decklists[s] for s in all_slugs}), "GUESTS": js(guest_page), "REFGUIDES": js(refguides),
+    # flyers: flyers/<slug>/profile.webp (the portrait Deck Profile) and alternate-1/-2.webp (the two-slide
+    # alternate flyer: title slide, then decklist slide). Small previews come from web/flyers/.
+    flyers = {}
+    for slug in all_slugs:
+        items = []
+        for name in FLYER_NAMES:
+            f = P("flyers", slug, name + ".webp")
+            if not os.path.exists(f): continue
+            try:
+                from PIL import Image
+                w, h = Image.open(f).size
+            except Exception: w = h = 0
+            items.append({"k": name, "b": os.path.getsize(f), "w": w, "h": h})
+        if items: flyers[slug] = items
+        elif slug in slugs: warn(f"{slug}: no flyers in flyers/{slug}/ (profile.webp, alternate-1.webp, alternate-2.webp)")
+    for key, val in {"COLLECTIONS": js(collections), "DECKLISTS": js({s: decklists[s] for s in all_slugs}), "GUESTS": js(guest_page), "REFGUIDES": js(refguides), "FLYERS": js(flyers),
                      "YDK": js(dict(sorted(ydk_out.items()))), "NOTES": js(notes), "ANALYSIS": js(page_analysis),
                      "FACTOIDS": js(factoids(slugs, decklists, cards)),
                      "PLAYSTYLES": js(playstyles(slugs)),
@@ -571,6 +586,8 @@ def build(allow_offline):
 # The live site loads smaller copies of the photos from web/ (the offline zip keeps the full-quality originals).
 WEB_SCALES = (("art", 0.85), ("cards", 0.6))
 def web_path(folder, f): return P("web", folder, os.path.splitext(f)[0] + ".webp")
+FLYER_NAMES = ("profile", "alternate-1", "alternate-2")
+FLYER_THUMB_W = {"profile": 360, "alternate-1": 520, "alternate-2": 520}   # 2x the size shown on the deck page
 
 def web_images():
     """Write web/<folder>/<name>.webp for every photo whose source changed since the last build."""
@@ -595,6 +612,25 @@ def web_images():
         keep = {os.path.basename(web_path(folder, f)) for f in os.listdir(P(folder))}
         for f in os.listdir(P("web", folder)):            # photos whose source was deleted
             if f not in keep: os.remove(P("web", folder, f)); made.append(f"web/{folder}/{f} (removed)")
+    # flyer previews: web/flyers/<slug>/<name>.webp (the full flyers stay in flyers/)
+    if os.path.isdir(P("flyers")):
+        wanted = set()
+        for slug in sorted(os.listdir(P("flyers"))):
+            if not os.path.isdir(P("flyers", slug)): continue
+            for f in sorted(os.listdir(P("flyers", slug))):
+                name = os.path.splitext(f)[0]
+                if name not in FLYER_THUMB_W: continue
+                src = f"flyers/{slug}/{f}"; dst = P("web", "flyers", slug, name + ".webp"); wanted.add(dst)
+                digest = hashlib.sha1(open(P(src), "rb").read()).hexdigest(); fresh[src] = digest
+                if manifest.get(src) == digest and os.path.exists(dst): continue
+                os.makedirs(os.path.dirname(dst), exist_ok=True)
+                im = Image.open(P(src)).convert("RGB"); w = FLYER_THUMB_W[name]
+                if im.width > w: im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+                im.save(dst, "WEBP", quality=72, method=6); made.append(src)
+        if os.path.isdir(P("web", "flyers")):
+            for root, _, files in os.walk(P("web", "flyers")):
+                for f in files:
+                    if os.path.join(root, f) not in wanted: os.remove(os.path.join(root, f)); made.append(f"web/flyers/{f} (removed)")
     save(manifest_path, fresh)
     if made: changes.append(f"web photos updated: {', '.join(made)}")
 
@@ -615,6 +651,9 @@ def build_dist(page, out):
         for folder in ("art", "cards", "fonts", "ydk"):
             for f in sorted(os.listdir(P(folder))): z.write(P(folder, f), top + folder + "/" + f)
         for f in ("cards.json", "guides.json"): z.write(P("data", f), top + "data/" + f)
+        for root, _, files in os.walk(P("web", "flyers")):
+            for f in sorted(files):
+                full = os.path.join(root, f); z.write(full, top + os.path.relpath(full, P()).replace(os.sep, "/"))
     # 2. standalone: one file, fonts and smaller photos built in
     def font(m):
         b = open(P(m.group(1)), "rb").read()
@@ -625,6 +664,10 @@ def build_dist(page, out):
         for f in sorted(os.listdir(P(folder))):
             b = open(web_path(folder, f), "rb").read()
             blocks.append(f'<script type="text/plain" id="img:{folder}/{f}" data-type="image/webp">{base64.b64encode(b).decode()}</script>')
+    for root, _, files in sorted(os.walk(P("web", "flyers"))):
+        for f in sorted(files):
+            full = os.path.join(root, f); rel = os.path.relpath(full, P()).replace(os.sep, "/")
+            blocks.append(f'<script type="text/plain" id="img:{rel}" data-type="image/webp">{base64.b64encode(open(full, "rb").read()).decode()}</script>')
     anchor = "<script>\n/* Offline build"
     if st.count(anchor) != 1: raise SystemExit("standalone: could not find where to insert the photos")
     st = st.replace(anchor, "\n".join(blocks) + "\n" + anchor)
