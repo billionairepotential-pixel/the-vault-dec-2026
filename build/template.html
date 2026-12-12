@@ -1443,14 +1443,17 @@ function asset(path){
   var FLYER_LABELS = {"profile": ["Deck Profile", "Deck Profile"],
     "alternate-1": ["Alt flyer · title", "Alternate flyer (1 of 2)"],
     "alternate-2": ["Alt flyer · decklist", "Alternate flyer (2 of 2)"]};
-  function flyerFull(slug, k){ return (WEB_IMAGES ? "" : LIVE_URL) + "flyers/" + slug + "/" + k + ".webp"; }
+  /* ?v= changes whenever a flyer file changes, so browsers never show a cached old version. */
+  function flyerV(slug, k){ var f = (FLYERS[slug] || []).filter(function(x){ return x.k === k; })[0]; return f && f.v ? "?v=" + f.v : ""; }
+  function flyerFull(slug, k){ return (WEB_IMAGES ? "" : LIVE_URL) + "flyers/" + slug + "/" + k + ".webp" + flyerV(slug, k); }
+  function flyerThumb(slug, k){ var u = asset("web/flyers/" + slug + "/" + k + ".webp"); return /^data:/.test(u) ? u : u + flyerV(slug, k); }
   function flyerFileName(name, k){ return name.replace(/[\/\\:*?"<>|]+/g, "-").replace(/\s+/g, " ").trim() + " - " + FLYER_LABELS[k][1] + ".webp"; }
   function fileSize(n){ return n >= 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB"; }
   function flyerBlock(d){
     var F = FLYERS && FLYERS[d.slug]; if (!F || !F.length) return null;
     var row = el("div", {class: "fl-row"});
     F.forEach(function(f, i){
-      var img = el("img", {src: asset("web/flyers/" + d.slug + "/" + f.k + ".webp"), alt: d.name + " — " + FLYER_LABELS[f.k][1], loading: "lazy",
+      var img = el("img", {src: flyerThumb(d.slug, f.k), alt: d.name + " — " + FLYER_LABELS[f.k][1], loading: "lazy",
         width: f.w && f.h ? String(Math.round(124 * f.w / f.h)) : null, height: "124"});
       if (!(f.w && f.h)) img.removeAttribute("width");
       var btn = el("button", {class: "fl-thumb", type: "button", "data-flyer": d.slug, "data-flyer-i": String(i),
@@ -1486,7 +1489,7 @@ function asset(path){
     fbState = {slug: slug, name: info ? info.deck.name : slug, i: 0}; fbReturn = from || null;
     var dots = document.getElementById("fbDots"); dots.innerHTML = "";
     FLYERS[slug].forEach(function(f, j){
-      var b = el("button", {type: "button", "aria-label": FLYER_LABELS[f.k][1]}, [el("img", {src: asset("web/flyers/" + slug + "/" + f.k + ".webp"), alt: ""})]);
+      var b = el("button", {type: "button", "aria-label": FLYER_LABELS[f.k][1]}, [el("img", {src: flyerThumb(slug, f.k), alt: ""})]);
       b.addEventListener("click", function(){ fbShow(j); });
       dots.appendChild(b);
     });

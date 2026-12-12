@@ -570,7 +570,8 @@ def build(allow_offline):
                 from PIL import Image
                 w, h = Image.open(f).size
             except Exception: w = h = 0
-            items.append({"k": name, "b": os.path.getsize(f), "w": w, "h": h})
+            items.append({"k": name, "b": os.path.getsize(f), "w": w, "h": h,
+                          "v": hashlib.sha1(open(f, "rb").read()).hexdigest()[:8]})   # cache-buster: changes when the flyer does
         if items: flyers[slug] = items
         elif slug in slugs: warn(f"{slug}: no flyers in flyers/{slug}/ (profile.webp, alternate-1.webp, alternate-2.webp)")
     for key, val in {"COLLECTIONS": js(collections), "DECKLISTS": js({s: decklists[s] for s in all_slugs}), "GUESTS": js(guest_page), "REFGUIDES": js(refguides), "FLYERS": js(flyers),
