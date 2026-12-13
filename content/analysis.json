@@ -51,10 +51,10 @@
   },
   "rank": [
     "scareclaw-kashtira",
+    "branded-dracotail",
     "metalmorph-fiendsmith",
     "white-forest",
     "gren-maju",
-    "branded-dracotail",
     "tenpai-wyrm",
     "dinomorphia-ryzeal",
     "runick-typhoon",
@@ -147,12 +147,12 @@
       "int": 8.0,
       "meta": 7.0,
       "diff": 8,
-      "overall": 7.76,
-      "rank": 5,
+      "overall": 8.03,
+      "rank": 2,
       "tier": "A",
-      "verdict": "The best mix of ceiling and consistency in the collection (9.0 and 8.5). Two Fusion engines rarely get stopped by a single hand trap, and three Infinite Impermanence now give it interaction going first too.",
-      "edge": "18 one-card starters (96.0%), Quick-Effect Fusions on the opponent's turn, and three Ash Blossom, three Infinite Impermanence and three Mulcharmy Fuwalos; it's 88.5% to open both a play and interaction.",
-      "risk": "Heavy discard costs drain the hand in long games, and banish or GY hate hits both engines. Branded lost Albion and Branded Opening went to 1 on the Oct 19 list.",
+      "verdict": "The best mix of ceiling and consistency in the collection (9.0 and 8.5). Two Fusion engines rarely get stopped by a single hand trap, and its interaction now leans on board breakers: Forbidden Droplet, Nibiru and Evenly Matched replace Mulcharmy Fuwalos and Effect Veiler.",
+      "edge": "18 one-card starters (96.0%), Quick-Effect Fusions on the opponent's turn, and 9 board breakers (80.8% to see one in 6 cards), with three Infinite Impermanence still working going first; it's 88.5% to open both a play and interaction.",
+      "risk": "Heavy discard costs drain the hand in long games, and banish or GY hate hits both engines. Going first it has fewer hand traps (Ash ×2, Impermanence ×3, Nibiru ×2), Forbidden Droplet is once per turn, and Branded lost Albion and Branded Opening went to 1 on the Oct 19 list.",
       "nat": [
         "Day 2 contender",
         "Branded made the YCS Houston top 32 but not YCS Orlando's. The Dracotail engine adds resilience the stock lists don't have."
@@ -190,13 +190,17 @@
         ],
         "interaction": [
           "Ash Blossom & Joyous Spring",
-          "Effect Veiler",
           "Infinite Impermanence",
-          "Mulcharmy Fuwalos",
-          "Super Polymerization"
+          "Super Polymerization",
+          "Forbidden Droplet",
+          "Nibiru, the Primal Being",
+          "Evenly Matched"
         ],
         "breakers": [
-          "Super Polymerization"
+          "Super Polymerization",
+          "Forbidden Droplet",
+          "Nibiru, the Primal Being",
+          "Evenly Matched"
         ]
       }
     },
@@ -524,7 +528,7 @@
       "meta": 5.5,
       "diff": 8,
       "overall": 7.78,
-      "rank": 3,
+      "rank": 4,
       "tier": "A",
       "verdict": "A high-ceiling Synchro and Fusion combo deck where Super Polymerization doubles as an extender and a going-second answer.",
       "edge": "Ceiling 9.0, 16 starters and two engines, and now 65.0% to hold a breaker going second (Fuwalos ×3, Droplet ×2, Super Polymerization ×3).",
@@ -1029,12 +1033,12 @@
       "int": 8.0,
       "meta": 3.8,
       "diff": 7,
-      "overall": 7.8,
-      "rank": 2,
+      "overall": 7.85,
+      "rank": 3,
       "tier": "A",
       "verdict": "A Max Metalmorph Trap toolbox whose Branded engine now makes the Dragon and Fiend it Tributes, with no dead Red-Eyes cards left.",
-      "edge": "17 one-card starters (94.9%), 15 interaction pieces and 6 breakers, and bosses that come out at Trap speed, which avoids Extra Deck hate.",
-      "risk": "The key card is still a Trap, Ash Blossom on Branded Fusion or Aluber's search stops the Branded half, and Branded turns lock the Extra Deck to Fusions.",
+      "edge": "18 one-card starters (96.0%), 14 interaction pieces and 8 breakers (76.4% to see one in 6 cards), and bosses that come out at Trap speed, which avoids Extra Deck hate.",
+      "risk": "The key card is still a Trap, only four going-first hand traps (Ash ×2, Impermanence ×2) plus Nibiru, one Fallen of Albaz shared by Branded Fusion and High Spirits, and Branded turns lock the Extra Deck to Fusions.",
       "nat": [
         "Unlikely to top cut",
         "Not a meta deck, though the Branded engine gives it a far better going-second game."
@@ -1073,13 +1077,15 @@
           "Infinite Impermanence",
           "Forbidden Droplet",
           "The Fallen & The Virtuous",
-          "Time Engine"
+          "Time Engine",
+          "Evenly Matched"
         ],
         "breakers": [
           "Forbidden Droplet",
           "Nibiru, the Primal Being",
           "Super Polymerization",
-          "Time Engine"
+          "Time Engine",
+          "Evenly Matched"
         ]
       }
     },
@@ -1094,7 +1100,7 @@
       "meta": 5.5,
       "diff": 9,
       "overall": 7.78,
-      "rank": 4,
+      "rank": 5,
       "tier": "A",
       "verdict": "A layered floodgate lock with two banish-scaling attackers. Twelve monsters and fewer overlapping floodgates mean it sets up the lock far more often.",
       "edge": "Strong going first: Inspector Boarder, Dimensional Fissure and Macro Cosmos shut out GY decks and most monster effects, and every interaction piece is a Spell or Trap that still works under the lock.",
@@ -1407,7 +1413,7 @@
       }
     }
   },
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-13",
   "guests": {
     "_readme": "Joey's Decks (guest chapter): scored with the same model and hand test as the collection, but kept out of the ranking. 'wouldRank' is worked out by the build. Written ratings: Aromage Rikka and Odd-Eyes Z-ARC from the Dec 11 ratings, D/D/D from the Dec 2 rating with meta fit 5.5.",
     "aromage-rikka": {

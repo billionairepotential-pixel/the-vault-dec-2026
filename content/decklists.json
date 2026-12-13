@@ -2291,13 +2291,8 @@
     "t": "Tuner"
    },
    {
-    "q": 3,
-    "n": "Ash Blossom & Joyous Spring",
-    "t": "Tuner"
-   },
-   {
     "q": 2,
-    "n": "Effect Veiler",
+    "n": "Ash Blossom & Joyous Spring",
     "t": "Tuner"
    },
    {
@@ -2326,8 +2321,8 @@
     "t": "Effect"
    },
    {
-    "q": 3,
-    "n": "Mulcharmy Fuwalos",
+    "q": 2,
+    "n": "Nibiru, the Primal Being",
     "t": "Effect"
    }
   ],
@@ -2371,6 +2366,11 @@
     "q": 1,
     "n": "Branded in High Spirits",
     "t": "Quick-Play Spell"
+   },
+   {
+    "q": 3,
+    "n": "Forbidden Droplet",
+    "t": "Quick-Play Spell"
    }
   ],
   "traps": [
@@ -2382,6 +2382,11 @@
    {
     "q": 3,
     "n": "Infinite Impermanence",
+    "t": "Normal Trap"
+   },
+   {
+    "q": 1,
+    "n": "Evenly Matched",
     "t": "Normal Trap"
    }
   ],
@@ -2671,17 +2676,17 @@
     "t": "Effect"
    },
    {
-    "q": 3,
+    "q": 2,
     "n": "Ash Blossom & Joyous Spring",
     "t": "Tuner"
    },
    {
-    "q": 2,
+    "q": 1,
     "n": "Fallen of Albaz",
     "t": "Effect"
    },
    {
-    "q": 2,
+    "q": 3,
     "n": "Aluber the Jester of Despia",
     "t": "Effect"
    }
@@ -2693,7 +2698,7 @@
     "t": "Normal Spell"
    },
    {
-    "q": 2,
+    "q": 3,
     "n": "Super Polymerization",
     "t": "Quick-Play Spell"
    },
@@ -2730,7 +2735,7 @@
     "t": "Normal Trap"
    },
    {
-    "q": 3,
+    "q": 2,
     "n": "Infinite Impermanence",
     "t": "Normal Trap"
    },
@@ -2742,6 +2747,11 @@
    {
     "q": 1,
     "n": "Time Engine",
+    "t": "Normal Trap"
+   },
+   {
+    "q": 1,
+    "n": "Evenly Matched",
     "t": "Normal Trap"
    }
   ],

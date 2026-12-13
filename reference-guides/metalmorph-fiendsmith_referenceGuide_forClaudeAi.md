@@ -1,13 +1,13 @@
-# Max Metalmorph / Branded / Red-Eyes — AI-Consumable Reference Guide (v9.1)
+# Max Metalmorph / Branded / Red-Eyes — AI-Consumable Reference Guide (v10.0)
 
 | Field | Value |
 |---|---|
-| Version | **9.1** |
-| Decklist date | 2026-11-17 (owner-approved changes to the 2026-11-11 list — **authoritative over any other source**) |
+| Version | **10.0** |
+| Decklist date | 2026-12-13 (owner-submitted .ydk `[NF TRIBUTE] METALMORPH.ydk` — **authoritative over any other source**) |
 | Format | TCG Advanced |
-| Card data | YGOPRODeck card database API (`db.ygoprodeck.com/api/v7/cardinfo.php`), raw JSON pulled 2026-10-26 for every card in this list; line-by-line SHA-256 check against the source confirmed no transcription drift. YGOPRODeck carries Konami's official TCG English text. If anything here is ever in doubt, re-pull by **password** and confirm on db.yugioh-card.com (Konami, canonical). Cards added in v8.0 (Forbidden Droplet) were pulled from the same API on 2026-11-11 or carried verbatim from sibling guides of this suite (2026-10-26 pull). Cards added in v9.0 were pulled from the same API on 2026-11-17 (or carried verbatim from a sibling guide in this suite) and checked against Konami's Forbidden & Limited page (effective 10/19/2026) on 2026-11-17. |
-| Banlist data | `banlist_info` field from the same API pull (2026-10-26); consistent with the TCG F&L list effective 2026-10-19 for every card cross-checked against this project's notes. Re-check the live Konami list before events. v8.0: every added card was checked against Konami's Forbidden & Limited page (status updated 10/19/2026) on 2026-11-11; where that page and `banlist_info` disagree, Konami wins. |
-| Lineage | Continues the Max Metalmorph/Fiendsmith lineage (Branded from v9.0; file renamed from `metalmorphFiendsmith_referenceGuide` to `metalmorph_referenceGuide` on 2026-11-17) (last delivered: v8.0, list of 2026-11-11). |
+| Card data | YGOPRODeck card database API (`db.ygoprodeck.com/api/v7/cardinfo.php`), raw JSON pulled 2026-10-26 for every card in this list; line-by-line SHA-256 check against the source confirmed no transcription drift. YGOPRODeck carries Konami's official TCG English text. If anything here is ever in doubt, re-pull by **password** and confirm on db.yugioh-card.com (Konami, canonical). Cards added in v8.0 (Forbidden Droplet) were pulled from the same API on 2026-11-11 or carried verbatim from sibling guides of this suite (2026-10-26 pull). Cards added in v9.0 were pulled from the same API on 2026-11-17 (or carried verbatim from a sibling guide in this suite) and checked against Konami's Forbidden & Limited page (effective 10/19/2026) on 2026-11-17. v10.0 (2026-12-13): the added card (Evenly Matched, password 15693423) and the changed-count cards were pulled from the same API and their text checked word for word against Konami's card database (db.yugioh-card.com); Nibiru's entry now uses Konami's wording (§18). |
+| Banlist data | `banlist_info` field from the same API pull (2026-10-26); consistent with the TCG F&L list effective 2026-10-19 for every card cross-checked against this project's notes. Re-check the live Konami list before events. v8.0: every added card was checked against Konami's Forbidden & Limited page (status updated 10/19/2026) on 2026-11-11; where that page and `banlist_info` disagree, Konami wins. v10.0: Konami's TCG list still shows "Status Updated 10/19/2026" on 2026-12-13; Evenly Matched, Super Polymerization and Aluber are not on it (Unlimited). |
+| Lineage | Continues the Max Metalmorph/Fiendsmith lineage (Branded from v9.0; file renamed from `metalmorphFiendsmith_referenceGuide` to `metalmorph_referenceGuide` on 2026-11-17) (last delivered: v9.1, list of 2026-11-17). |
 
 > **CARDINAL RULE FOR AI SESSIONS:** never reconstruct card text, stats, Types, Attributes, Levels or Link Arrows from training memory. Everything in §6 is verbatim source data. If your memory disagrees with this file, this file wins; if the owner corrects this file, the owner wins.
 
@@ -22,10 +22,34 @@
 5. **Flame Coating Metalmorph** Tributes a monster that *mentions* Max Metalmorph and Summons a boss from the Deck **ignoring Summoning conditions**. **Time Engine** is always treated as a Metalmorph card.
 6. **The Dragon that Devours the Dogma (v9.1)** needs three materials (Albaz + a LIGHT/DARK + an Effect), so Branded Fusion can't make it — use Lubellion's effect (Albaz + Zoa from the GY, Metal Illusionist on the field). It replaced Guardian Chimera, which had no Summon route here (no Polymerization; no hand + field Fusion effect).
 7. The Fiendsmith engine, Black Metal Dragon, Red-Eyes Darkness Metal Dragon, One for One and Droll were **cut in v9.0** (§17).
+8. **v10.0 counts:** Fallen of Albaz is now **×1**, Aluber **×3**, Super Polymerization **×3**, Ash Blossom **×2**, Infinite Impermanence **×2**, plus **Evenly Matched ×1**. Never assume a second Albaz or a third Ash/Impermanence.
+9. **One Fallen of Albaz:** Branded Fusion (from the Deck) and Branded in High Spirits (adds it from the Deck) compete for the same copy. If Branded Fusion has already used it, High Spirits has no Albaz to add until Lubellion's effect shuffles it back into the Deck. Branded in High Spirits can also add "a monster that mentions it", but no Main Deck monster here mentions Fallen of Albaz.
+10. **Evenly Matched** is a Normal Trap that resolves **at the end of the Battle Phase**, and only if the opponent controls more cards than you. **Your opponent** picks which of their cards are banished face-down. From the hand it needs you to control **no cards** (same condition as Infinite Impermanence).
 
 ---
 
 ## 2. Lineage & changes
+
+v10.0 applies the owner's list of 2026-12-13: one Ash Blossom, one Infinite Impermanence and one Fallen of Albaz are cut for a third **Super Polymerization**, a third **Aluber the Jester of Despia** and **Evenly Matched**. The Extra Deck is unchanged.
+
+- **Why (reading of the list):** more one-card starts (Aluber 3) and more going-second board breakers (Super Polymerization 3, Evenly Matched), at the cost of two going-first hand traps.
+- **One-card starters: 18** (Zoa ×3, Metalflame Swordsman ×3, Metal Illusionist ×3, Incoming Machine! ×3, Aluber ×3, Branded Fusion, Branded Opening, Branded in High Spirits) — **96.0%** in 5 cards (was 17 / 94.9%).
+- **Interaction: 14** (Ash ×2, Impermanence ×2, Droplet ×2, Super Polymerization ×3, Fallen of Albaz, Nibiru, The Fallen & The Virtuous, Time Engine, Evenly Matched) — **94.0%** in 6 cards (was 15 / 95.4%). **Breakers: 8** (Droplet ×2, Super Poly ×3, Nibiru, F&V, Evenly Matched) — **76.4%** in 6 cards (was 6 / 65.0%).
+- Odds are exact hypergeometric values for a 40-card Main Deck (at least 1 copy in the first 5 or 6 cards), computed the same way as the v9.0 figures.
+
+**Programmatic diff vs the v9.1 list (2026-11-17):**
+
+| Zone | Card | Prior | Now | Change |
+|---|---|---|---|---|
+| Main | Ash Blossom & Joyous Spring | 3 | 2 | ↓ |
+| Main | Infinite Impermanence | 3 | 2 | ↓ |
+| Main | Fallen of Albaz | 2 | 1 | ↓ |
+| Main | Super Polymerization | 2 | 3 | ↑ |
+| Main | Aluber the Jester of Despia | 2 | 3 | ↑ |
+| Main | Evenly Matched | 0 | 1 | NEW |
+| Extra | — | — | — | no change |
+
+### v9.0 / v9.1 changes (2026-11-17)
 
 v9.0 applies the owner-approved 2026-11-17 changes: the **Fiendsmith package is replaced by the Branded (Fallen of Albaz) engine**. Out: Fiendsmith Engraver ×3, Fiendsmith's Tract, Lacrima the Crimson Tears, Fabled Lurrie, Black Metal Dragon, Red-Eyes Darkness Metal Dragon, Droll & Lock Bird, One for One, and one Super Polymerization (3→2). In: **Fallen of Albaz ×2, Aluber the Jester of Despia ×2, Branded Fusion, Branded Opening, Branded in High Spirits, The Fallen & The Virtuous**, a third **Metal Illusionist**, **Flame Coating Metalmorph** and **Time Engine**. Extra Deck: Fiendsmith's Requiem, Sequence, Desirae, Necroquip Princess, Hieratic Seal and Striker Dragon become **Lubellion the Searing Dragon, Albion the Sanctifire Dragon, Mirrorjade the Iceblade Dragon ×2 (moved from Gren Maju), Masquerade the Blazing Dragon and The Dragon that Devours the Dogma**. Metalflame Swordsman stays at 3.
 
@@ -69,7 +93,7 @@ v9.0 applies the owner-approved 2026-11-17 changes: the **Fiendsmith package is 
 | Extra | Masquerade the Blazing Dragon | 0 | 1 | NEW |
 | Extra | The Dragon that Devours the Dogma | 0 | 1 | NEW |
 
-**Earlier history (kept for reference):**
+**Earlier history (v8.0, kept for reference):**
 
 v8.0 applies the owner-approved 2026-11-11 changes: The Bystial Lubellion, Bystial Druiswurm, two Black Metal Dragon and Pot of Prosperity are cut for two more Infinite Impermanence (now 3), two Forbidden Droplet and a second Metal Illusionist. Interaction pieces go from 12 to 16. The Extra Deck is unchanged.
 
@@ -89,24 +113,24 @@ v8.0 applies the owner-approved 2026-11-11 changes: The Bystial Lubellion, Bysti
 
 ## 3. Deck overview
 
-**Archetype:** Max Metalmorph Trap toolbox (three Metalmorph bosses) with a **Branded / Fallen of Albaz** Fusion engine that supplies the Level 8 Dragon and Fiend Tributes, plus Super Polymerization and Forbidden Droplet going second.
+**Archetype:** Max Metalmorph Trap toolbox (three Metalmorph bosses) with a **Branded / Fallen of Albaz** Fusion engine that supplies the Level 8 Dragon and Fiend Tributes, plus Super Polymerization, Forbidden Droplet and Evenly Matched going second.
 
 **Engines:**
 - **Metalmorph:** Max Metalmorph ×3, Flame Coating Metalmorph, Time Engine, Incoming Machine! ×3, Zoa ×3 (Set Metalmorph Trap), Metal Illusionist ×3 (Set Metalmorph Trap, Type change, +4 Level on opponent's turn), Red-Eyes Metal Claws ×2 (same-turn Metalmorph activation), Metalflame Swordsman ×3 (search engine), Red-Eyes Black Fullmetal Dragon, Metalzoa X.
-- **Branded:** Fallen of Albaz ×2, Aluber ×2, Branded Fusion, Branded Opening, Branded in High Spirits, The Fallen & The Virtuous → Lubellion the Searing Dragon, Albion the Sanctifire Dragon, Mirrorjade ×2, Masquerade the Blazing Dragon, The Dragon that Devours the Dogma.
-- **Interaction:** Ash ×3, Infinite Impermanence ×3, Forbidden Droplet ×2, Super Polymerization ×2, Nibiru, The Fallen & The Virtuous, Time Engine; Fallen of Albaz going second.
+- **Branded:** Fallen of Albaz ×1, Aluber ×3, Branded Fusion, Branded Opening, Branded in High Spirits, The Fallen & The Virtuous → Lubellion the Searing Dragon, Albion the Sanctifire Dragon, Mirrorjade ×2, Masquerade the Blazing Dragon, The Dragon that Devours the Dogma.
+- **Interaction:** Ash ×2, Infinite Impermanence ×2, Forbidden Droplet ×2, Super Polymerization ×3, Nibiru, The Fallen & The Virtuous, Time Engine, Evenly Matched; Fallen of Albaz going second.
 
 ---
 
 ## 4. Decklist & count verification
 
-**Main Deck: 40** = 21 Monsters + 11 Spells + 8 Traps ✅  
+**Main Deck: 40** = 20 Monsters + 12 Spells + 8 Traps ✅  
 **Extra Deck: 15** = 10 Fusion + 3 Link + 1 Xyz + 1 Synchro ✅  
-_Counts computed programmatically from the v9.0 list._
+_Counts computed programmatically from the owner's v10.0 .ydk (2026-12-13)._
 
 ### Main Deck (40)
 
-**Monsters (21)**
+**Monsters (20)**
 
 | Qty | Card | Card type | Attr / Type | Lv | ATK / DEF |
 |---|---|---|---|---|---|
@@ -117,16 +141,16 @@ _Counts computed programmatically from the v9.0 list._
 | 2 | Red-Eyes Metal Claws Dragon | Effect | DARK / Dragon | 7 | 2400 / 2000 |
 | 3 | Metal Illusionist | Effect | LIGHT / Spellcaster | 1 | 0 / 0 |
 | 1 | Nibiru, the Primal Being | Effect | LIGHT / Rock | 11 | 3000 / 600 |
-| 3 | Ash Blossom & Joyous Spring | Tuner | FIRE / Zombie | 3 | 0 / 1800 |
-| 2 | Aluber the Jester of Despia | Effect | DARK / Fairy | 4 | 1800 / 0 |
-| 2 | Fallen of Albaz | Effect | DARK / Dragon | 4 | 1800 / 0 |
+| 2 | Ash Blossom & Joyous Spring | Tuner | FIRE / Zombie | 3 | 0 / 1800 |
+| 3 | Aluber the Jester of Despia | Effect | DARK / Fairy | 4 | 1800 / 0 |
+| 1 | Fallen of Albaz | Effect | DARK / Dragon | 4 | 1800 / 0 |
 
-**Spells (11)**
+**Spells (12)**
 
 | Qty | Card | Type |
 |---|---|---|
 | 3 | Incoming Machine! | **Normal Spell** |
-| 2 | Super Polymerization | **Quick-Play Spell** |
+| 3 | Super Polymerization | **Quick-Play Spell** |
 | 2 | Forbidden Droplet | **Quick-Play Spell** |
 | 1 | Branded Fusion | **Normal Spell** |
 | 1 | Branded Opening | **Quick-Play Spell** |
@@ -138,9 +162,10 @@ _Counts computed programmatically from the v9.0 list._
 | Qty | Card | Type |
 |---|---|---|
 | 3 | Max Metalmorph | **Normal Trap** |
-| 3 | Infinite Impermanence | **Normal Trap** |
+| 2 | Infinite Impermanence | **Normal Trap** |
 | 1 | Flame Coating Metalmorph | **Normal Trap** |
 | 1 | Time Engine | **Normal Trap** |
+| 1 | Evenly Matched | **Normal Trap** |
 
 ### Extra Deck (15)
 
@@ -171,13 +196,13 @@ _Counts computed programmatically from the v9.0 list._
 **Metalmorph bosses** — Red-Eyes Black Fullmetal Dragon ×1, Metalzoa X ×1
 : Max Metalmorph Summon targets.
 
-**Branded engine** — Fallen of Albaz ×2, Aluber the Jester of Despia ×2, Branded Fusion ×1, Branded Opening ×1, Branded in High Spirits ×1, The Fallen & The Virtuous ×1; Extra: Lubellion the Searing Dragon ×1, Albion the Sanctifire Dragon ×1, Mirrorjade the Iceblade Dragon ×2, Masquerade the Blazing Dragon ×1, The Dragon that Devours the Dogma ×1
+**Branded engine** — Fallen of Albaz ×1, Aluber the Jester of Despia ×3, Branded Fusion ×1, Branded Opening ×1, Branded in High Spirits ×1, The Fallen & The Virtuous ×1; Extra: Lubellion the Searing Dragon ×1, Albion the Sanctifire Dragon ×1, Mirrorjade the Iceblade Dragon ×2, Masquerade the Blazing Dragon ×1, The Dragon that Devours the Dogma ×1
 : Level 8 Dragon and Fiend bodies for Max Metalmorph, plus a Fusion board.
 
-**Super Polymerization package** — Super Polymerization ×2, Garura, Wings of Resonant Life ×1, Mudragon of the Swamp ×1, Starving Venom Fusion Dragon ×1, Favorite HERO Flame Wingman ×1
+**Super Polymerization package** — Super Polymerization ×3, Garura, Wings of Resonant Life ×1, Mudragon of the Swamp ×1, Starving Venom Fusion Dragon ×1, Favorite HERO Flame Wingman ×1
 : Removal.
 
-**Generic Main Deck staples** — Nibiru, the Primal Being ×1, Ash Blossom & Joyous Spring ×3, Infinite Impermanence ×3, Forbidden Droplet ×2
+**Generic Main Deck staples** — Nibiru, the Primal Being ×1, Ash Blossom & Joyous Spring ×2, Infinite Impermanence ×2, Forbidden Droplet ×2, Evenly Matched ×1
 
 **Generic Extra Deck toolbox** — S:P Little Knight ×1, Relinquished Anima ×1, Super Starslayer TY-PHON - Sky Crisis ×1, Chaos Angel ×1, Underworld Goddess of the Closed World ×1
 
@@ -198,18 +223,18 @@ _Counts computed programmatically from the v9.0 list._
 
 **Branded** — Fallen of Albaz Fusions that double as Max Metalmorph Tributes: **Lubellion** is a Level 8 Dragon for Fullmetal, **Masquerade** a Level 8 Fiend for Metalzoa X.
 
-- **Aluber the Jester of Despia** ×2 — Summoned: add a Branded Spell/Trap (Fusion, Opening, High Spirits or The Fallen & The Virtuous).
+- **Aluber the Jester of Despia** ×3 — Summoned: add a Branded Spell/Trap (Fusion, Opening, High Spirits or The Fallen & The Virtuous).
 - **Branded Fusion** — Albaz + Zoa from the Deck: **Lubellion**. Only Fusions from the Extra Deck for the rest of the turn.
 - **Branded Opening** — Discard 1: take Aluber from the Deck to your hand or field. Same Fusion-only lock.
 - **Branded in High Spirits** — Reveal Zoa, send Masquerade from the Extra Deck, add Fallen of Albaz. Masquerade later Summons itself from the GY as a Level 8 Fiend.
-- **Fallen of Albaz** ×2 — Summoned: discard 1 to Fusion Summon using Albaz and their monsters. Going second it removes one of their monsters.
+- **Fallen of Albaz** ×1 — Summoned: discard 1 to Fusion Summon using Albaz and their monsters. Going second it removes one of their monsters. Only one copy: Branded Fusion and Branded in High Spirits both want it from the Deck.
 - **Lubellion the Searing Dragon** — Fusion Summoned: discard 1 to Fusion again by shuffling materials back from field and GY: Albion the Sanctifire Dragon, The Dragon that Devours the Dogma, Masquerade or Mirrorjade.
 - **Albion the Sanctifire Dragon** — Albaz + a LIGHT Spellcaster (Metal Illusionist). Can't be targeted. On their turn it Summons 2 monsters from the GYs, 1 to each field.
 - **The Fallen & The Virtuous** — Trap. Send an Albaz Fusion from the Extra Deck: destroy a face-up card.
 
 **Extra Deck** — Relinquished Anima (from a Level 1, Metal Illusionist) takes one of their monsters. Chaos Angel (Level 10: Zoa or Metal Claws + Ash Blossom, or Albaz + Metalflame Swordsman), S:P Little Knight, Underworld Goddess and TY-PHON are single answers. **The Dragon that Devours the Dogma** shuffles 2 of their GY or banished cards away, and **Mirrorjade** banishes a monster. Remember the Fusion-only lock on turns you use the Branded engine.
 
-**Interaction** — Ash Blossom ×3, Infinite Impermanence ×3, **Forbidden Droplet** ×2, Nibiru, The Fallen & The Virtuous and Time Engine. **Super Polymerization** ×2 and **Fallen of Albaz** ×2 fuse away their monsters going second.
+**Interaction** — Ash Blossom ×2, Infinite Impermanence ×2, **Forbidden Droplet** ×2, Nibiru, The Fallen & The Virtuous and Time Engine. **Super Polymerization** ×3 and **Fallen of Albaz** fuse away their monsters going second, and **Evenly Matched** banishes their extra cards face-down at the end of your Battle Phase.
 
 ---
 
@@ -325,7 +350,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 
 ### 6.3 Branded engine
 
-#### Fallen of Albaz — ×2
+#### Fallen of Albaz — ×1
 
 - Password **68468459** · Effect · DARK · Dragon · Level 4 · ATK 1800 / DEF 0 · TCG release 2020-08-06 · TCG F&L: **Unlimited**
 
@@ -334,9 +359,10 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 **Notes:**
 - Fusion material for every Branded Fusion here (Lubellion, Sanctifire, Mirrorjade). Branded Fusion and Lubellion send it from the Deck, so it is rarely drawn on purpose.
 - Going second: Normal Summon it, discard 1, and Fusion Summon with **their** monsters — Mirrorjade with their Extra Deck monster, Lubellion with their DARK monster, Garura / Mudragon / Starving Venom by matching Type and Attribute. It cannot use your other monsters.
-- Not Level 5+: never a Max Metalmorph Tribute. The deck runs the alternate-art print (password 68468458) — same card.
+- Not Level 5+: never a Max Metalmorph Tribute. The v10.0 .ydk uses password 68468459 (the alternate-art print 68468458 is the same card).
+- Now ×1 (v10.0). Branded Fusion and Lubellion use it from the Deck or GY; Branded in High Spirits adds it from the Deck. Lubellion's effect shuffles it back into the Deck, which makes it available again.
 
-#### Aluber the Jester of Despia — ×2
+#### Aluber the Jester of Despia — ×3
 
 - Password **62962630** · Effect · DARK · Fairy · Level 4 · ATK 1800 / DEF 0 · TCG release 2021-08-12 · TCG F&L: **Unlimited**
 
@@ -345,6 +371,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 **Notes:**
 - Normal or Special Summon: **add a Branded Spell** — Branded Fusion, Branded Opening, Branded in High Spirits, or The Fallen & The Virtuous (always treated as Branded).
 - A Despia monster: material for Masquerade the Blazing Dragon through Lubellion's effect.
+- Now ×3 (v10.0): a third one-card starter.
 
 #### Branded Fusion — ×1
 
@@ -457,7 +484,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 
 ### 6.4 Super Polymerization package
 
-#### Super Polymerization — ×2
+#### Super Polymerization — ×3
 
 - Password **48130397** · **Quick-Play Spell** · TCG release 2008-01-26 · TCG F&L: **Unlimited** (OCG: Semi-Limited — do not import)
 
@@ -469,7 +496,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 - TCG: Unlimited (OCG Semi-Limited — do not import).
 
 **Notes:**
-- Now ×2 (v9.0). Discard 1, Fusion Summon with monsters on either field; nobody can respond.
+- Back to ×3 (v10.0; was ×2 in v9.x). Discard 1, Fusion Summon with monsters on either field; nobody can respond.
 - New targets with your Fallen of Albaz on the field: **Mirrorjade** (Albaz + their Extra Deck monster), **Lubellion** (Albaz + their DARK monster), Albion the Sanctifire Dragon (Albaz + their LIGHT Spellcaster).
 
 #### Garura, Wings of Resonant Life — ×1
@@ -524,12 +551,12 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 
 - Password **27204311** · Effect · LIGHT · Rock · Level 11 · ATK 3000 / DEF 600 · TCG release 2019-08-29 · TCG F&L: **Unlimited**
 
-> During the Main Phase, if your opponent Normal or Special Summoned 5 or more monsters this turn (Quick Effect): You can Tribute as many face-up monsters on the field as possible, and if you do, Special Summon this card from your hand, then Special Summon 1 "Primal Being Token" (Rock/LIGHT/Level 11/ATK ?/DEF ?) to your opponent's field. (This Token's ATK/DEF become the combined original ATK/DEF of the Tributed monsters.) You can only use this effect of "Nibiru, the Primal Being" once per turn.
+> During the Main Phase, if your opponent Normal or Special Summoned 5 or more monsters this turn (Quick Effect): You can Tribute as many face-up monsters on the field as possible, and if you do, Special Summon this card from your hand, then Special Summon 1 "Primal Being Token" (Rock/LIGHT/Level 11/ATK ?/DEF ?) to your opponent's field (this Token's ATK/DEF become the combined original ATK/DEF of the Tributed monsters). You can only use this effect of "Nibiru, the Primal Being" once per turn.
 
 **Standing notes (all decks):**
 - Needs the opponent to have Normal/Special Summoned 5+ monsters this turn, during the Main Phase. Tributes **as many face-up monsters on the field as possible — yours included**, then gives the opponent a Primal Being Token. LIGHT / Rock / Level 11 / 3000 / 600.
 
-#### Ash Blossom & Joyous Spring — ×3
+#### Ash Blossom & Joyous Spring — ×2
 
 - Password **14558127** · Tuner · FIRE · Zombie · Level 3 · ATK 0 / DEF 1800 · TCG release 2017-05-04 · TCG F&L: **Unlimited** (OCG: Semi-Limited — do not import)
 
@@ -543,7 +570,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 - Negates the *effect* (not the activation) of a card/effect that adds from Deck to hand, Special Summons from Deck, or sends from Deck to GY. Once per turn.
 - TCG: Unlimited. The Semi-Limited status in the data is OCG-only — do not import it.
 
-#### Infinite Impermanence — ×3
+#### Infinite Impermanence — ×2
 
 - Password **10045474** · **Normal Trap** · TCG release 2018-05-03 · TCG F&L: **Unlimited**
 
@@ -564,6 +591,20 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 
 **Standing notes (all decks):**
 - Quick-Play. Send any number of other cards from hand/field as cost; that many opponent Effect Monsters have ATK halved and effects negated this turn. The opponent can't respond with cards of the same original type(s) as the cards you sent.
+
+#### Evenly Matched — ×1
+
+- Password **15693423** · **Normal Trap** · TCG F&L: **Unlimited** · text checked against Konami's card database 2026-12-13
+
+> At the end of the Battle Phase, if your opponent controls more cards than you do: You can make your opponent banish cards from their field face-down so they control the same number of cards as you do. If you control no cards, you can activate this card from your hand.
+
+**Notes:**
+- New in v10.0. Going second, activate it from the hand (you control no cards) or Set it, then make your opponent banish face-down until they control as many cards as you.
+- It checks **at the end of the Battle Phase**, so you need to enter the Battle Phase. Your Max Metalmorph equips and Set cards count as cards you control, so keep your own field small if you want it to remove more.
+
+**Standing notes (all decks):**
+- Normal Trap. Trigger: end of the Battle Phase, while the opponent controls more cards than you. **The opponent chooses** which of their cards to banish, and they are banished **face-down**. It doesn't target or destroy.
+- Hand activation only if you control **no cards**.
 
 ### 6.6 Generic Extra Deck toolbox
 
@@ -654,7 +695,7 @@ _Derived from the verbatim text in §6. Items marked **(ruling — verify)** dep
 
 **Going first:** Zoa or Metal Illusionist Sets Max Metalmorph, **Red-Eyes Metal Claws Dragon** lets you use it the same turn, and you end on **Metalzoa X** or **Red-Eyes Black Fullmetal Dragon**. Without Metal Claws, Branded Fusion builds Lubellion + Sanctifire with Max Metalmorph Set for the opponent's turn.
 
-**Going second:** Forbidden Droplet, Super Polymerization, The Fallen & The Virtuous and Fallen of Albaz (Fusing their monsters) break their board first. Zoa can be Normal Summoned without Tributing when they control a monster.
+**Going second:** Forbidden Droplet, Super Polymerization, The Fallen & The Virtuous and Fallen of Albaz (Fusing their monsters) break their board first, and Evenly Matched cleans up what's left at the end of the Battle Phase. Zoa can be Normal Summoned without Tributing when they control a monster.
 
 **How it wins:** 3400 to 3800 ATK bosses that can't be targeted or destroyed by monster effects or Spells. Fullmetal also burns them for a monster's ATK each time it negates.
 
@@ -664,7 +705,7 @@ _Derived from the verbatim text in §6. Items marked **(ruling — verify)** dep
 - **Red-Eyes Metal Claws Dragon** ×2 — Send a face-down card to Summon it. While it is on the field, Metalmorph Traps can be activated the turn they are Set.
 - **Incoming Machine!** ×3 — Adds any monster that mentions Max Metalmorph, or the Trap itself, from Deck or GY.
 - **Metalflame Swordsman** ×3 — Reveal it in your hand to add Zoa, Metal Claws or any card that mentions Max Metalmorph. It shuffles itself back.
-- **Aluber the Jester of Despia** ×2 — Summoned: adds Branded Fusion. Branded Opening Summons Aluber straight from the Deck.
+- **Aluber the Jester of Despia** ×3 — Summoned: adds Branded Fusion. Branded Opening Summons Aluber straight from the Deck.
 - **Branded Fusion** — Fallen of Albaz + Zoa from the Deck make Lubellion, a Level 8 Dragon for Fullmetal.
 
 **What stops the plan:**
@@ -754,6 +795,7 @@ _Updated 2026-11-17: synced with the site's visual guide for the 2026-11-17 list
 - Albaz's own effect can't use your other monsters, only Albaz + theirs.
 - Super Polymerization can be Set and activated on their turn, in the middle of their combo.
 - The Fallen & The Virtuous adds a destroy (send Sanctifire, Lubellion or a spare Mirrorjade from the Extra Deck).
+- **Evenly Matched** (v10.0) finishes the turn: after your attacks, at the end of the Battle Phase, they banish face-down down to your card count. Open with it from the hand only while you control no cards.
 
 ---
 
@@ -783,7 +825,7 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | "Metalmorph" | Red-Eyes Black Fullmetal Dragon, Metalzoa X, Zoa the Fiendish Beast, Red-Eyes Metal Claws Dragon, Metal Illusionist, Incoming Machine!, Time Engine | name-string match — 4 copies across 2 cards: Max Metalmorph, Flame Coating Metalmorph |
 | "Primal Being Token" | Nibiru, the Primal Being | **NOT IN THIS BUILD — possible dead text (verify)** |
 | "Branded" | Aluber the Jester of Despia, The Fallen & The Virtuous | name-string match — 3 copies across 3 cards: Branded Fusion, Branded Opening, Branded in High Spirits |
-| "Fallen of Albaz" | Branded Fusion, Branded in High Spirits, The Fallen & The Virtuous, Lubellion the Searing Dragon, Albion the Sanctifire Dragon, Mirrorjade the Iceblade Dragon, The Dragon that Devours the Dogma | live — exact card: Fallen of Albaz ×2 |
+| "Fallen of Albaz" | Branded Fusion, Branded in High Spirits, The Fallen & The Virtuous, Lubellion the Searing Dragon, Albion the Sanctifire Dragon, Mirrorjade the Iceblade Dragon, The Dragon that Devours the Dogma | live — exact card: Fallen of Albaz ×1 |
 | "Despia" | Branded Opening, Masquerade the Blazing Dragon | name-string match — 2 copies across 1 cards: Aluber the Jester of Despia |
 | "Dogmatika" | The Fallen & The Virtuous, The Dragon that Devours the Dogma | **NOT IN THIS BUILD — possible dead text (verify)** |
 | "Ecclesia" | The Fallen & The Virtuous, The Dragon that Devours the Dogma | **NOT IN THIS BUILD — possible dead text (verify)** |
@@ -796,7 +838,8 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 
 - Three bosses for three situations, all fetched by the same Trap, and two Traps (Max, Flame Coating) that reach them.
 - The Branded engine supplies both the Dragon (Lubellion) and the Fiend (Masquerade) Tribute without Red-Eyes support.
-- 17 one-card starters (94.9% in 5 cards).
+- 18 one-card starters (96.0% in 5 cards).
+- 8 board breakers going second (76.4% to see one in 6 cards), including Super Polymerization ×3 and Evenly Matched.
 - Max Metalmorph's equip protects against monster effects and Spells; Sanctifire can't be targeted.
 
 ## 12. Weaknesses
@@ -805,10 +848,13 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 - Branded turns lock the Extra Deck to Fusions.
 - One copy each of Fullmetal and Metalzoa X, so a banished boss is hard to replace.
 - Ash Blossom on Branded Fusion or Aluber's search stops the Branded half of the turn.
+- Only 4 going-first hand traps (Ash ×2, Impermanence ×2) plus Nibiru, down from 6 in v9.x.
+- One Fallen of Albaz: once Branded Fusion has used it, Branded in High Spirits can't add one until Lubellion shuffles it back.
 
 ## 13. Matchup notes
 
-- Combo: Metalzoa X / Fullmetal punish activations; Ash ×3; Impermanence ×3; Forbidden Droplet ×2; Nibiru.
+- Combo: Metalzoa X / Fullmetal punish activations; Ash ×2; Impermanence ×2; Forbidden Droplet ×2; Nibiru.
+- Big going-first boards: Super Polymerization ×3, Droplet ×2 and The Fallen & The Virtuous break it, then Evenly Matched clears the rest after battle.
 - Extra Deck-heavy decks: Masquerade and Mirrorjade both key off their Extra Deck monsters.
 - Spell-heavy decks: Metalzoa X triggers on Spells.
 
@@ -824,6 +870,8 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 6. Fallen of Albaz can Fuse with your own Zoa — FALSE: its effect uses only monsters on the opponent's field besides itself.
 7. Masquerade or Lubellion can be Tributed for Flame Coating Metalmorph — FALSE: neither mentions Max Metalmorph.
 8. Any Fiendsmith card, Black Metal Dragon, Darkness Metal Dragon, One for One or Droll is in this build — FALSE: cut in v9.0.
+9. The deck runs 2 Fallen of Albaz, 3 Ash or 3 Impermanence — FALSE: v10.0 runs Albaz ×1, Ash ×2, Impermanence ×2.
+10. Evenly Matched lets you choose what to banish, or works in the Main Phase — FALSE: the opponent chooses, at the end of the Battle Phase.
 
 ---
 
@@ -838,20 +886,21 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Red-Eyes Metal Claws Dragon | 2 | Unlimited | 3 | ✅ | Unlimited |
 | Metal Illusionist | 3 | Unlimited | 3 | ✅ | Unlimited |
 | Nibiru, the Primal Being | 1 | Unlimited | 3 | ✅ | Unlimited |
-| Ash Blossom & Joyous Spring | 3 | Unlimited | 3 | ✅ | Semi-Limited |
+| Ash Blossom & Joyous Spring | 2 | Unlimited | 3 | ✅ | Semi-Limited |
 | Incoming Machine! | 3 | Unlimited | 3 | ✅ | Unlimited |
-| Super Polymerization | 2 | Unlimited | 3 | ✅ | Semi-Limited |
+| Super Polymerization | 3 | Unlimited | 3 | ✅ | Semi-Limited |
 | Forbidden Droplet | 2 | Unlimited | 3 | ✅ | Unlimited |
 | Max Metalmorph | 3 | Unlimited | 3 | ✅ | Unlimited |
-| Infinite Impermanence | 3 | Unlimited | 3 | ✅ | Unlimited |
+| Infinite Impermanence | 2 | Unlimited | 3 | ✅ | Unlimited |
 | Flame Coating Metalmorph | 1 | Unlimited | 3 | ✅ | Unlimited |
-| Aluber the Jester of Despia | 2 | Unlimited | 3 | ✅ | Unlimited |
+| Aluber the Jester of Despia | 3 | Unlimited | 3 | ✅ | Unlimited |
 | Branded Fusion | 1 | **Limited** | 1 | ✅ | Limited |
 | Branded Opening | 1 | **Limited** | 1 | ✅ | Unlimited |
 | Branded in High Spirits | 1 | **Limited** | 1 | ✅ | Unlimited |
 | The Fallen & The Virtuous | 1 | Unlimited | 3 | ✅ | Semi-Limited |
 | Time Engine | 1 | Unlimited | 3 | ✅ | Unlimited |
-| Fallen of Albaz | 2 | Unlimited | 3 | ✅ | Unlimited |
+| Evenly Matched | 1 | Unlimited | 3 | ✅ | Unlimited |
+| Fallen of Albaz | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Garura, Wings of Resonant Life | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Mudragon of the Swamp | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Starving Venom Fusion Dragon | 1 | Unlimited | 3 | ✅ | Unlimited |
@@ -913,12 +962,13 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Branded in High Spirits | 29948294 | Quick-Play Spell |
 | The Fallen & The Virtuous | 30271097 | Quick-Play Spell |
 | Time Engine | 15216188 | Normal Trap |
+| Evenly Matched | 15693423 | Normal Trap |
 
 ---
 
 ## 17. NOT IN THIS BUILD registry
 
-Cards that were in earlier versions of this deck. **None of them is in the current list**; never assume a copy is run. Table rows carry no card text — if one returns, pull it fresh from the API.
+Cards that were in earlier versions of this deck. **None of them is in the current list** (the third Super Polymerization cut in v9.0 returned in v10.0, so its row was removed); never assume a copy is run. Table rows carry no card text — if one returns, pull it fresh from the API.
 
 | Card | Was | Cut in | Note |
 |---|---|---|---|
@@ -926,9 +976,10 @@ Cards that were in earlier versions of this deck. **None of them is in the curre
 | Fiendsmith's Requiem, Fiendsmith's Sequence, Fiendsmith's Desirae, Necroquip Princess | ×1 each, Extra | v9.0 | Cut with the Fiendsmith engine. |
 | Black Metal Dragon, Red-Eyes Darkness Metal Dragon, One for One | ×1 each, Main | v9.0 | Lubellion replaces them as the Level 5+ Dragon for Fullmetal. |
 | Droll & Lock Bird | ×1, Main | v9.0 | Slot used for the Branded engine. |
-| Super Polymerization (third copy) | ×1, Main | v9.0 | Now ×2. |
 | Hieratic Seal of the Heavenly Spheres, Striker Dragon | ×1 each, Extra | v9.0 | Their Link-1 roles went with Black Metal Dragon. |
 | Despian Quaeritis, Fallen of Albaz (third), Dogmatika Ecclesia | — | v9.0 | Not owned; considered during planning and dropped. |
+| Ash Blossom & Joyous Spring (third copy), Infinite Impermanence (third copy) | ×1 each, Main | v10.0 | Now ×2 each. |
+| Fallen of Albaz (second copy) | ×1, Main | v10.0 | Now ×1. |
 | Guardian Chimera | ×1, Extra (v9.0 only) | v9.1 | No Summon route (needs a hand + field Fusion; no Polymerization). Replaced by The Dragon that Devours the Dogma. |
 
 **Earlier cuts (text kept from v8.0):**
@@ -954,6 +1005,7 @@ Cards that were in earlier versions of this deck. **None of them is in the curre
 
 | Source | Error | Verified value |
 |---|---|---|
+| YGOPRODeck API wording (carried since v7.0) | Nibiru's Token clause was a separate sentence: "…to your opponent's field. (This Token's ATK/DEF become … monsters.)" | Konami's text puts it in the same sentence: "…to your opponent's field (this Token's ATK/DEF become the combined original ATK/DEF of the Tributed monsters)." Fixed in v10.0; the rules are the same |
 | 2026-11-17 planning (Claude) | Guardian Chimera suggested for this Extra Deck | No Summon route here: needs a hand + field Fusion; this build has no Polymerization (replaced by The Dragon that Devours the Dogma in v9.1) |
 
 _No card-text fabrications caught in this build._
@@ -964,6 +1016,7 @@ _No card-text fabrications caught in this build._
 
 | Version | Date | Notes |
 |---|---|---|
+| 10.0 | 2026-12-13 | Owner's list of 2026-12-13: Ash Blossom 3→2, Infinite Impermanence 3→2, Fallen of Albaz 2→1, Super Polymerization 2→3, Aluber 2→3, Evenly Matched added (new §6 entry, text checked on Konami's database). Extra Deck unchanged. Starters 18 (96.0%), interaction 14 (94.0%), breakers 8 (76.4%). §1, §2, §3, §4, §5, §6, §8, §10–§19 updated; Nibiru text set to Konami's wording. |
 | 9.1 | 2026-11-17 | Extra Deck: Guardian Chimera → The Dragon that Devours the Dogma (Chimera had no Summon route). §1, §5, §6, §7, §8 Line C, §12, §14, §17, §18 updated. Owner renamed the files to `metalmorph_referenceGuide_ forClaudeAi.md` / `metalmorph_referenceGuide.pdf` (no Fiendsmith in the deck); the owner's .ydk was verified to match this list exactly. |
 | 9.0 | 2026-11-17 | Fiendsmith → Branded. Out: Fiendsmith Engraver 3, Fiendsmith's Tract, Lacrima the Crimson Tears, Fabled Lurrie, Black Metal Dragon, Red-Eyes Darkness Metal Dragon, Droll & Lock Bird, One for One, Super Polymerization 3→2. In: Fallen of Albaz 2, Aluber 2, Branded Fusion, Branded Opening, Branded in High Spirits, The Fallen & The Virtuous, Metal Illusionist 2→3, Flame Coating Metalmorph, Time Engine. Extra: Requiem, Sequence, Desirae, Necroquip, Hieratic Seal, Striker Dragon → Lubellion the Searing Dragon, Albion the Sanctifire Dragon, Mirrorjade ×2, Masquerade the Blazing Dragon, The Dragon that Devours the Dogma (v9.1: replaced Guardian Chimera, which had no Summon route). Title: Fiendsmith → Branded. |
 | 8.0 | 2026-11-11 | The Bystial Lubellion, Bystial Druiswurm, Pot of Prosperity cut; Black Metal Dragon 3→1; Infinite Impermanence 1→3; Forbidden Droplet ×2 added; Metal Illusionist 1→2. Extra Deck unchanged. |
@@ -976,4 +1029,4 @@ _Content refresh 2026-11-17 (no list change, version unchanged): §8 game plan a
 
 ---
 
-**Version 9.1 · list of 2026-11-17 · Main 40 / Extra 15 verified · card data YGOPRODeck API 2026-10-26 (v9.0 additions 2026-11-17) · use this document as ground truth for this build in all future AI analyses.**
+**Version 10.0 · list of 2026-12-13 · Main 40 / Extra 15 verified · card data YGOPRODeck API 2026-10-26 (v9.0 additions 2026-11-17; v10.0 additions 2026-12-13, checked against Konami) · use this document as ground truth for this build in all future AI analyses.**

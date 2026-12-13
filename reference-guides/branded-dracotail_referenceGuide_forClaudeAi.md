@@ -1,13 +1,13 @@
-# Branded / Despia / Fallen of Albaz + Dracotail — AI-Consumable Reference Guide (v4.0)
+# Branded / Despia / Fallen of Albaz + Dracotail — AI-Consumable Reference Guide (v5.0)
 
 | Field | Value |
 |---|---|
-| Version | **4.0** |
-| Decklist date | 2026-12-07 (owner-submitted — **authoritative over any other source**) |
+| Version | **5.0** |
+| Decklist date | 2026-12-13 (owner-submitted .ydk `[NF FUSION SPAM] BRANDED DESPIA.ydk` — **authoritative over any other source**) |
 | Format | TCG Advanced |
-| Card data | YGOPRODeck card database API (`db.ygoprodeck.com/api/v7/cardinfo.php`), raw JSON pulled 2026-10-26 for every card in this list; line-by-line SHA-256 check against the source confirmed no transcription drift. YGOPRODeck carries Konami's official TCG English text. If anything here is ever in doubt, re-pull by **password** and confirm on db.yugioh-card.com (Konami, canonical). Cards added in v3.0 (Branded in High Spirits) were pulled from the same API on 2026-11-11 or carried verbatim from sibling guides of this suite (2026-10-26 pull). The card added in v4.0 (Infinite Impermanence, password 10045474) was pulled from the same API on 2026-12-07. |
-| Banlist data | `banlist_info` field from the same API pull (2026-10-26); consistent with the TCG F&L list effective 2026-10-19 for every card cross-checked against this project's notes. Re-check the live Konami list before events. v3.0: every added card was checked against Konami's Forbidden & Limited page (status updated 10/19/2026) on 2026-11-11; where that page and `banlist_info` disagree, Konami wins. v4.0: Konami's TCG list still shows "Status Updated 10/19/2026" on 2026-12-07; Infinite Impermanence is not listed (Unlimited, `banlist_info` empty). |
-| Lineage | Continues the Branded/Despia + Dracotail lineage (last delivered: v3.0, list of 2026-11-11). |
+| Card data | YGOPRODeck card database API (`db.ygoprodeck.com/api/v7/cardinfo.php`), raw JSON pulled 2026-10-26 for every card in this list; line-by-line SHA-256 check against the source confirmed no transcription drift. YGOPRODeck carries Konami's official TCG English text. If anything here is ever in doubt, re-pull by **password** and confirm on db.yugioh-card.com (Konami, canonical). Cards added in v3.0 (Branded in High Spirits) were pulled from the same API on 2026-11-11 or carried verbatim from sibling guides of this suite (2026-10-26 pull). The card added in v4.0 (Infinite Impermanence, password 10045474) was pulled from the same API on 2026-12-07. Cards added in v5.0 (Forbidden Droplet 24299458, Nibiru, the Primal Being 27204311, Evenly Matched 15693423) were pulled from the same API on 2026-12-13 and checked word for word against Konami's card database (db.yugioh-card.com); Nibiru uses Konami's wording, which differs in punctuation from the API. |
+| Banlist data | `banlist_info` field from the same API pull (2026-10-26); consistent with the TCG F&L list effective 2026-10-19 for every card cross-checked against this project's notes. Re-check the live Konami list before events. v3.0: every added card was checked against Konami's Forbidden & Limited page (status updated 10/19/2026) on 2026-11-11; where that page and `banlist_info` disagree, Konami wins. v4.0: Konami's TCG list still shows "Status Updated 10/19/2026" on 2026-12-07; Infinite Impermanence is not listed (Unlimited, `banlist_info` empty). v5.0: the list still shows "Status Updated 10/19/2026" on 2026-12-13; Forbidden Droplet, Nibiru and Evenly Matched are not listed (Unlimited). |
+| Lineage | Continues the Branded/Despia + Dracotail lineage (last delivered: v4.0, list of 2026-12-07). |
 
 > **CARDINAL RULE FOR AI SESSIONS:** never reconstruct card text, stats, Types, Attributes, Levels or Link Arrows from training memory. Everything in §6 is verbatim source data. If your memory disagrees with this file, this file wins; if the owner corrects this file, the owner wins.
 
@@ -21,11 +21,32 @@
 4. **Incredible Ecclesia is an "Ecclesia" monster** — The Fallen & The Virtuous's revival mode and The Dragon that Devours the Dogma's boost are live.
 5. **Albion the Sanctifire Dragon** needs "Fallen of Albaz" + a **LIGHT Spellcaster** (Cartesia, Guiding Quem, Incredible Ecclesia). Its GY self-Summon Tributes **4** specific monsters (both Extra Monster Zones + both center Main Monster Zones).
 6. **Dracotail Arthalion / Lukias are Semi-Limited, Mululu / Ketu / Rahu Limited, Branded Fusion Limited, Branded Opening Limited, Branded in High Spirits Limited** in TCG — counts here are within limits (see §15).
-7. **Infinite Impermanence and Mulcharmy Fuwalos both need you to control no cards** to be used from the hand. Going second, open with both before you Set or activate anything that stays on the field. A **Set** Imperm also negates every other Spell/Trap effect in its column for the rest of the turn — **yours included**, so don't Set it in the column of a Dracotail Spell/Trap you plan to use that turn (Ketu, Rahu, Horn).
+7. **Infinite Impermanence and Evenly Matched both need you to control no cards** to be activated from the hand. Going second, use Impermanence before you Set or activate anything that stays on the field; Evenly Matched from the hand is only possible while your field is still empty at the end of the Battle Phase, so usually you Set it instead. A **Set** Imperm also negates every other Spell/Trap effect in its column for the rest of the turn — **yours included**, so don't Set it in the column of a Dracotail Spell/Trap you plan to use that turn (Ketu, Rahu, Horn).
+8. **v5.0 counts:** Mulcharmy Fuwalos ×3 and Effect Veiler ×2 are **gone**, Ash Blossom is **×2**; added **Forbidden Droplet ×3**, **Nibiru, the Primal Being ×2** and **Evenly Matched ×1**. Never assume a Mulcharmy or Veiler is in the deck.
+9. **Forbidden Droplet is once per turn** ("You can only activate 1 \"Forbidden Droplet\" per turn"), so three copies give consistency, not three uses in one turn. Its cost sends **other cards from your hand or field**, and the opponent can't respond with the original card types you sent.
+10. **Rindbrumm has no Main Deck material since v5.0:** Fuwalos was the only Winged Beast. Make Rindbrumm from the opponent's Beast / Beast-Warrior / Winged Beast (Albaz's own effect or Super Polymerization), or with your own Garura (a Winged Beast Fusion) through Lubellion's or Cartesia's Fusion.
 
 ---
 
 ## 2. Lineage & changes
+
+v5.0 applies the owner's list of 2026-12-13: Mulcharmy Fuwalos ×3, Effect Veiler ×2 and one Ash Blossom are cut for **Forbidden Droplet ×3**, **Nibiru, the Primal Being ×2** and **Evenly Matched ×1**. The Extra Deck is unchanged.
+
+**Programmatic diff vs the v4.0 list (2026-12-07):**
+
+| Zone | Card | Prior | Now | Change |
+|---|---|---|---|---|
+| Main | Mulcharmy Fuwalos | 3 | 0 | CUT → NOT IN THIS BUILD |
+| Main | Effect Veiler | 2 | 0 | CUT → NOT IN THIS BUILD |
+| Main | Ash Blossom & Joyous Spring | 3 | 2 | ↓ |
+| Main | Forbidden Droplet | 0 | 3 | NEW |
+| Main | Nibiru, the Primal Being | 0 | 2 | NEW |
+| Main | Evenly Matched | 0 | 1 | NEW |
+| Extra | — | — | — | no change |
+
+Net: Main −6 / +6 (Monsters 26 → 22, Spells 10 → 13, Traps 4 → 5); Extra unchanged. The interaction moves from hand traps toward **board breakers**: Droplet ×3, Super Polymerization ×3, The Fallen & The Virtuous and Evenly Matched going second, with Ash ×2, Impermanence ×3 and Nibiru ×2 kept for going first. Side effects: Rindbrumm loses its only Main Deck material (Fuwalos, Winged Beast), and Veiler was one of the LIGHT Spellcasters (Albion) — Cartesia, Guiding Quem and Incredible Ecclesia remain.
+
+### v4.0 changes (2026-12-07)
 
 v4.0 applies the owner's list of 2026-12-07: Droll & Lock Bird and both Mulcharmy Purulia are cut for three **Infinite Impermanence**. The Extra Deck is unchanged.
 
@@ -58,7 +79,7 @@ v3.0 applied the owner-approved 2026-11-11 changes: Springans Kitt, one Incredib
 
 ## 3. Deck overview
 
-**Archetype:** Fusion toolbox. Fallen of Albaz/Branded Fusion builds Albaz Dragons; the Dracotail engine (TCG 2025-07-31) adds Quick-Effect Fusions and on-material Set/removal triggers; Mulcharmy Fuwalos ×3, Ash ×3, Infinite Impermanence ×3 and Effect Veiler ×2 handle interaction.
+**Archetype:** Fusion toolbox. Fallen of Albaz/Branded Fusion builds Albaz Dragons; the Dracotail engine (TCG 2025-07-31) adds Quick-Effect Fusions and on-material Set/removal triggers; Forbidden Droplet ×3, Infinite Impermanence ×3, Ash ×2, Nibiru ×2 and Evenly Matched handle interaction, alongside Super Polymerization ×3.
 
 **Engines:**
 - **Branded/Despia:** Fallen of Albaz ×3, Aluber ×3 (search Branded Spell/Trap), Branded Fusion, Branded Opening, Branded in High Spirits, Guiding Quem, Blazing Cartesia, Incredible Ecclesia ×2, Fusion Deployment, The Fallen & The Virtuous.
@@ -69,13 +90,13 @@ v3.0 applied the owner-approved 2026-11-11 changes: Springans Kitt, one Incredib
 
 ## 4. Decklist & count verification
 
-**Main Deck: 40** = 26 Monsters + 10 Spells + 4 Traps ✅  
+**Main Deck: 40** = 22 Monsters + 13 Spells + 5 Traps ✅  
 **Extra Deck: 15** = 15 Fusion ✅  
-_Counts computed programmatically from the v4.0 list._
+_Counts computed programmatically from the owner's v5.0 .ydk (2026-12-13)._
 
 ### Main Deck (40)
 
-**Monsters (26)**
+**Monsters (22)**
 
 | Qty | Card | Card type | Attr / Type | Lv | ATK / DEF |
 |---|---|---|---|---|---|
@@ -84,16 +105,15 @@ _Counts computed programmatically from the v4.0 list._
 | 3 | Aluber the Jester of Despia | Effect | DARK / Fairy | 4 | 1800 / 0 |
 | 3 | Fallen of Albaz | Effect | DARK / Dragon | 4 | 1800 / 0 |
 | 2 | Incredible Ecclesia, the Virtuous | Tuner | LIGHT / Spellcaster | 4 | 1500 / 1500 |
-| 3 | Ash Blossom & Joyous Spring | Tuner | FIRE / Zombie | 3 | 0 / 1800 |
-| 2 | Effect Veiler | Tuner | LIGHT / Spellcaster | 1 | 0 / 0 |
+| 2 | Ash Blossom & Joyous Spring | Tuner | FIRE / Zombie | 3 | 0 / 1800 |
 | 3 | Dracotail Faimena | Effect | WATER / Spellcaster | 5 | 1300 / 2500 |
 | 1 | Dracotail Urgula | Effect | FIRE / Dragon | 6 | 2400 / 1000 |
 | 1 | Dracotail Pan | Effect | WIND / Dragon | 7 | 2700 / 1700 |
 | 2 | Dracotail Lukias | Effect | EARTH / Spellcaster | 4 | 1800 / 700 |
 | 1 | Dracotail Mululu | Effect | DARK / Dragon | 3 | 1100 / 1500 |
-| 3 | Mulcharmy Fuwalos | Effect | WIND / Winged Beast | 4 | 100 / 600 |
+| 2 | Nibiru, the Primal Being | Effect | LIGHT / Rock | 11 | 3000 / 600 |
 
-**Spells (10)**
+**Spells (13)**
 
 | Qty | Card | Type |
 |---|---|---|
@@ -105,13 +125,15 @@ _Counts computed programmatically from the v4.0 list._
 | 1 | Rahu Dracotail | **Normal Spell** |
 | 1 | The Fallen & The Virtuous | **Quick-Play Spell** |
 | 1 | Branded in High Spirits | **Quick-Play Spell** |
+| 3 | Forbidden Droplet | **Quick-Play Spell** |
 
-**Traps (4)**
+**Traps (5)**
 
 | Qty | Card | Type |
 |---|---|---|
 | 1 | Dracotail Horn | **Normal Trap** |
 | 3 | Infinite Impermanence | **Normal Trap** |
+| 1 | Evenly Matched | **Normal Trap** |
 
 ### Extra Deck (15)
 
@@ -148,10 +170,10 @@ _Counts computed programmatically from the v4.0 list._
 **Other Fusion targets** — Granguignol the Dusk Dragon ×1, Despian Quaeritis ×1, Secreterion Dragon ×1, Garura, Wings of Resonant Life ×1, Mudragon of the Swamp ×1, Super Polymerization ×3
 : Cartesia/Despia/generic Fusions.
 
-**Mulcharmy & hand traps** — Mulcharmy Fuwalos ×3
-: Going-second draw engine.
+**Hand traps & board breakers** — Forbidden Droplet ×3, Nibiru, the Primal Being ×2, Evenly Matched ×1
+: Going-second answers to a full board.
 
-**Generic Main Deck staples** — Ash Blossom & Joyous Spring ×3, Infinite Impermanence ×3, Effect Veiler ×2
+**Generic Main Deck staples** — Ash Blossom & Joyous Spring ×2, Infinite Impermanence ×3
 
 ### Engine roles (from the visual guide)
 
@@ -188,7 +210,7 @@ _Counts computed programmatically from the v4.0 list._
 - **The Dragon that Devours the Dogma** — Albaz + LIGHT/DARK + an Effect Monster. With Ecclesia on field or in a GY it is unaffected by other cards.
 - **Rindbrumm the Striking Dragon** — Albaz + a Beast, Beast-Warrior or Winged Beast. Negates an Extra Deck monster's effect and returns a monster to the hand.
 
-**Hand traps** — **Mulcharmy Fuwalos** ×3 draws a card each time the opponent Summons from the Deck or Extra Deck, but only if you control no cards. **Infinite Impermanence** ×3 (from the hand only while you control no cards, or Set), Ash Blossom ×3 and Effect Veiler ×2. **Super Polymerization** ×3 with Garura and Mudragon as its generic targets. All of them also serve as discards for your Fusion costs.
+**Interaction** — **Forbidden Droplet** ×3 (once per turn) halves ATK and negates as many of their Effect Monsters as cards you send. **Infinite Impermanence** ×3 (from the hand only while you control no cards, or Set), Ash Blossom ×2 and **Nibiru** ×2 (once they Summon 5+ monsters). **Evenly Matched** banishes their extra cards face-down at the end of your Battle Phase. **Super Polymerization** ×3 with Garura and Mudragon as its generic targets. All of them also serve as discards for your Fusion costs.
 
 ---
 
@@ -295,7 +317,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 
 **Notes:**
 - New in v3.0. TCG **Limited**. Quick-Play Spell; a "Branded" Spell, so Aluber the Jester of Despia searches it.
-- Reveal 1 monster in your hand and send a **Level 8 Fusion with the same Type and 2500 ATK or DEF** from the Extra Deck to the GY. Legal sends in this Extra Deck — Dragon reveal (Fallen of Albaz): Albion the Sanctifire Dragon, Lubellion, Titaniklad, Alba-Lenatus, Dracotail Arthalion (not Secreterion: 3000/1500). LIGHT Spellcaster reveal (Cartesia, Guiding Quem, Incredible Ecclesia): Granguignol. Winged Beast reveal (Mulcharmy Fuwalos): Rindbrumm.
+- Reveal 1 monster in your hand and send a **Level 8 Fusion with the same Type and 2500 ATK or DEF** from the Extra Deck to the GY. Legal sends in this Extra Deck — Dragon reveal (Fallen of Albaz): Albion the Sanctifire Dragon, Lubellion, Titaniklad, Alba-Lenatus, Dracotail Arthalion (not Secreterion: 3000/1500). LIGHT Spellcaster reveal (Cartesia, Guiding Quem, Incredible Ecclesia): Granguignol. No Winged Beast is left in the Main Deck since v5.0, so Rindbrumm can't be sent this way.
 - Then you may discard the revealed monster to add Fallen of Albaz, or a monster that mentions it, from the Deck.
 - End Phase: if a Fusion Monster was sent to your GY this turn, add this card from the GY to your hand. Only 1 effect of this card per turn, once.
 
@@ -464,7 +486,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 > When a Fusion, Synchro, Xyz, or Link Monster's effect is activated (Quick Effect): You can negate that effect, then you can return 1 monster from the field to the hand. During your opponent's turn, while this card is in your GY (Quick Effect): You can target 1 "Fallen of Albaz" in your GY; Special Summon either that monster or this card, and banish the other. You can only use each effect of "Rindbrumm the Striking Dragon" once per turn.
 
 **Notes:**
-- Albaz + Beast / Beast-Warrior / Winged Beast (Mulcharmy Fuwalos). Negates Fusion/Synchro/Xyz/Link effects and bounces.
+- Albaz + Beast / Beast-Warrior / Winged Beast. Since v5.0 (Fuwalos cut) no Main Deck monster qualifies: use the opponent's monster (Albaz's own effect, Super Polymerization) or your Garura (Winged Beast Fusion). Negates Fusion/Synchro/Xyz/Link effects and bounces.
 
 #### Alba-Lenatus the Abyss Dragon — ×1
 
@@ -541,19 +563,46 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 - Fusion Monsters whose text says they *must be Special Summoned by sending/banishing* the listed cards (contact procedure, "You do not use Polymerization") are **not** legal targets — check §10's automated legality table.
 - TCG: Unlimited (OCG Semi-Limited — do not import).
 
-### 6.5 Mulcharmy & hand traps
+### 6.5 Hand traps & board breakers
 
-#### Mulcharmy Fuwalos — ×3
+#### Forbidden Droplet — ×3
 
-- Password **42141493** · Effect · WIND · Winged Beast · Level 4 · ATK 100 / DEF 600 · TCG release 2024-07-27 · TCG F&L: **Unlimited**
+- Password **24299458** · **Quick-Play Spell** · TCG release 2020-08-06 · TCG F&L: **Unlimited** · text checked against Konami's card database 2026-12-13
 
-> If you control no cards (Quick Effect): You can discard this card; apply these effects this turn.
-> ● Each time your opponent Special Summons a monster(s) from the Deck and/or Extra Deck, immediately draw 1 card.
-> ● Once, during this End Phase, if the number of cards in your hand is more than the number of cards your opponent controls +6, you must randomly shuffle cards from your hand into the Deck so the number in your hand equals the number your opponent controls +6.
-> You can only activate 1 other "Mulcharmy" monster effect, the turn you activate this effect.
+> Send any number of other cards from your hand and/or field to the GY; choose that many Effect Monsters your opponent controls, and until the end of this turn, their ATK is halved, also their effects are negated. In response to this card's activation, your opponent cannot activate cards, or the effects of cards, with the same original type (Monster/Spell/Trap) as the cards sent to the GY to activate this card. You can only activate 1 "Forbidden Droplet" per turn.
 
 **Standing notes (all decks):**
-- Only if you control **no cards**. Draws each time the opponent Special Summons from Deck/Extra Deck this turn; End Phase hand trim to (opponent's cards + 6). You can activate only 1 other Mulcharmy effect that turn. WIND / Winged Beast / Level 4 / 100 / 600.
+- Quick-Play. Send any number of other cards from hand/field as cost; that many opponent Effect Monsters have ATK halved and effects negated this turn. The opponent can't respond with cards of the same original type(s) as the cards you sent. Once per turn by activation.
+
+**Notes (this deck):**
+- New in v5.0 (3 copies). The cost is a send, not a discard, but it still fills the GY: Dracotail monsters sent this way are **not** Fusion Material, so they don't Set anything.
+- Send one Monster, one Spell and one Trap to stop all three response types.
+
+#### Nibiru, the Primal Being — ×2
+
+- Password **27204311** · Effect · LIGHT · Rock · Level 11 · ATK 3000 / DEF 600 · TCG release 2019-08-29 · TCG F&L: **Unlimited** · text checked against Konami's card database 2026-12-13
+
+> During the Main Phase, if your opponent Normal or Special Summoned 5 or more monsters this turn (Quick Effect): You can Tribute as many face-up monsters on the field as possible, and if you do, Special Summon this card from your hand, then Special Summon 1 "Primal Being Token" (Rock/LIGHT/Level 11/ATK ?/DEF ?) to your opponent's field (this Token's ATK/DEF become the combined original ATK/DEF of the Tributed monsters). You can only use this effect of "Nibiru, the Primal Being" once per turn.
+
+**Standing notes (all decks):**
+- Needs the opponent to have Normal/Special Summoned 5+ monsters this turn, during the Main Phase. Tributes **as many face-up monsters on the field as possible — yours included**, then gives the opponent a Primal Being Token. LIGHT / Rock / Level 11 / 3000 / 600.
+
+**Notes (this deck):**
+- New in v5.0 (2 copies). Going second it also Tributes your own face-up monsters, so use it on their turn or before you commit your board.
+- A LIGHT Rock in the hand: it can still be the "1 LIGHT or DARK monster" for Granguignol (with Cartesia) or a discard for Albaz, Lubellion and Super Polymerization.
+
+#### Evenly Matched — ×1
+
+- Password **15693423** · **Normal Trap** · TCG F&L: **Unlimited** · text checked against Konami's card database 2026-12-13
+
+> At the end of the Battle Phase, if your opponent controls more cards than you do: You can make your opponent banish cards from their field face-down so they control the same number of cards as you do. If you control no cards, you can activate this card from your hand.
+
+**Standing notes (all decks):**
+- Normal Trap. Trigger: end of the Battle Phase, while the opponent controls more cards than you. **The opponent chooses** which of their cards to banish, and they are banished **face-down**. It doesn't target or destroy.
+- Hand activation only if you control **no cards**.
+
+**Notes (this deck):**
+- New in v5.0. Going second, Set it before your Battle Phase (or keep your field empty to use it from the hand). Your Fusions and Set Dracotail cards count as cards you control, so the fewer you keep, the more they lose.
 
 ### 6.6 Generic Main Deck staples
 
@@ -568,12 +617,12 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 - Column lock applies only if it was **Set before activation AND is still on the field when it resolves** — hand activation never gives the lock, and the lock also negates **your own** Spell/Trap effects in that column. No ATK/DEF clause, no banish clause (both are common fabrications).
 
 **Notes (this deck):**
-- New in v4.0 (replaces Droll & Lock Bird and Mulcharmy Purulia). Works going first (Set) and going second (from the hand), unlike Purulia.
-- Shares Fuwalos's "control no cards" condition: going second, use both before Setting or activating anything that stays on your field.
+- New in v4.0 (replaced Droll & Lock Bird and Mulcharmy Purulia). Works going first (Set) and going second (from the hand).
+- Shares Evenly Matched's "control no cards" condition for hand activation: going second, use it before Setting or activating anything that stays on your field.
 - Column lock vs your own cards: Dracotail materials **Set** Ketu, Rahu and Horn from the Deck. Don't let a Set-and-activated Imperm resolve in the column of a Dracotail Spell/Trap you still need that turn.
 - A Trap, so a discard for Albaz, Lubellion, Faimena, Super Polymerization or Branded Opening costs nothing in monster count; it is not a monster, so it can't be revealed for Branded in High Spirits.
 
-#### Ash Blossom & Joyous Spring — ×3
+#### Ash Blossom & Joyous Spring — ×2
 
 - Password **14558127** · Tuner · FIRE · Zombie · Level 3 · ATK 0 / DEF 1800 · TCG release 2017-05-04 · TCG F&L: **Unlimited** (OCG: Semi-Limited — do not import)
 
@@ -587,15 +636,6 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 - Negates the *effect* (not the activation) of a card/effect that adds from Deck to hand, Special Summons from Deck, or sends from Deck to GY. Once per turn.
 - TCG: Unlimited. The Semi-Limited status in the data is OCG-only — do not import it.
 
-#### Effect Veiler — ×2
-
-- Password **97268402** · Tuner · LIGHT · Spellcaster · Level 1 · ATK 0 / DEF 0 · TCG release 2010-08-07 · TCG F&L: **Unlimited**
-
-> During your opponent's Main Phase (Quick Effect): You can send this card from your hand to the GY, then target 1 Effect Monster your opponent controls; negate the effects of that face-up monster your opponent controls, until the end of this turn.
-
-**Standing notes (all decks):**
-- Opponent's Main Phase only. Negates the targeted face-up monster's effects until end of turn; the text negates the monster's effects, not a card activation.
-
 ---
 
 ## 7. Key interactions & rulings
@@ -606,7 +646,9 @@ _Derived from the verbatim text in §6. Items marked **(ruling — verify)** dep
 - **Faimena's Fusion** at Quick-Effect speed covers every Dragon/Spellcaster Fusion here (see its note).
 - **Arthalion / Gulamel GY floats** trigger whenever 2+ monsters hit the GY at once — a Fusion Summon with 2 materials does it.
 - **Ecclesia support live:** The Fallen & The Virtuous revival, Dogma Dragon's boost/immunity.
-- **Mulcharmy** needs you to control no cards — play them before setting anything going second.
+- **Infinite Impermanence and Evenly Matched from the hand** need you to control no cards — use Impermanence before setting anything going second.
+- **Forbidden Droplet's cost** is not Fusion Material: Dracotail monsters sent by it don't trigger their Set effects.
+- **Nibiru** Tributes your face-up monsters too.
 
 ### Additional facts (synced from the visual guide, 2026-11-12)
 
@@ -625,7 +667,7 @@ _Derived from the verbatim text in §6. Items marked **(ruling — verify)** dep
 
 **Going first:** Dracotail: end on **Gulamel** and **Arthalion** with Dracotail Horn Set and Faimena in hand. Branded: end on **Mirrorjade**, which banishes a monster on their turn and brings another Albaz out in the End Phase.
 
-**Going second:** Discard Mulcharmy Fuwalos and use Infinite Impermanence from the hand first, while your field is empty. Then Albaz fuses away one of their monsters, Mirrorjade banishes another, and Super Polymerization takes two more with no response.
+**Going second:** Use Infinite Impermanence from the hand first, while your field is empty, and Forbidden Droplet to negate their key monsters. Then Albaz fuses away one of their monsters, Mirrorjade banishes another, and Super Polymerization takes two more with no response. A Set Evenly Matched cleans up after your Battle Phase.
 
 **How it wins:** 3000 ATK Fusions after their board has been used as your Fusion Material. Each Fusion you lose replaces itself: Titaniklad finds Albaz, and Aluber comes back to negate.
 
@@ -635,7 +677,7 @@ _Derived from the verbatim text in §6. Items marked **(ruling — verify)** dep
 - **Fallen of Albaz** ×3 — Normal Summon it and discard 1 card to fuse it with one of their monsters. Your best going-second card.
 - **Dracotail Lukias** ×2 — Normal Summon it to add any other Dracotail monster.
 - **Dracotail Faimena** ×3 — Quick Effect: discard it to Fusion Summon a Dragon or Spellcaster Fusion using your hand and field.
-- **Mulcharmy Fuwalos** ×3 — Going second: discard it while you control no cards and draw each time they Summon from the Deck or Extra Deck.
+- **Forbidden Droplet** ×3 — Going second: send spare cards to negate and halve that many of their monsters, and they can't respond with those card types.
 - **Infinite Impermanence** ×3 — Set it going first, or activate it from the hand going second while you control no cards, to negate a monster's effects.
 
 **What stops the plan:**
@@ -644,7 +686,7 @@ _Derived from the verbatim text in §6. Items marked **(ruling — verify)** dep
 - **Discard costs.** Albaz, Lubellion, Faimena and Super Polymerization all discard a card. Count them: a hand of two cards can't pay for a three-step line.
 - **Albaz can't use your other monsters.** Its own effect fuses it only with monsters your **opponent** controls. Going first, use Branded Fusion or the Dracotail cards instead.
 
-_Updated 2026-12-07 for the v4.0 list (Line B's sample hand now discards Fuwalos in place of the cut Purulia); earlier sync with the site's visual guides 2026-11-12. Lines re-checked against the verbatim card text in §6 and the decklist in §4. Each step names the card it uses. Lines are not playtested — practise them before relying on them._
+_Updated 2026-12-13 for the v5.0 list (Line B's sample hand now discards Nibiru and Evenly Matched in place of the cut Fuwalos and Veiler); updated 2026-12-07 for the v4.0 list; earlier sync with the site's visual guides 2026-11-12. Lines re-checked against the verbatim card text in §6 and the decklist in §4. Each step names the card it uses. Lines are not playtested — practise them before relying on them._
 
 ### Line A — Lukias + Faimena into Gulamel and Arthalion
 
@@ -672,7 +714,7 @@ _Updated 2026-12-07 for the v4.0 list (Line B's sample hand now discards Fuwalos
 
 **What this combo is about:** The Branded line. Aluber finds Branded Fusion, which takes Albaz from the Deck and fuses it with Aluber into Lubellion. Lubellion immediately fuses again, shuffling itself and Albaz back to make Mirrorjade. On their turn Mirrorjade banishes a monster, and the Fusion it sent to the GY brings a new Albaz out in the End Phase.
 
-**Starting hand:** Aluber the Jester of Despia, Mulcharmy Fuwalos, Effect Veiler · **Normal Summon:** Aluber the Jester of Despia
+**Starting hand:** Aluber the Jester of Despia, Nibiru, the Primal Being, Evenly Matched · **Normal Summon:** Aluber the Jester of Despia
 
 1. **Normal Summon Aluber.** It adds Branded Fusion from your Deck.
 2. **Activate Branded Fusion**: Fusion Summon **Lubellion** using Albaz from your Deck + Aluber on your field.
@@ -685,7 +727,7 @@ _Updated 2026-12-07 for the v4.0 list (Line B's sample hand now discards Fuwalos
 
 **Key rules:**
 
-- This line discards twice: once for Lubellion and once for Albaz. Hand traps you don't need are the usual payment.
+- This line discards twice: once for Lubellion and once for Albaz. Cards that do little on your own turn (Nibiru, Evenly Matched) are the usual payment.
 - Mirrorjade's banish can't be used on the following turn.
 - Which Fusion Albaz makes in step 6 depends on their monster. See the next slide.
 
@@ -697,13 +739,15 @@ _Updated 2026-12-07 for the v4.0 list (Line B's sample hand now discards Fuwalos
 - **Albaz + a monster with 2500+ ATK:** Titaniklad the Ash Dragon. Gains ATK from both Levels, and finds another Albaz in the End Phase it goes to the GY.
 - **Albaz + a DARK monster:** Lubellion the Searing Dragon. Lubellion can then fuse again using materials from the field, GY or banishment.
 - **Albaz + a LIGHT Spellcaster, or a Dragon:** Albion the Sanctifire Dragon, Alba-Lenatus the Abyss Dragon. Albion can't be targeted. Alba-Lenatus can use several Dragons at once and attacks once per material.
-- **Albaz + a Beast, Beast-Warrior or Winged Beast:** Rindbrumm the Striking Dragon. Rindbrumm negates an Extra Deck monster's effect.
+- **Albaz + a Beast, Beast-Warrior or Winged Beast:** Rindbrumm the Striking Dragon. Rindbrumm negates an Extra Deck monster's effect. Since v5.0 this is mainly a going-second pick: the material is their monster.
 - **Super Polymerization: two of their monsters:** Garura, Wings of Resonant Life, Mudragon of the Swamp, Secreterion Dragon. Garura for the same Type and Attribute, Mudragon for the same Attribute, Secreterion for a Dragon + a Spellcaster.
 
 **Key rules:**
 
 - Albaz's own effect can't use your other monsters. Super Polymerization, Branded Fusion and the Dracotail cards can.
 - With Super Polymerization and Albaz on the field, two of their monsters plus Albaz make The Dragon that Devours the Dogma.
+- Forbidden Droplet first, Fusions second: Droplet negates the monsters you can't fuse away, and its cost can be spare cards you no longer need.
+- Evenly Matched last: it resolves at the end of your Battle Phase, after your Fusions have attacked.
 
 ---
 
@@ -736,7 +780,8 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | "Despia" | Branded Opening, Granguignol the Dusk Dragon, Despian Quaeritis | live — exact card: Guiding Quem, the Virtuous ×1 |
 | "Swordsoul" | Incredible Ecclesia, the Virtuous | **NOT IN THIS BUILD — possible dead text (verify)** |
 | "Dracotail" | Dracotail Faimena, Dracotail Urgula, Dracotail Pan, Dracotail Lukias, Dracotail Mululu, Ketu Dracotail, Rahu Dracotail, Dracotail Horn, Dracotail Arthalion, Dracotail Gulamel | name-string match — 13 copies across 10 cards: Dracotail Faimena, Dracotail Urgula, Dracotail Pan, Dracotail Lukias, Dracotail Mululu, Ketu Dracotail, Rahu Dracotail, Dracotail Horn … (+2 more) |
-| "Mulcharmy" | Mulcharmy Fuwalos | name-string match — 3 copies across 1 card: Mulcharmy Fuwalos (its "1 other Mulcharmy" clause has no other Mulcharmy to restrict since v4.0) |
+| "Forbidden Droplet" | Forbidden Droplet | self-reference (once-per-turn clause) — live: Forbidden Droplet ×3 |
+| "Primal Being Token" | Nibiru, the Primal Being | Token created by the effect — not a deck card (expected) |
 | "Ecclesia" | The Fallen & The Virtuous, The Dragon that Devours the Dogma | name-string match — 2 copies across 1 cards: Incredible Ecclesia, the Virtuous |
 | "Dogmatika" | The Dragon that Devours the Dogma, Granguignol the Dusk Dragon, Titaniklad the Ash Dragon | live — exact card: Guiding Quem, the Virtuous ×1, The Fallen & The Virtuous ×1 |
 | "Tri-Brigade" | The Dragon that Devours the Dogma | **NOT IN THIS BUILD — possible dead text (verify)** |
@@ -770,19 +815,22 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 - A Fusion for every situation, and Albaz uses the opponent's monsters as material.
 - Quick Effect Fusions from Faimena, Mululu, Cartesia and Super Polymerization.
 - Dracotail materials turn each Fusion Summon into a Set card plus removal.
-- Three Mulcharmy Fuwalos, three Ash Blossom, three Infinite Impermanence and three Super Polymerization for going second; Imperm, Ash and Veiler also work going first.
+- Going second: three Forbidden Droplet, three Super Polymerization, Evenly Matched and The Fallen & The Virtuous break a board, backed by Infinite Impermanence ×3 from the hand; going first: Impermanence ×3, Ash ×2 and Nibiru ×2.
 
 ## 12. Weaknesses
 
 - Branded Fusion, Ketu, Rahu and Mululu are all Limited to 1.
 - Almost every play discards a card, so the hand empties fast.
 - The engine lives in the GY: banishing effects hurt it.
-- Mulcharmy Fuwalos, and Infinite Impermanence from the hand, do nothing once you have cards on the field.
+- Infinite Impermanence and Evenly Matched from the hand do nothing once you have cards on the field; Evenly Matched also needs a Battle Phase.
+- Forbidden Droplet is once per turn, so extra copies are dead in multiples.
+- Nibiru Tributes your own face-up monsters too.
 - A Set Infinite Impermanence's column lock also negates your own Spell/Trap effects in that column.
 
 ## 13. Matchup notes
 
-- Combo: Fuwalos draws, Infinite Impermanence ×3 on key monsters, Mirrorjade/Rindbrumm/Gulamel interruption.
+- Combo: Nibiru ×2 against long chains, Infinite Impermanence ×3 and Ash ×2 on key effects, Mirrorjade/Gulamel interruption.
+- Big boards going first: Forbidden Droplet, Super Polymerization ×3 and The Fallen & The Virtuous, then Evenly Matched after battle.
 - Control: Albion revivals, Arthalion bounce.
 
 ---
@@ -793,6 +841,9 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 2. Faimena can make Mirrorjade — FALSE: Mirrorjade is a Wyrm.
 3. Albion the Branded Dragon is still legal — FALSE: Forbidden (TCG).
 4. Red-Eyes Dark Dragoon is still legal — FALSE: Forbidden (TCG).
+5. Mulcharmy Fuwalos or Effect Veiler is in this build — FALSE: both cut in v5.0.
+6. Forbidden Droplet ×3 means up to three Droplets in a turn — FALSE: only 1 activation per turn.
+7. Evenly Matched lets you choose what to banish — FALSE: the opponent chooses, face-down, at the end of the Battle Phase.
 
 ---
 
@@ -808,8 +859,7 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Branded Opening | 1 | **Limited** | 1 | ✅ | Unlimited |
 | Fusion Deployment | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Incredible Ecclesia, the Virtuous | 2 | Unlimited | 3 | ✅ | Unlimited |
-| Ash Blossom & Joyous Spring | 3 | Unlimited | 3 | ✅ | Semi-Limited |
-| Effect Veiler | 2 | Unlimited | 3 | ✅ | Unlimited |
+| Ash Blossom & Joyous Spring | 2 | Unlimited | 3 | ✅ | Semi-Limited |
 | Super Polymerization | 3 | Unlimited | 3 | ✅ | Semi-Limited |
 | Dracotail Faimena | 3 | Unlimited | 3 | ✅ | Unlimited |
 | Dracotail Urgula | 1 | Unlimited | 3 | ✅ | Unlimited |
@@ -819,7 +869,7 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Ketu Dracotail | 1 | **Limited** | 1 | ✅ | Limited |
 | Rahu Dracotail | 1 | **Limited** | 1 | ✅ | Limited |
 | Dracotail Horn | 1 | Unlimited | 3 | ✅ | Unlimited |
-| Mulcharmy Fuwalos | 3 | Unlimited | 3 | ✅ | Unlimited |
+| Nibiru, the Primal Being | 2 | Unlimited | 3 | ✅ | Unlimited |
 | The Fallen & The Virtuous | 1 | Unlimited | 3 | ✅ | Semi-Limited |
 | Albion the Sanctifire Dragon | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Mirrorjade the Iceblade Dragon | 2 | Unlimited | 3 | ✅ | Unlimited |
@@ -837,6 +887,8 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Dracotail Gulamel | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Branded in High Spirits | 1 | **Limited** | 1 | ✅ | not re-checked |
 | Infinite Impermanence | 3 | Unlimited | 3 | ✅ | Unlimited |
+| Forbidden Droplet | 3 | Unlimited | 3 | ✅ | Unlimited |
+| Evenly Matched | 1 | Unlimited | 3 | ✅ | Unlimited |
 
 **Result: ✅ every card within its TCG limit; no Forbidden cards.** OCG statuses are shown for reference only; they do not apply to TCG play.
 
@@ -852,13 +904,12 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Fallen of Albaz | 68468459 | Effect | DARK | Dragon | 4 | 1800 | 0 |
 | Incredible Ecclesia, the Virtuous | 55273560 | Tuner | LIGHT | Spellcaster | 4 | 1500 | 1500 |
 | Ash Blossom & Joyous Spring | 14558127 | Tuner | FIRE | Zombie | 3 | 0 | 1800 |
-| Effect Veiler | 97268402 | Tuner | LIGHT | Spellcaster | 1 | 0 | 0 |
 | Dracotail Faimena | 1498449 | Effect | WATER | Spellcaster | 5 | 1300 | 2500 |
 | Dracotail Urgula | 70871153 | Effect | FIRE | Dragon | 6 | 2400 | 1000 |
 | Dracotail Pan | 44482554 | Effect | WIND | Dragon | 7 | 2700 | 1700 |
 | Dracotail Lukias | 75003700 | Effect | EARTH | Spellcaster | 4 | 1800 | 700 |
 | Dracotail Mululu | 7375867 | Effect | DARK | Dragon | 3 | 1100 | 1500 |
-| Mulcharmy Fuwalos | 42141493 | Effect | WIND | Winged Beast | 4 | 100 | 600 |
+| Nibiru, the Primal Being | 27204311 | Effect | LIGHT | Rock | 11 | 3000 | 600 |
 | Albion the Sanctifire Dragon | 38811586 | Fusion | LIGHT | Dragon | 8 | 3000 | 2500 |
 | Mirrorjade the Iceblade Dragon | 44146295 | Fusion | DARK | Wyrm | 8 | 3000 | 2500 |
 | The Dragon that Devours the Dogma | 76666602 | Fusion | DARK | Beast | 8 | 3000 | 2500 |
@@ -886,6 +937,8 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | The Fallen & The Virtuous | 30271097 | Quick-Play Spell |
 | Branded in High Spirits | 29948294 | Quick-Play Spell |
 | Infinite Impermanence | 10045474 | Normal Trap |
+| Forbidden Droplet | 24299458 | Quick-Play Spell |
+| Evenly Matched | 15693423 | Normal Trap |
 
 ---
 
@@ -908,6 +961,29 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 > "Fallen of Albaz" + 1 LIGHT monster
 > If this card is Fusion Summoned: You can Fusion Summon 1 Level 8 or lower Fusion Monster from your Extra Deck, except "Albion the Branded Dragon", by banishing Fusion Materials mentioned on it from your hand, field, and/or GY. During the End Phase, if this card is in the GY because it was sent there this turn: You can add to your hand or Set 1 "Branded" Spell/Trap directly from your Deck. You can only use each effect of "Albion the Branded Dragon" once per turn.
 
+
+#### Mulcharmy Fuwalos — cut in v5.0 (was ×3, Main)
+
+- Password **42141493** · Effect · WIND · Winged Beast · Level 4 · ATK 100 / DEF 600 · TCG release 2024-07-27 · TCG F&L: **Unlimited**
+
+> If you control no cards (Quick Effect): You can discard this card; apply these effects this turn.
+> ● Each time your opponent Special Summons a monster(s) from the Deck and/or Extra Deck, immediately draw 1 card.
+> ● Once, during this End Phase, if the number of cards in your hand is more than the number of cards your opponent controls +6, you must randomly shuffle cards from your hand into the Deck so the number in your hand equals the number your opponent controls +6.
+> You can only activate 1 other "Mulcharmy" monster effect, the turn you activate this effect.
+
+**Standing notes (all decks):**
+- Only if you control **no cards**. Draws each time the opponent Special Summons from Deck/Extra Deck this turn; End Phase hand trim to (opponent's cards + 6). You can activate only 1 other Mulcharmy effect that turn. WIND / Winged Beast / Level 4 / 100 / 600.
+
+#### Effect Veiler — cut in v5.0 (was ×2, Main)
+
+- Password **97268402** · Tuner · LIGHT · Spellcaster · Level 1 · ATK 0 / DEF 0 · TCG release 2010-08-07 · TCG F&L: **Unlimited**
+
+> During your opponent's Main Phase (Quick Effect): You can send this card from your hand to the GY, then target 1 Effect Monster your opponent controls; negate the effects of that face-up monster your opponent controls, until the end of this turn.
+
+**Standing notes (all decks):**
+- Opponent's Main Phase only. Negates the targeted face-up monster's effects until end of turn; the text negates the monster's effects, not a card activation.
+
+_Also v5.0: Ash Blossom & Joyous Spring 3 → 2 (one copy cut; the card stays in the build)._
 
 #### Droll & Lock Bird — cut in v4.0 (was ×1, Main)
 
@@ -933,7 +1009,11 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 
 ## 18. AI error log (this deck lineage)
 
-_No fabrications caught in this build. All card data came from the bulk API pull — nothing was typed from memory._
+| Source | Error | Verified value |
+|---|---|---|
+| YGOPRODeck API wording (2026-12-13 pull) | Nibiru's Token clause given as a separate sentence: "…to your opponent's field. (This Token's ATK/DEF become … monsters.)" | Konami's text: "…to your opponent's field (this Token's ATK/DEF become the combined original ATK/DEF of the Tributed monsters)." Konami's wording used in §6; the rules are the same |
+
+_No card-text fabrications caught in this build. All card data came from API pulls checked against Konami — nothing was typed from memory._
 
 ---
 
@@ -941,6 +1021,7 @@ _No fabrications caught in this build. All card data came from the bulk API pull
 
 | Version | Date | Notes |
 |---|---|---|
+| 5.0 | 2026-12-13 | Owner's list of 2026-12-13: Mulcharmy Fuwalos ×3 and Effect Veiler ×2 cut, Ash Blossom 3→2; Forbidden Droplet ×3, Nibiru ×2 and Evenly Matched added (text checked on Konami's database; all Unlimited on the 10/19/2026 TCG list). Extra Deck unchanged. Fuwalos and Veiler moved to §17; Rindbrumm's lost Main Deck material and High Spirits' lost Winged Beast reveal noted; Line B's sample hand updated; §1–§5, §7, §8, §10–§16, §18 updated. |
 | 4.0 | 2026-12-07 | Droll & Lock Bird ×1 and Mulcharmy Purulia ×2 cut; Infinite Impermanence ×3 added (YGOPRODeck pull 2026-12-07; Konami TCG list 2026-10-19, Unlimited). Extra Deck unchanged. Every Droll/Purulia reference removed or moved to §17; Imperm's "control no cards" overlap with Fuwalos and its column lock vs Set Dracotail cards added to §1 and its notes. |
 | 3.0 | 2026-11-11 | Springans Kitt cut; Incredible Ecclesia 3→2; Mulcharmy Purulia 3→2; Ash Blossom 1→3; Branded in High Spirits added (Limited). Extra Deck unchanged. |
 | 2.0 | 2026-10-26 | Diffed against the 2026-10-04 list; Forbidden Red-Eyes Dark Dragoon and Albion the Branded Dragon removed; full re-pull from YGOPRODeck. |
@@ -950,4 +1031,4 @@ _Content refresh 2026-11-12 (no list change, version unchanged): §5 engine role
 
 ---
 
-**Version 4.0 · list of 2026-12-07 · Main 40 / Extra 15 verified · card data YGOPRODeck API 2026-10-26 (v3.0 additions 2026-11-11, v4.0 addition 2026-12-07) · use this document as ground truth for this build in all future AI analyses.**
+**Version 5.0 · list of 2026-12-13 · Main 40 / Extra 15 verified · card data YGOPRODeck API 2026-10-26 (v3.0 additions 2026-11-11, v4.0 addition 2026-12-07, v5.0 additions 2026-12-13 checked against Konami) · use this document as ground truth for this build in all future AI analyses.**
