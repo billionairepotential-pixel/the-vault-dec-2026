@@ -1716,11 +1716,6 @@
     "t": "Effect"
    },
    {
-    "q": 1,
-    "n": "Effect Veiler",
-    "t": "Tuner"
-   },
-   {
     "q": 3,
     "n": "Swordsoul of Mo Ye",
     "t": "Effect"
@@ -1773,11 +1768,6 @@
     "t": "Normal Spell"
    },
    {
-    "q": 2,
-    "n": "Sky Striker Mecha - Widow Anchor",
-    "t": "Quick-Play Spell"
-   },
-   {
     "q": 1,
     "n": "Sangen Kaimen",
     "t": "Quick-Play Spell"
@@ -1810,8 +1800,13 @@
     "t": "Normal Trap"
    },
    {
-    "q": 2,
+    "q": 3,
     "n": "Swordsoul Blackout",
+    "t": "Normal Trap"
+   },
+   {
+    "q": 2,
+    "n": "Evenly Matched",
     "t": "Normal Trap"
    }
   ],
@@ -1937,22 +1932,12 @@
    },
    {
     "q": 1,
-    "n": "Ghost Ogre & Snow Rabbit",
-    "t": "Tuner"
-   },
-   {
-    "q": 1,
-    "n": "Starjunk Synchron",
-    "t": "Tuner"
-   },
-   {
-    "q": 1,
-    "n": "Bystial Magnamhut",
+    "n": "Bystial Druiswurm",
     "t": "Effect"
    },
    {
-    "q": 1,
-    "n": "Bystial Druiswurm",
+    "q": 2,
+    "n": "Nibiru, the Primal Being",
     "t": "Effect"
    }
   ],
@@ -1985,7 +1970,7 @@
   ],
   "traps": [
    {
-    "q": 2,
+    "q": 3,
     "n": "Synchro Emergency",
     "t": "Normal Trap"
    },

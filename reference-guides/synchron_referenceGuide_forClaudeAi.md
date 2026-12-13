@@ -1,12 +1,12 @@
-# Synchron / Stardust — AI-Consumable Reference Guide (v14.0)
+# Synchron / Stardust — AI-Consumable Reference Guide (v15.0)
 
 | Field | Value |
 |---|---|
-| Version | **14.0** |
-| Decklist date | 2026-12-07 (owner-approved list — **authoritative over any other source**) |
+| Version | **15.0** |
+| Decklist date | 2026-12-13 (owner-submitted .ydk `[PT2 SYNCHRO SPAM] SYNCHRON.ydk` — **authoritative over any other source**) |
 | Format | TCG Advanced |
-| Card data | YGOPRODeck card database API (`db.ygoprodeck.com/api/v7/cardinfo.php`), which carries Konami's official TCG English text. Bulk pull 2026-10-26; cards added since were pulled 2026-11-11, 2026-11-15 or 2026-12-07. The seven cards new in v14.0 were also checked line by line against db.yugioh-card.com (Konami) on 2026-12-07, and their text here is Konami's (Starjunk Synchron's API text has one extra comma; Konami's wording is used). If anything is ever in doubt, re-pull by **password** and confirm on db.yugioh-card.com (Konami, canonical). |
-| Banlist data | Checked against Konami's TCG Forbidden & Limited list effective 2026-10-19 (re-checked 2026-12-07). Where the API's `banlist_info` and Konami's page disagree, Konami wins. Re-check the live list before events. |
+| Card data | YGOPRODeck card database API (`db.ygoprodeck.com/api/v7/cardinfo.php`), which carries Konami's official TCG English text. Bulk pull 2026-10-26; cards added since were pulled 2026-11-11, 2026-11-15 or 2026-12-07. The seven cards new in v14.0 were also checked line by line against db.yugioh-card.com (Konami) on 2026-12-07, and their text here is Konami's (Starjunk Synchron's API text has one extra comma; Konami's wording is used). If anything is ever in doubt, re-pull by **password** and confirm on db.yugioh-card.com (Konami, canonical). v15.0 (2026-12-13): Nibiru, the Primal Being (27204311) was pulled from the same API and checked word for word against Konami's card database; Konami's wording is used (its Token clause sits inside the same sentence). |
+| Banlist data | Checked against Konami's TCG Forbidden & Limited list effective 2026-10-19 (re-checked 2026-12-07 and 2026-12-13; Konami's list still shows "Status Updated 10/19/2026", Nibiru is not on it). Where the API's `banlist_info` and Konami's page disagree, Konami wins. Re-check the live list before events. |
 
 > **CARDINAL RULE FOR AI SESSIONS:** never reconstruct card text, stats, Types, Attributes, Levels or Link Arrows from training memory. Everything in §6 is verbatim source data. If your memory disagrees with this file, this file wins; if the owner corrects this file, the owner wins.
 
@@ -14,19 +14,38 @@
 
 ## 1. READ FIRST — highest-risk facts for this deck
 
-1. **Junk Converter, Effect Veiler, Nibiru, Crossroad Sonic Chick, Satellite Warrior, Stardust Dragon - Victim Sanctuary and T.G. Hyper Librarian are no longer in this build** (see §17). Do not plan lines around them.
-2. **Starjunk Synchron (TCG 2026-09-04)** is a Level 3 DARK Warrior **Tuner** and a "Synchron" Tuner by name. From the hand it needs a **Level 2 or lower monster in your GY** (Full-Speed Warrior, Assault, Scrap) and Summons both. It mentions "Junk Warrior", so Synchro Fellowship can add it.
-3. **Most Synchron enablers lock you to Synchro Extra Deck Summons** (Wheel, Stardust, Assault, Starjunk, Junk Meister, Junk Speeder, Synchro Emergency until the end of the **next** turn). Super Polymerization's Fusions (Garura, Mudragon, Flame Wingman) need a turn without those locks — play it before the first lock.
-4. **Bystial Dis Pater needs Dragon non-Tuners.** The only Dragons are the two Bystials (Level 6) and the Dragon Synchros (Clear Wing ×2 at 7, Stardust Dragon / Accel at 8). Both of its effects need **banished** cards.
+1. **Starjunk Synchron, Bystial Magnamhut and Ghost Ogre & Snow Rabbit were cut in v15.0**, and Junk Converter, Effect Veiler, Crossroad Sonic Chick, Satellite Warrior, Stardust Dragon - Victim Sanctuary and T.G. Hyper Librarian earlier (see §17). Do not plan lines around them. **Nibiru, the Primal Being ×2** is back (v15.0), and **Synchro Emergency is ×3**.
+2. **Junk Meister is now the one-card Junk Speeder line without Fellowship** (§8 Line B): it Summons itself, adds Junk Synchron, and lowers its own Level to 2 so Junk Synchron (3) + Junk Meister (2) = Junk Speeder.
+3. **Most Synchron enablers lock you to Synchro Extra Deck Summons** (Wheel, Stardust, Assault, Junk Meister, Junk Speeder, Synchro Emergency until the end of the **next** turn). Super Polymerization's Fusions (Garura, Mudragon, Flame Wingman) need a turn without those locks — play it before the first lock.
+4. **Bystial Dis Pater needs Dragon non-Tuners.** The only Main Deck Dragon is Bystial Druiswurm (Level 6) and the Dragon Synchros (Clear Wing ×2 at 7, Stardust Dragon / Accel at 8). Both of its effects need **banished** cards.
 5. **Clear Wing Synchro Dragon, Four Heavenly Dragons (TCG 2026-11-12): its Quick Effect is dead here** — it needs a Level 4 or lower WIND Tuner and none is run. Only its on-Summon destroy is live.
-6. **Bystials Summon as a Quick Effect only while your opponent controls a monster**; going first they are Main Phase only and need a LIGHT/DARK monster in a GY. Both are TCG **Limited**.
+6. **Bystial Druiswurm Summons as a Quick Effect only while your opponent controls a monster**; going first it is Main Phase only and needs a LIGHT/DARK monster in a GY. TCG **Limited**.
 7. **Evenly Matched resolves at the end of the Battle Phase.** From the hand only if you control **no cards** — going second, use it before you put anything on the field, then combo in Main Phase 2.
-8. **Recent prints — re-verify each session:** Clear Wing FHD (2026-11-12), Starjunk Synchron and Favorite HERO Flame Wingman (2026-09-04), Synchro Emergency (2026-09-04), Junk Meister (2026-06-04), Full-Speed Warrior / Scrap Synchron / Scrap Warrior / Synchro Fellowship (2025-11-06).
-9. **Scrap Warrior is a Level 3 Synchro**, and **"Junk Warrior" itself is not run.** "Mentions Junk Warrior" clauses still find Full-Speed Warrior, Scrap Synchron, Synchro Fellowship and Starjunk Synchron. Revolution Synchron's "Power Tool" option is dead.
+8. **Recent prints — re-verify each session:** Clear Wing FHD (2026-11-12), Favorite HERO Flame Wingman (2026-09-04), Synchro Emergency (2026-09-04), Junk Meister (2026-06-04), Full-Speed Warrior / Scrap Synchron / Scrap Warrior / Synchro Fellowship (2025-11-06).
+9. **Scrap Warrior is a Level 3 Synchro**, and **"Junk Warrior" itself is not run.** "Mentions Junk Warrior" clauses still find Full-Speed Warrior, Scrap Synchron and Synchro Fellowship. Revolution Synchron's "Power Tool" option is dead.
+10. **Nibiru Tributes your face-up monsters too.** Use it on their turn (after their 5th Summon), not after you have built your own board.
+11. **Synchro Emergency ×3 is still once per turn** ("You can only activate 1 \"Synchro Emergency\" per turn") and its Synchro-only lock lasts until the end of the **next** turn.
 
 ---
 
 ## 2. Lineage & changes
+
+v15.0 applies the owner's list of 2026-12-13: **Starjunk Synchron, Bystial Magnamhut and Ghost Ogre & Snow Rabbit are cut** for a third **Synchro Emergency** and **two Nibiru, the Primal Being**. The Extra Deck is unchanged.
+
+Hand odds (exact, site method): 15 starters / 8 pieces / 17 interaction / **10 breakers** (Super Polymerization ×3, Forbidden Droplet ×3, Evenly Matched ×2, Nibiru ×2) — 91.9% to open a starter, 3.8% brick, 97.4% to hold interaction in 6 cards (82.5% for 2+), **84.5%** to see a board breaker going second (was 76.4%) and **74.2%** to open a strong going-second hand (was 67.8%).
+
+**Programmatic diff vs the v14.0 list (2026-12-07):**
+
+| Zone | Card | Prior | Now | Change |
+|---|---|---|---|---|
+| Main | Starjunk Synchron | 1 | 0 | CUT → NOT IN THIS BUILD |
+| Main | Bystial Magnamhut | 1 | 0 | CUT → NOT IN THIS BUILD |
+| Main | Ghost Ogre & Snow Rabbit | 1 | 0 | CUT → NOT IN THIS BUILD |
+| Main | Synchro Emergency | 2 | 3 | ↑ |
+| Main | Nibiru, the Primal Being | 0 | 2 | NEW |
+| Extra | — | — | — | no change |
+
+### v14.0 changes (2026-12-07)
 
 v14.0 comes from the 2026-12-07 review, tuned against the collection site's weighted rating model. The Junk Converter / hand-trap build is replaced by a going-second-heavy build: Starjunk Synchron replaces Junk Converter ×3 as the extender, a Bystial pair and Evenly Matched ×2 come in, and Super Polymerization and Forbidden Droplet go to 3 each. Tuning ×3 is kept for consistency (15 one-card starters). In the Extra Deck, Clear Wing FHD, Bystial Dis Pater and Favorite HERO Flame Wingman replace Satellite Warrior, Victim Sanctuary and T.G. Hyper Librarian.
 
@@ -58,26 +77,26 @@ Hand odds (exact, hypergeometric, site method): 15 starters / 8 pieces / 17 inte
 
 ## 3. Deck overview
 
-**Archetype:** Synchron/Stardust Synchro combo with a heavy going-second package. Synchro Fellowship / Full-Speed Warrior lead into Junk Speeder; Starjunk Synchron is the extender that revives the Level 2.
+**Archetype:** Synchron/Stardust Synchro combo with a heavy going-second package. Synchro Fellowship / Full-Speed Warrior lead into Junk Speeder; Junk Meister is the no-Fellowship route.
 
 **Engines:**
-- **Synchron Tuners:** Junk Synchron (Normal Summon → revive a Level 2 or lower monster, effects negated), Starjunk Synchron (hand: Summons itself + a Level 2 or lower from the GY), Stardust Synchron (hand/GY Tribute-Summon; searches a Stardust-mentioning Spell/Trap), Wheel Synchron (extra Normal Summon; GY Level reducer), Assault Synchron (hand Summon; revives a Tributed/banished Dragon Synchro), Revolution Synchron (hand material for Level 7/8 Dragon Synchros), Scrap Synchron (substitutes for any Synchron Tuner; hand material).
-- **Searchers:** Full-Speed Warrior ×3 (Junk Synchron or Synchro Fellowship), Synchro Fellowship ×3, Tuning ×3, Junk Meister, Reinforcement of the Army (Junk Synchron, Starjunk, Full-Speed Warrior, Junk Meister).
-- **Bystial package:** Magnamhut + Druiswurm — Quick-Effect Level 6 Dragons that banish LIGHT/DARK monsters from either GY, and the Dragon non-Tuners for Bystial Dis Pater.
-- **Interaction:** Ash ×3, Infinite Impermanence ×3, Ghost Ogre, Super Polymerization ×3, Forbidden Droplet ×3, Evenly Matched ×2, Bystials ×2.
+- **Synchron Tuners:** Junk Synchron (Normal Summon → revive a Level 2 or lower monster, effects negated), Stardust Synchron (hand/GY Tribute-Summon; searches a Stardust-mentioning Spell/Trap), Wheel Synchron (extra Normal Summon; GY Level reducer), Assault Synchron (hand Summon; revives a Tributed/banished Dragon Synchro), Revolution Synchron (hand material for Level 7/8 Dragon Synchros), Scrap Synchron (substitutes for any Synchron Tuner; hand material).
+- **Searchers:** Full-Speed Warrior ×3 (Junk Synchron or Synchro Fellowship), Synchro Fellowship ×3, Tuning ×3, Junk Meister, Reinforcement of the Army (Junk Synchron, Full-Speed Warrior, Junk Meister).
+- **Bystial package:** Druiswurm — a Quick-Effect Level 6 Dragon that banishes a LIGHT/DARK monster from either GY, and the Main Deck Dragon non-Tuner for Bystial Dis Pater.
+- **Interaction:** Ash ×3, Infinite Impermanence ×3, Nibiru ×2, Super Polymerization ×3, Forbidden Droplet ×3, Evenly Matched ×2, Bystial Druiswurm.
 - **Payoffs:** Junk Speeder (Summons all differently-Levelled Synchron Tuners from Deck), Accel Synchro Stardust Dragon, Stardust Dragon, Clear Wing, Clear Wing FHD, Draco Berserker, Stardust Charge Warrior, Scrap Warrior, Chengying, Chaos Angel, Bystial Dis Pater, Psychic End Punisher.
 
 ---
 
 ## 4. Decklist & count verification
 
-**Main Deck: 40** = 20 Monsters + 13 Spells + 7 Traps ✅  
+**Main Deck: 40** = 19 Monsters + 13 Spells + 8 Traps ✅  
 **Extra Deck: 15** = 12 Synchro + 3 Fusion ✅  
-_Counts computed programmatically from the v14.0 list. 14 Tuners in the Main Deck._
+_Counts computed programmatically from the owner's v15.0 .ydk (2026-12-13). 12 Tuners in the Main Deck._
 
 ### Main Deck (40)
 
-**Monsters (20)**
+**Monsters (19)**
 
 | Qty | Card | Card type | Attr / Type | Lv | ATK / DEF |
 |---|---|---|---|---|---|
@@ -90,10 +109,8 @@ _Counts computed programmatically from the v14.0 list. 14 Tuners in the Main Dec
 | 3 | Full-Speed Warrior | Effect | WIND / Warrior | 2 | 900 / 400 |
 | 3 | Ash Blossom & Joyous Spring | Tuner | FIRE / Zombie | 3 | 0 / 1800 |
 | 1 | Junk Meister | Effect | EARTH / Warrior | 4 | 100 / 2300 |
-| 1 | Ghost Ogre & Snow Rabbit | Tuner | LIGHT / Psychic | 3 | 0 / 1800 |
-| 1 | Starjunk Synchron | Tuner | DARK / Warrior | 3 | 1300 / 500 |
-| 1 | Bystial Magnamhut | Effect | DARK / Dragon | 6 | 2500 / 2000 |
 | 1 | Bystial Druiswurm | Effect | DARK / Dragon | 6 | 2500 / 2000 |
+| 2 | Nibiru, the Primal Being | Effect | LIGHT / Rock | 11 | 3000 / 600 |
 
 **Spells (13)**
 
@@ -105,11 +122,11 @@ _Counts computed programmatically from the v14.0 list. 14 Tuners in the Main Dec
 | 1 | Reinforcement of the Army | **Normal Spell** |
 | 3 | Forbidden Droplet | **Quick-Play Spell** |
 
-**Traps (7)**
+**Traps (8)**
 
 | Qty | Card | Type |
 |---|---|---|
-| 2 | Synchro Emergency | **Normal Trap** |
+| 3 | Synchro Emergency | **Normal Trap** |
 | 3 | Infinite Impermanence | **Normal Trap** |
 | 2 | Evenly Matched | **Normal Trap** |
 
@@ -137,14 +154,14 @@ _Counts computed programmatically from the v14.0 list. 14 Tuners in the Main Dec
 
 ## 5. Engine map
 
-**Synchron Tuners** — Junk Synchron ×3, Stardust Synchron ×2, Starjunk Synchron ×1, Wheel Synchron ×1, Assault Synchron ×1, Revolution Synchron ×1, Scrap Synchron ×1
+**Synchron Tuners** — Junk Synchron ×3, Stardust Synchron ×2, Wheel Synchron ×1, Assault Synchron ×1, Revolution Synchron ×1, Scrap Synchron ×1
 : Level 1–5 Tuners with self-Summon and recursion.
 
-**Searchers & extenders** — Full-Speed Warrior ×3, Junk Meister ×1, Synchro Fellowship ×3, Tuning ×3, Synchro Emergency ×2, Reinforcement of the Army ×1
+**Searchers & extenders** — Full-Speed Warrior ×3, Junk Meister ×1, Synchro Fellowship ×3, Tuning ×3, Synchro Emergency ×3, Reinforcement of the Army ×1
 : Search Tuners and Junk/Stardust support.
 
-**Bystial package** — Bystial Magnamhut ×1, Bystial Druiswurm ×1, Bystial Dis Pater ×1 (Extra)
-: Quick-Effect bodies on the opponent's turn; Level 6 Dragons for Level 10 Synchros.
+**Bystial package** — Bystial Druiswurm ×1, Bystial Dis Pater ×1 (Extra)
+: A Quick-Effect body on the opponent's turn; a Level 6 Dragon for Level 10 Synchros.
 
 **Synchro Extra Deck** — Scrap Warrior ×1, Junk Speeder ×1, Stardust Charge Warrior ×1, Clear Wing Synchro Dragon ×1, Clear Wing Synchro Dragon, Four Heavenly Dragons ×1, Stardust Dragon ×1, Accel Synchro Stardust Dragon ×1, Draco Berserker of the Tenyi ×1, Swordsoul Supreme Sovereign - Chengying ×1, Chaos Angel ×1, Bystial Dis Pater ×1, Psychic End Punisher ×1
 : Synchron/Stardust payoffs and generic toppers.
@@ -152,7 +169,7 @@ _Counts computed programmatically from the v14.0 list. 14 Tuners in the Main Dec
 **Super Polymerization package** — Super Polymerization ×3, Garura, Wings of Resonant Life ×1, Mudragon of the Swamp ×1, Favorite HERO Flame Wingman ×1
 : Removal on lock-free turns.
 
-**Generic Main Deck staples** — Ash Blossom & Joyous Spring ×3, Infinite Impermanence ×3, Ghost Ogre & Snow Rabbit ×1, Forbidden Droplet ×3, Evenly Matched ×2
+**Generic Main Deck staples** — Ash Blossom & Joyous Spring ×3, Infinite Impermanence ×3, Nibiru, the Primal Being ×2, Forbidden Droplet ×3, Evenly Matched ×2
 
 ---
 
@@ -171,20 +188,6 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 **Notes:**
 - Only on **Normal** Summon: revive a Level 2 or lower monster (Full-Speed Warrior, Assault Synchron, Scrap Synchron) in Defense Position with effects negated.
 
-#### Starjunk Synchron — ×1
-
-- Password **13021682** · Tuner · DARK · Warrior · Level 3 · ATK 1300 / DEF 500 · TCG release 2026-09-04 · TCG F&L: **Unlimited**
-- ⚠ recent print (TCG 2026-09-04) — high fabrication risk, re-verify each session
-
-> For a Synchro Summon, you can substitute this card for any 1 "Synchron" Tuner. You can only use each of the following effects of "Starjunk Synchron" once per turn. If this card is in your hand: You can target 1 Level 2 or lower monster in your GY; Special Summon this card, and if you do, Special Summon that monster but negate its effects, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. You can banish this card from your GY; this turn, no "Junk Warrior" you control can be destroyed by your opponent's card effects.
-
-**Notes:**
-- DARK Warrior Tuner, Level 3. Its name contains "Synchron", so it is a "Synchron" Tuner in its own right (Junk Speeder material, a Tuning / Junk Speeder target), and it can also stand in for any 1 "Synchron" Tuner a Synchro Monster names.
-- Hand: target a Level 2 or lower monster in your GY (Full-Speed Warrior, Assault Synchron, Scrap Synchron) → Special Summon itself **and** that monster (effects negated). Synchro-only lock for the rest of the turn. Starjunk (3) + a revived Level 2 = Junk Speeder.
-- Its text mentions "Junk Warrior", so **Synchro Fellowship can add it** as its second card. Reinforcement of the Army can also add it (Level 3 Warrior).
-- GY effect protects "Junk Warrior" only — "Junk Warrior" itself is not run, so this half is dead text here.
-- Whether Junk Meister ("add 1 'Junk' card") can add it depends on archetype membership, not on the English name alone **(ruling — verify)**.
-
 #### Stardust Synchron — ×2
 
 - Password **37799519** · Tuner · LIGHT · Machine · Level 4 · ATK 1500 / DEF 1000 · TCG release 2021-08-12 · TCG F&L: **Unlimited**
@@ -193,7 +196,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 
 **Notes:**
 - LIGHT Machine Tuner Level 4. Tribute 1 monster → Summon itself from hand or GY (banished when it leaves; Synchro-only lock). On Summon: add a Spell/Trap that mentions "Stardust Dragon" — **Synchro Fellowship** is the only one here.
-- Summoned by its own effect, it is banished when it leaves the field: a LIGHT banished monster for Bystial Dis Pater to revive. Level 4 Tuner + a Bystial (6) = Level 10.
+- Summoned by its own effect, it is banished when it leaves the field: a LIGHT banished monster for Bystial Dis Pater to revive. Level 4 Tuner + Bystial Druiswurm (6) = Level 10.
 
 #### Wheel Synchron — ×1
 
@@ -253,7 +256,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 > You can reveal 1 "Warrior" or "Stardust" Synchro Monster in your Extra Deck; Special Summon this card from your hand, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. If this card is Normal or Special Summoned: You can add 1 "Junk" card from your Deck to your hand, except "Junk Meister". You can target 1 "Junk" monster you control; reduce its Level by up to 2. You can only use each effect of "Junk Meister" once per turn.
 
 **Notes:**
-- Reveal a "Warrior" or "Stardust" Synchro in the Extra Deck → Summon itself (Synchro-only lock). On Summon add a "Junk" card except itself — Junk Synchron (Starjunk Synchron only if it counts as a "Junk" card — **ruling, verify**). Reduce a "Junk" monster's Level by up to 2 (itself or Junk Synchron).
+- Reveal a "Warrior" or "Stardust" Synchro in the Extra Deck → Summon itself (Synchro-only lock). On Summon add a "Junk" card except itself — Junk Synchron. Reduce a "Junk" monster's Level by up to 2 (itself or Junk Synchron).
 
 #### Synchro Fellowship — ×3
 
@@ -263,7 +266,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 > Add 2 monsters from your Deck to your hand (1 "Junk Synchron" and 1 monster that mentions "Junk Warrior" or "Stardust Dragon"), then discard 1 card. You can banish this card from your GY, then target 1 Synchro Monster you control; reduce its Level by 1, then you can Normal Summon 1 "Synchron" monster during your Main Phase this turn, in addition to your Normal Summon/Set (you can only gain this effect once per turn). You can only activate 1 "Synchro Fellowship" per turn.
 
 **Notes:**
-- Adds Junk Synchron **and** a monster that mentions "Junk Warrior" or "Stardust Dragon" (Full-Speed Warrior, Scrap Synchron, Stardust Synchron, Starjunk Synchron), then discard 1. GY: −1 Level to a Synchro + extra "Synchron" Normal Summon.
+- Adds Junk Synchron **and** a monster that mentions "Junk Warrior" or "Stardust Dragon" (Full-Speed Warrior, Scrap Synchron, Stardust Synchron), then discard 1. GY: −1 Level to a Synchro + extra "Synchron" Normal Summon.
 
 #### Tuning — ×3
 
@@ -272,9 +275,9 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 > Add 1 "Synchron" Tuner from your Deck to your hand, then send the top card of your Deck to the GY.
 
 **Notes:**
-- Adds a "Synchron" Tuner (Starjunk Synchron included), then mills the top card. A milled LIGHT/DARK monster is a Bystial target.
+- Adds a "Synchron" Tuner, then mills the top card. A milled LIGHT/DARK monster is a Druiswurm target.
 
-#### Synchro Emergency — ×2
+#### Synchro Emergency — ×3
 
 - Password **49415281** · **Normal Trap** · TCG release 2026-09-04 · TCG F&L: **Unlimited**
 - ⚠ recent print (TCG 2026-09-04) — high fabrication risk, re-verify each session
@@ -283,6 +286,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 
 **Notes:**
 - Normal Trap; hand activation if only the opponent controls a monster. Summon a monster from hand (negated), then a "Synchron" from Deck if the opponent has an Extra-Deck-Summoned monster. Synchro-only lock **until the end of the next turn**.
+- Now ×3 (v15.0); still only 1 activation per turn.
 - GY: banish → Synchro Summon immediately. Trap GY effects are generally Spell Speed 2, usable on the opponent's turn **(ruling — verify)**.
 
 #### Reinforcement of the Army — ×1
@@ -295,22 +299,10 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 - Adds a Level 4 or lower **Warrior** from Deck. TCG: **Limited**.
 
 **Notes:**
-- Here: Junk Synchron, Starjunk Synchron, Full-Speed Warrior or Junk Meister.
+- Here: Junk Synchron, Full-Speed Warrior or Junk Meister.
 
 
 ### 6.3 Bystial package
-
-#### Bystial Magnamhut — ×1
-
-- Password **33854624** · Effect · DARK · Dragon · Level 6 · ATK 2500 / DEF 2000 · TCG release 2022-10-20 · TCG F&L: **Limited**
-
-> You can target 1 LIGHT or DARK monster in either GY; banish it, and if you do, Special Summon this card from your hand. This is a Quick Effect if your opponent controls a monster. If this card is Special Summoned: You can activate this effect; during the End Phase of this turn, add 1 Dragon monster from your Deck or GY to your hand, except "Bystial Magnamhut". You can only use each effect of "Bystial Magnamhut" once per turn.
-
-**Notes:**
-- Target a LIGHT or DARK monster in **either** GY, banish it → Special Summon itself. A Quick Effect only while your opponent controls a monster; otherwise your Main Phase only.
-- Own-GY targets here: Junk Synchron, Starjunk, Assault (DARK); Stardust Synchron, Wheel, Ghost Ogre (LIGHT). Banishing your own LIGHT/DARK monster feeds Bystial Dis Pater and Chengying.
-- End Phase search: the only other Dragon in the Main Deck is **Bystial Druiswurm**.
-- Level 6 DARK Dragon non-Tuner: Stardust Synchron (4) + Bystial = Level 10 (Chaos Angel, Bystial Dis Pater, Chengying). TCG **Limited**.
 
 #### Bystial Druiswurm — ×1
 
@@ -319,7 +311,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 > You can target 1 LIGHT or DARK monster in either GY; banish it, and if you do, Special Summon this card from your hand. This is a Quick Effect if your opponent controls a monster. If this card is sent from the field to the GY: You can target 1 Special Summoned monster your opponent controls; send it to the GY. You can only use each effect of "Bystial Druiswurm" once per turn.
 
 **Notes:**
-- Same Summon clause as Magnamhut (Quick Effect only while your opponent controls a monster).
+- Target a LIGHT or DARK monster in **either** GY, banish it → Special Summon itself. A Quick Effect only while your opponent controls a monster; otherwise your Main Phase only. Own-GY targets: Junk Synchron, Assault (DARK); Stardust Synchron, Wheel (LIGHT). Level 6 DARK Dragon non-Tuner: Stardust Synchron (4) + Druiswurm = Level 10.
 - Sent from the field to the GY (including as Synchro Material): send 1 of their **Special Summoned** monsters to the GY — a non-destruction, non-banish removal that triggers when you use it for Chaos Angel or Dis Pater.
 - TCG **Limited**.
 
@@ -331,9 +323,9 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 > You can target 1 banished LIGHT or DARK monster; Special Summon it to your field. When your opponent activates a monster effect (Quick Effect): You can target 1 banished card; shuffle it into the Deck, then if you shuffled it into your Deck, destroy that monster, or if you shuffled it into your opponent's Deck, negate that activated effect. You can only use each effect of "Bystial Dis Pater" once per turn.
 
 **Notes:**
-- **Non-Tuners must be Dragons.** Legal Level 10 builds here: Assault (2) + Stardust Dragon or Accel (8); Junk / Starjunk / Revolution (3) + Clear Wing or Clear Wing FHD (7); Stardust Synchron (4) + a Bystial (6).
+- **Non-Tuners must be Dragons.** Legal Level 10 builds here: Assault (2) + Stardust Dragon or Accel (8); Junk / Revolution (3) + Clear Wing or Clear Wing FHD (7); Stardust Synchron (4) + Bystial Druiswurm (6).
 - Both effects need **banished** cards. Revival: a banished LIGHT or DARK monster (yours or theirs). Negate/destroy: shuffle any banished card — into your Deck destroys the monster, into theirs negates the effect.
-- Banished sources in this build: Bystial costs, Stardust Synchron leaving the field after its own Summon, Synchro Fellowship / Synchro Emergency / Wheel Synchron GY costs, Chengying, Psychic End Punisher, Chaos Angel.
+- Banished sources in this build: Druiswurm's cost, Stardust Synchron leaving the field after its own Summon, Synchro Fellowship / Synchro Emergency / Wheel Synchron GY costs, Chengying, Psychic End Punisher, Chaos Angel.
 
 
 ### 6.4 Synchro Extra Deck
@@ -432,7 +424,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 > ● DARK: Monsters you control cannot be destroyed by battle.
 
 **Notes:**
-- Here: Stardust Synchron (4, LIGHT) + a Bystial (6, DARK) gives **both** protections; the banish on Summon also triggers Chengying.
+- Here: Stardust Synchron (4, LIGHT) + Bystial Druiswurm (6, DARK) gives **both** protections; the banish on Summon also triggers Chengying.
 
 **Standing notes (all decks):**
 - DARK / **Fiend** / Synchro Level 10 / 3500 / 2800. 1 Tuner + 1+ non-Tuner LIGHT or DARK monsters; you may treat 1 LIGHT or DARK monster you control as a Tuner for its Synchro Summon. On Special Summon banish 1 card on the field. Gains protections from the original Attributes of its materials (LIGHT: your Synchros unaffected by opponent's activated monster effects; DARK: your monsters can't be destroyed by battle).
@@ -493,7 +485,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 
 **Notes:**
 - Materials: **same Type, different Attributes**. A Super Polymerization target off two of their monsters, or one of theirs + one of yours.
-- In-deck pairs (Warriors): Junk Synchron or Starjunk (DARK) + Full-Speed Warrior (WIND) or Junk Meister (EARTH).
+- In-deck pairs (Warriors): Junk Synchron (DARK) + Full-Speed Warrior (WIND) or Junk Meister (EARTH).
 - Its Quick Effect Fusion Summons from your hand or field only after a monster was destroyed by battle that turn. Fusion Summons need a turn without the Synchro-only locks.
 
 
@@ -523,14 +515,18 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 - Negates a face-up opponent monster's effects until end of turn. Hand activation only if you control **no cards**.
 - Column lock applies only if it was **Set before activation AND is still on the field when it resolves** — hand activation never gives the lock, and the lock also negates **your own** Spell/Trap effects in that column. No ATK/DEF clause, no banish clause (both are common fabrications).
 
-#### Ghost Ogre & Snow Rabbit — ×1
+#### Nibiru, the Primal Being — ×2
 
-- Password **59438930** · Tuner · LIGHT · Psychic · Level 3 · ATK 0 / DEF 1800 · TCG release 2015-05-14 · TCG F&L: **Unlimited**
+- Password **27204311** · Effect · LIGHT · Rock · Level 11 · ATK 3000 / DEF 600 · TCG release 2019-08-29 · TCG F&L: **Unlimited** · text checked against Konami's card database 2026-12-13
 
-> When a monster on the field activates its effect, or when a Spell/Trap that is already face-up on the field activates its effect (Quick Effect): You can send this card from your hand or field to the GY; destroy that card on the field. You can only use this effect of "Ghost Ogre & Snow Rabbit" once per turn.
+> During the Main Phase, if your opponent Normal or Special Summoned 5 or more monsters this turn (Quick Effect): You can Tribute as many face-up monsters on the field as possible, and if you do, Special Summon this card from your hand, then Special Summon 1 "Primal Being Token" (Rock/LIGHT/Level 11/ATK ?/DEF ?) to your opponent's field (this Token's ATK/DEF become the combined original ATK/DEF of the Tributed monsters). You can only use this effect of "Nibiru, the Primal Being" once per turn.
 
 **Standing notes (all decks):**
-- Destroys (does not negate) a monster activating its effect on the field, or an already face-up Spell/Trap activating its effect. Usable from hand or field. Once per turn.
+- Needs the opponent to have Normal/Special Summoned 5+ monsters this turn, during the Main Phase. Tributes **as many face-up monsters on the field as possible — yours included**, then gives the opponent a Primal Being Token. LIGHT / Rock / Level 11 / 3000 / 600.
+
+**Notes (this deck):**
+- Back in v15.0 (2 copies; cut in v14.0). Going first it is your answer to a long combo; going second, use it before you commit your own Synchros.
+- Counted as a board breaker by the site's hand test.
 
 #### Forbidden Droplet — ×3
 
@@ -540,7 +536,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 
 **Notes:**
 - Going-second negation that the Synchro-only locks do not affect. Pay its cost with spare Tuners or Synchro Emergency; cards sent for Droplet are **sent**, not discarded.
-- A LIGHT/DARK monster sent as the cost is a Bystial target afterwards.
+- A LIGHT/DARK monster sent as the cost is a Druiswurm target afterwards.
 
 **Standing notes (all decks):**
 - Quick-Play. Send any number of other cards from hand/field as cost; that many opponent Effect Monsters have ATK halved and effects negated this turn. The opponent can't respond with cards of the same original type(s) as the cards you sent.
@@ -563,13 +559,14 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 _Derived from the verbatim text in §6. Items marked **(ruling — verify)** depend on judge rulings rather than text alone._
 
 - **Synchro-only locks** are near-universal in the engine; Super Polymerization belongs at the start of a turn (before the first lock) or on the opponent's turn after a lock-free turn. Forbidden Droplet and Evenly Matched are unaffected by the locks.
-- **Junk Speeder chain:** any Synchron Tuner + non-Tuner = 5 → Junk Speeder → up to 5 Tuners from Deck (different Levels; Level 3 is one of Junk / Starjunk / Revolution) → many Synchros. The number Summoned is capped by your free Main Monster Zones.
-- **Starjunk Synchron:** discard or revive a Level 2 (Full-Speed Warrior is the usual one) → Starjunk Summons itself and that monster → Starjunk (3) + the Level 2 = Junk Speeder.
+- **Junk Speeder chain:** any Synchron Tuner + non-Tuner = 5 → Junk Speeder → up to 5 Tuners from Deck (different Levels; Level 3 is Junk or Revolution) → many Synchros. The number Summoned is capped by your free Main Monster Zones.
+- **Junk Meister:** reveal a "Warrior" or "Stardust" Synchro → Summon itself → add Junk Synchron → Normal Summon Junk Synchron → lower Junk Meister's Level by 2 → Junk Synchron (3) + Junk Meister (2) = Junk Speeder.
 - **Assault Synchron** revives Stardust Dragon / Accel after they Tribute themselves.
 - **Accel's Quick Effect** Tributes it for Stardust Dragon and then Synchro Summons immediately; both are unaffected by the opponent's activated effects that turn. Level 10 off Stardust Dragon: Assault (2) + Stardust Dragon (8) → Bystial Dis Pater or Chengying.
-- **Level 10 with a Bystial:** Stardust Synchron (4) + Bystial (6) → Chaos Angel (LIGHT + DARK materials: both protections), Bystial Dis Pater or Chengying.
-- **Banish synergy:** Bystial costs, PEP, Chaos Angel and Stardust Synchron's self-banish all trigger Chengying ("if a card(s) is banished") and stock targets for Dis Pater.
-- **Super Polymerization in-deck pairs:** Garura — Stardust Synchron + Wheel Synchron (LIGHT Machine), or Magnamhut + Druiswurm (DARK Dragon); Mudragon — Junk Meister (EARTH Warrior) + Scrap Synchron (EARTH Machine), or Junk Synchron (DARK Warrior) + Assault (DARK Machine); Flame Wingman — Junk Synchron / Starjunk (DARK Warrior) + Full-Speed Warrior (WIND Warrior).
+- **Level 10 with Druiswurm:** Stardust Synchron (4) + Druiswurm (6) → Chaos Angel (LIGHT + DARK materials: both protections), Bystial Dis Pater or Chengying.
+- **Banish synergy:** Druiswurm's cost, PEP, Chaos Angel and Stardust Synchron's self-banish all trigger Chengying ("if a card(s) is banished") and stock targets for Dis Pater.
+- **Super Polymerization in-deck pairs:** Garura — Stardust Synchron + Wheel Synchron (LIGHT Machine); Mudragon — Junk Meister (EARTH Warrior) + Scrap Synchron (EARTH Machine), or Junk Synchron (DARK Warrior) + Assault (DARK Machine); Flame Wingman — Junk Synchron (DARK Warrior) + Full-Speed Warrior (WIND Warrior).
+- **Nibiru Tributes your own monsters too**, so it belongs on their turn after their 5th Summon.
 - **Psychic End Punisher's banish is not a Quick Effect** — it is used in your Main Phase only.
 - **Accel's "Synchro Summon 1 Synchro Monster" after Stardust Dragon** — whether you may decline it when a legal Synchro exists **(ruling — verify)**.
 
@@ -577,12 +574,12 @@ _Derived from the verbatim text in §6. Items marked **(ruling — verify)** dep
 
 ## 8. Game plans & sample lines
 
-_Updated 2026-12-07 for v14.0. Every line below was checked step by step against the verbatim card text in §6 and the decklist in §4. Each step names the card it uses. Lines are not playtested; practise them before relying on them._
+_Updated 2026-12-13 for v15.0 (Line B rebuilt around Junk Meister after Starjunk Synchron was cut). Every line below was checked step by step against the verbatim card text in §6 and the decklist in §4. Each step names the card it uses. Lines are not playtested; practise them before relying on them._
 
 ### Game plan
 
 - **Going first:** Get to Junk Speeder, then make **Clear Wing Synchro Dragon** and **Accel Synchro Stardust Dragon**. On their turn Clear Wing negates a Level 5+ monster; Accel then turns into Stardust Dragon plus **Draco Berserker**, both unaffected by their activated effects that turn.
-- **Going second:** Break the board first with **Forbidden Droplet ×3, Super Polymerization ×3 or Evenly Matched ×2**, then make **Clear Wing FHD** (destroys a monster on Summon) and turn Accel into **Psychic End Punisher + Chengying** for two more banishes.
+- **Going second:** Break the board first with **Forbidden Droplet ×3, Super Polymerization ×3, Evenly Matched ×2 or Nibiru ×2**, then make **Clear Wing FHD** (destroys a monster on Summon) and turn Accel into **Psychic End Punisher + Chengying** for two more banishes.
 - **Win condition:** Psychic End Punisher (gains the LP difference at the start of the Battle Phase) and Chengying (+100 ATK per banished card) attack into a cleared field.
 
 **Best opening cards:**
@@ -592,16 +589,16 @@ _Updated 2026-12-07 for v14.0. Every line below was checked step by step against
 | Synchro Fellowship | 3 | The one-card combo. Adds Junk Synchron and Full-Speed Warrior, and the discard puts Full-Speed Warrior where Junk Synchron needs it. |
 | Full-Speed Warrior | 3 | Normal Summon it to add Synchro Fellowship (it mentions "Junk Warrior") or Junk Synchron. |
 | Junk Synchron | 3 | Normal Summon it to revive a Level 2 or lower monster from the GY. 3 + 2 = Junk Speeder. |
-| Tuning | 3 | Adds Junk Synchron, Starjunk or any Synchron Tuner. |
-| Starjunk Synchron | 1 | With any Level 2 or lower monster in the GY, it is Junk Speeder by itself, without using your Normal Summon. |
-| Reinforcement of the Army | 1 | Adds Junk Synchron, Starjunk or Full-Speed Warrior. |
+| Tuning | 3 | Adds Junk Synchron or any Synchron Tuner. |
+| Junk Meister | 1 | Summons itself, adds Junk Synchron and lowers its own Level to 2: Junk Speeder with no Fellowship (Line B). |
+| Reinforcement of the Army | 1 | Adds Junk Synchron, Full-Speed Warrior or Junk Meister. |
 
 **What stops it:**
 
-- **Junk Synchron and Starjunk need a Level 2 or lower monster already in your GY.** Fellowship's discard is the main way to get one there. A bare Junk Synchron does nothing.
+- **Junk Synchron needs a Level 2 or lower monster already in your GY** (unless Junk Meister supplies the Level 2 on the field). Fellowship's discard is the main way to get one there. A bare Junk Synchron does nothing.
 - **Ash Blossom on Junk Speeder** stops all five Tuners. If you hold Stardust Synchron or Assault Synchron, keep one back so you can still make a Level 7 or 8.
 - **Ash Blossom on Synchro Fellowship or Full-Speed Warrior's search** cuts the line before Junk Speeder.
-- **Synchro-only locks.** Junk Speeder, Starjunk, Stardust Synchron, Wheel, Assault and Junk Meister lock your Extra Deck to Synchros for the turn, so Super Polymerization belongs before them or on their turn.
+- **Synchro-only locks.** Junk Speeder, Stardust Synchron, Wheel, Assault and Junk Meister lock your Extra Deck to Synchros for the turn, so Super Polymerization belongs before them or on their turn.
 
 ### Line A — Fellowship into Junk Speeder (going first)
 
@@ -629,30 +626,30 @@ _Updated 2026-12-07 for v14.0. Every line below was checked step by step against
 - With Assault in the GY, if Stardust Dragon is later Tributed, banish Assault to bring it back.
 - You can only activate 1 Synchro Fellowship per turn.
 
-### Line B — Full-Speed Warrior + Starjunk Synchron
+### Line B — Junk Meister into Junk Speeder
 
-**What this combo is about:** The no-Fellowship opener. Full-Speed Warrior searches Fellowship, and Fellowship's discard gives Starjunk the Level 2 it needs, so Starjunk makes Junk Speeder without a second Normal Summon.
+**What this combo is about:** The no-Fellowship opener. Junk Meister Summons itself from the hand and adds Junk Synchron. Junk Meister lowers its own Level to 2, so Junk Synchron (3) + Junk Meister (2) is Junk Speeder, and the rest plays like Line A.
 
-**Starting hand:** Full-Speed Warrior, Starjunk Synchron · **Normal Summon:** Full-Speed Warrior
+**Starting hand:** Junk Meister · **Normal Summon:** Junk Synchron
 
-1. **Normal Summon Full-Speed Warrior.** Its effect: **add Synchro Fellowship**.
-2. Activate Synchro Fellowship: **add Junk Synchron and Full-Speed Warrior**, then discard that Full-Speed Warrior.
-3. Starjunk Synchron's effect (hand): target Full-Speed Warrior in your GY; **Special Summon Starjunk and Full-Speed Warrior** (effects negated). Synchro-only lock.
-4. **Synchro Summon Junk Speeder** (Level 5) to the Extra Monster Zone using Starjunk (3, a "Synchron" Tuner) + the revived Full-Speed Warrior (2).
-5. Junk Speeder's effect: **Special Summon 4 Tuners from your Deck** (the first Full-Speed Warrior holds a zone): Assault (2), Junk (3), Stardust (4) and Wheel Synchron (5).
-6. Stardust Synchron was Summoned: **add your second Synchro Fellowship** for next turn.
-7. **Synchro Summon Clear Wing Synchro Dragon** (Level 7) using Assault (2) + Junk Speeder (5).
-8. **Synchro Summon Accel Synchro Stardust Dragon** (Level 8) using Junk Synchron (3) + Wheel (5, as a non-Tuner). It revives Assault.
-9. **Synchro Summon Stardust Charge Warrior** (Level 6) using Stardust Synchron (4) + Full-Speed Warrior (2). Draw 1.
-10. Their Main Phase: Tribute Accel for **Stardust Dragon**, then immediately **Draco Berserker** (Level 8) using Assault (2) + Stardust Charge Warrior (6).
+1. Reveal **Stardust Charge Warrior** in your Extra Deck: **Special Summon Junk Meister** from your hand. Synchro-only lock.
+2. Junk Meister was Special Summoned: **add Junk Synchron** from your Deck.
+3. **Normal Summon Junk Synchron.** (No Level 2 is in your GY yet, so its revive does nothing.)
+4. Junk Meister's effect: **reduce its own Level by 2** (4 → 2).
+5. **Synchro Summon Junk Speeder** (Level 5) to the Extra Monster Zone using Junk Synchron (3) + Junk Meister (2).
+6. Junk Speeder's effect: **Special Summon 5 Tuners from your Deck**: Scrap (1), Assault (2), Junk (3), Stardust (4) and Wheel Synchron (5).
+7. Stardust Synchron was Summoned: **add Synchro Fellowship** for next turn.
+8. **Synchro Summon Clear Wing Synchro Dragon** (Level 7) using Assault (2) + Junk Speeder (5).
+9. **Synchro Summon Accel Synchro Stardust Dragon** (Level 8) using Junk Synchron (3) + Wheel (5, as a non-Tuner). It revives Assault.
+10. Their Main Phase: Tribute Accel for **Stardust Dragon**, then immediately **Draco Berserker** (Level 8) using Scrap (1) + Clear Wing (7) — or keep Clear Wing and use Assault (2) + Stardust Dragon (8) for Chengying.
 
-**End board:** Clear Wing + Accel + Stardust Charge Warrior + Assault, with Junk Synchron and a fresh draw in hand. On their turn this becomes Clear Wing + Stardust Dragon + Draco Berserker.
+**End board:** Clear Wing + Accel with Scrap, Stardust Synchron and Assault beside them, and Synchro Fellowship in hand — the same board as Line A.
 
 **Key rules:**
 
-- Full-Speed Warrior's search is once per turn; the copy Starjunk revives has its effects negated anyway.
-- Junk Speeder only fills free Main Monster Zones — with Full-Speed Warrior on the field you get 4 Tuners, not 5.
-- Reinforcement of the Army or Tuning can find Starjunk, so either one + Full-Speed Warrior plays this line.
+- Junk Meister's Level-reduce targets a "Junk" monster you control; Junk Meister itself qualifies. Each Junk Meister effect is once per turn.
+- Junk Synchron is the 1st of your 3 copies, so Junk Speeder can still find a Level 3 (Junk or Revolution).
+- Reinforcement of the Army can add Junk Meister, so Reinforcement + nothing else also plays this line.
 
 ### Line C — Going second: break, then PEP + Chengying
 
@@ -676,7 +673,8 @@ _Updated 2026-12-07 for v14.0. Every line below was checked step by step against
 
 - **Super Polymerization** goes before step 2 (before Junk Speeder's lock): fuse two of their monsters, or one of theirs with one of yours (§7 pairs).
 - **Evenly Matched from the hand** needs an empty field: go to the Battle Phase before playing anything, activate it at the end of the Battle Phase, then run this line in Main Phase 2.
-- **With a Bystial in hand:** it Summons itself as a Quick Effect while they control a monster (banish a LIGHT/DARK from either GY). Stardust Synchron (4) + Bystial (6) can then be Chaos Angel (banish 1 card on Summon) instead of PEP in step 5.
+- **Nibiru** is for their turn: used on your own turn it would Tribute your board too, so it is not part of this line.
+- **With Druiswurm in hand:** it Summons itself as a Quick Effect while they control a monster (banish a LIGHT/DARK from either GY). Stardust Synchron (4) + Druiswurm (6) can then be Chaos Angel (banish 1 card on Summon) instead of PEP in step 5.
 - PEP is unaffected by their activated effects only while your LP are less than or equal to theirs.
 
 ---
@@ -693,26 +691,26 @@ Every clause in this list that limits Summons, activations or draws. Sequence pl
 | Synchro Emergency | Until the end of the next turn after this card resolves, you cannot Special Summon from the Extra Deck, except Synchro Monsters. |
 | Junk Meister | You can reveal 1 "Warrior" or "Stardust" Synchro Monster in your Extra Deck; Special Summon this card from your hand, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. |
 | Forbidden Droplet | In response to this card's activation, your opponent cannot activate cards, or the effects of cards, with the same original type (Monster/Spell/Trap) as the cards sent to the GY to activate this card. |
-| Starjunk Synchron | If this card is in your hand: You can target 1 Level 2 or lower monster in your GY; Special Summon this card, and if you do, Special Summon that monster but negate its effects, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. |
 | Junk Speeder | You cannot Special Summon monsters from the Extra Deck, except Synchro Monsters, the turn you activate this effect. |
 
 ---
 
 ## 10. Name-reference audit (automated)
 
-Every quoted card/archetype name in this list's card text, checked by string match against the 36 cards in this build. **String matching only** — §7 notes take precedence (e.g. a substring match can be a different card type than the text requires).
+Every quoted card/archetype name in this list's card text, checked by string match against the 34 cards in this build. **String matching only** — §7 notes take precedence (e.g. a substring match can be a different card type than the text requires).
 
-| Quoted name | Referenced by | Status in this 36-card list |
+| Quoted name | Referenced by | Status in this 34-card list |
 |---|---|---|
 | "Stardust Dragon" | Stardust Synchron, Synchro Fellowship, Accel Synchro Stardust Dragon | live — exact card: Stardust Dragon ×1 |
 | "Power Tool" | Revolution Synchron | **NOT IN THIS BUILD — possible dead text (verify)** |
-| "Synchron" | Scrap Synchron, Synchro Fellowship, Synchro Emergency, Tuning, Starjunk Synchron, Junk Speeder | name-string match — 10 copies across 7 cards: Wheel Synchron, Stardust Synchron, Revolution Synchron, Junk Synchron, Assault Synchron, Scrap Synchron, Starjunk Synchron |
-| "Junk Warrior" | Scrap Synchron, Full-Speed Warrior, Synchro Fellowship, Starjunk Synchron, Scrap Warrior | **NOT IN THIS BUILD — possible dead text (verify)** |
+| "Synchron" | Scrap Synchron, Synchro Fellowship, Synchro Emergency, Tuning, Junk Speeder | name-string match — 9 copies across 6 cards: Wheel Synchron, Stardust Synchron, Revolution Synchron, Junk Synchron, Assault Synchron, Scrap Synchron |
+| "Junk Warrior" | Scrap Synchron, Full-Speed Warrior, Synchro Fellowship, Scrap Warrior | **NOT IN THIS BUILD — possible dead text (verify)** |
 | "Warrior" | Scrap Synchron, Full-Speed Warrior, Junk Meister, Scrap Warrior | name-string match — 5 copies across 3 cards: Full-Speed Warrior, Scrap Warrior, Stardust Charge Warrior |
 | "Junk Synchron" | Full-Speed Warrior, Synchro Fellowship, Scrap Warrior | live — exact card: Junk Synchron ×3 |
 | "Stardust" | Junk Meister | name-string match — 5 copies across 4 cards: Stardust Synchron, Stardust Dragon, Accel Synchro Stardust Dragon, Stardust Charge Warrior |
 | "Junk" | Junk Meister | name-string match — 5 copies across 3 cards: Junk Synchron, Junk Meister, Junk Speeder |
 | "Scrap Synchron" | Scrap Warrior | live — exact card: Scrap Synchron ×1 |
+| "Primal Being Token" | Nibiru, the Primal Being | Token created by the effect — not a deck card (expected) |
 | "Speedroid" | Clear Wing Synchro Dragon, Four Heavenly Dragons | **NOT IN THIS BUILD — possible dead text (verify)** |
 | "Elemental HERO" | Favorite HERO Flame Wingman | **NOT IN THIS BUILD — possible dead text (verify)** |
 
@@ -730,23 +728,25 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 
 - Massive Synchro access and Quick-Effect Synchro options (Accel Synchro, Synchro Emergency GY).
 - 15 one-card starters (Fellowship, Full-Speed Warrior, Junk Synchron, Tuning, Stardust Synchron, Reinforcement) — 91.9% to open one.
-- Eight going-second breakers (Super Polymerization ×3, Forbidden Droplet ×3, Evenly Matched ×2) on top of Clear Wing FHD, PEP, Chaos Angel and Chengying from the Extra Deck.
-- Bystials give Quick-Effect bodies and Level 10 access on the opponent's turn.
+- Ten going-second breakers (Super Polymerization ×3, Forbidden Droplet ×3, Evenly Matched ×2, Nibiru ×2) — 84.5% to see one in 6 cards — on top of Clear Wing FHD, PEP, Chaos Angel and Chengying from the Extra Deck.
+- Bystial Druiswurm gives a Quick-Effect body and Level 10 access on the opponent's turn.
+- Two routes into Junk Speeder without Fellowship: Full-Speed Warrior (search) and Junk Meister.
 - Forbidden Droplet and Evenly Matched work under the Synchro-only locks, unlike Super Polymerization.
 
 ## 12. Weaknesses
 
 - Synchro-only locks conflict with Super Polymerization.
-- Going first, Evenly Matched is dead and the Bystials need a LIGHT/DARK monster in a GY.
+- Going first, Evenly Matched is dead and Druiswurm needs a LIGHT/DARK monster in a GY; Nibiru Tributes your own board if used on your turn.
+- With Starjunk Synchron cut, the no-Fellowship lines rely on Full-Speed Warrior or Junk Meister; Synchro Emergency ×3 is still once per turn.
 - Ash Blossom hits Tuning / Fellowship / Full-Speed / Junk Speeder.
 - Clear Wing FHD's Quick Effect has no WIND Tuner to Summon.
 
 ## 13. Matchup notes
 
-- Combo: Ash ×3, Infinite Impermanence ×3, Ghost Ogre, plus Clear Wing / Stardust Dragon / Draco Berserker negates.
+- Combo: Ash ×3, Infinite Impermanence ×3, Nibiru ×2, plus Clear Wing / Stardust Dragon / Draco Berserker negates.
 - Destruction-based removal: Stardust Dragon, Scrap Synchron protection.
-- Boards going second: Super Polymerization ×3, Forbidden Droplet ×3, Evenly Matched ×2 (8 breakers), then Clear Wing FHD, PEP, Chaos Angel and Chengying.
-- GY / banish-reliant decks: Bystials banish their LIGHT/DARK monsters from the GY.
+- Boards going second: Super Polymerization ×3, Forbidden Droplet ×3, Evenly Matched ×2, Nibiru ×2 (10 breakers), then Clear Wing FHD, PEP, Chaos Angel and Chengying.
+- GY / banish-reliant decks: Druiswurm banishes their LIGHT/DARK monsters from the GY.
 
 ---
 
@@ -758,9 +758,11 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 4. Scrap Warrior is a Main Deck monster — FALSE: Level 3 Synchro.
 5. Bystial Dis Pater takes any non-Tuner — FALSE: non-Tuners must be Dragons.
 6. Clear Wing FHD can chain-Synchro on the opponent's turn here — FALSE: no Level 4 or lower WIND Tuner is run.
-7. Bystials are always Quick Effects — FALSE: only while the opponent controls a monster.
+7. Bystial Druiswurm is always a Quick Effect — FALSE: only while the opponent controls a monster.
 8. Evenly Matched resolves when activated in the Main Phase — FALSE: at the end of the Battle Phase.
 9. Psychic End Punisher's banish is a Quick Effect — FALSE: once per turn, ignition (your Main Phase).
+10. Starjunk Synchron, Bystial Magnamhut or Ghost Ogre is in this build — FALSE: all cut in v15.0.
+11. Synchro Emergency ×3 allows two activations a turn — FALSE: 1 per turn.
 
 ---
 
@@ -777,17 +779,15 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Full-Speed Warrior | 3 | Unlimited | 3 | ✅ | Unlimited |
 | Ash Blossom & Joyous Spring | 3 | Unlimited | 3 | ✅ | Semi-Limited |
 | Synchro Fellowship | 3 | Unlimited | 3 | ✅ | Unlimited |
-| Synchro Emergency | 2 | Unlimited | 3 | ✅ | Unlimited |
+| Synchro Emergency | 3 | Unlimited | 3 | ✅ | Unlimited |
 | Tuning | 3 | Unlimited | 3 | ✅ | Unlimited |
 | Super Polymerization | 3 | Unlimited | 3 | ✅ | Semi-Limited |
 | Junk Meister | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Infinite Impermanence | 3 | Unlimited | 3 | ✅ | Unlimited |
 | Reinforcement of the Army | 1 | **Limited** | 1 | ✅ | Limited |
-| Ghost Ogre & Snow Rabbit | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Forbidden Droplet | 3 | Unlimited | 3 | ✅ | Unlimited |
-| Starjunk Synchron | 1 | Unlimited | 3 | ✅ | Unlimited |
-| Bystial Magnamhut | 1 | **Limited** | 1 | ✅ | Limited |
 | Bystial Druiswurm | 1 | **Limited** | 1 | ✅ | Limited |
+| Nibiru, the Primal Being | 2 | Unlimited | 3 | ✅ | Unlimited |
 | Evenly Matched | 2 | Unlimited | 3 | ✅ | Unlimited |
 | Scrap Warrior | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Junk Speeder | 1 | Unlimited | 3 | ✅ | Unlimited |
@@ -822,10 +822,8 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Full-Speed Warrior | 17201951 | Effect | WIND | Warrior | 2 | 900 | 400 |
 | Ash Blossom & Joyous Spring | 14558127 | Tuner | FIRE | Zombie | 3 | 0 | 1800 |
 | Junk Meister | 73218792 | Effect | EARTH | Warrior | 4 | 100 | 2300 |
-| Ghost Ogre & Snow Rabbit | 59438930 | Tuner | LIGHT | Psychic | 3 | 0 | 1800 |
-| Starjunk Synchron | 13021682 | Tuner | DARK | Warrior | 3 | 1300 | 500 |
-| Bystial Magnamhut | 33854624 | Effect | DARK | Dragon | 6 | 2500 | 2000 |
 | Bystial Druiswurm | 6637331 | Effect | DARK | Dragon | 6 | 2500 | 2000 |
+| Nibiru, the Primal Being | 27204311 | Effect | LIGHT | Rock | 11 | 3000 | 600 |
 | Scrap Warrior | 42711820 | Synchro | EARTH | Warrior | 3 | 1700 | 100 |
 | Junk Speeder | 77075360 | Synchro | WIND | Warrior | 5 | 1800 | 1000 |
 | Stardust Dragon | 44508094 | Synchro | WIND | Dragon | 8 | 2500 | 2000 |
@@ -857,7 +855,7 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 
 ## 17. NOT IN THIS BUILD registry
 
-Cards that were in earlier versions of this deck. **None of them is in the current list**; never assume a copy is run. Their card text is not kept here: if one returns, pull it fresh from the API.
+Cards that were in earlier versions of this deck. **None of them is in the current list** except Nibiru, which returned in v15.0; never assume a copy is run. Their card text is not kept here: if one returns, pull it fresh from the API.
 
 | Card | Was | Cut in | Note |
 |---|---|---|---|
@@ -869,8 +867,11 @@ Cards that were in earlier versions of this deck. **None of them is in the curre
 | Starving Venom Fusion Dragon | ×1, Extra | v12.0 | Replaced by Satellite Warrior. |
 | Droll & Lock Bird | ×1, Main | v13.0 | Cut for Forbidden Droplet, a going-second breaker. TCG Limited. |
 | Junk Converter | ×3, Main | v14.0 | Two-card starter (itself + a Tuner); replaced by Starjunk Synchron as the extender. |
+| Starjunk Synchron | ×1, Main | v15.0 | Extender (Summons itself + a Level 2 from the GY); Junk Meister now covers the no-Fellowship line. |
+| Bystial Magnamhut | ×1, Main | v15.0 | Second Bystial cut; Druiswurm stays as the Dragon for Dis Pater. TCG Limited. |
+| Ghost Ogre & Snow Rabbit | ×1, Main | v15.0 | Replaced by Nibiru ×2 (board breakers). |
 | Effect Veiler | ×3, Main | v14.0 | Interaction slots moved to going-second breakers. |
-| Nibiru, the Primal Being | ×1, Main | v14.0 | Replaced by the third Super Polymerization / Forbidden Droplet and Evenly Matched. |
+| Nibiru, the Primal Being | ×1, Main | v14.0 | Replaced by the third Super Polymerization / Forbidden Droplet and Evenly Matched. **Returned ×2 in v15.0.** |
 | Crossroad Sonic Chick | ×1, Main | v14.0 | Cut with Junk Converter. |
 | Satellite Warrior | ×1, Extra | v14.0 | Replaced by Bystial Dis Pater; going-second removal now comes from Clear Wing FHD, PEP and Chengying. |
 | Stardust Dragon - Victim Sanctuary | ×1, Extra | v14.0 | Replaced by Clear Wing FHD. |
@@ -882,6 +883,7 @@ Cards that were in earlier versions of this deck. **None of them is in the curre
 
 | Source | Error | Verified value |
 |---|---|---|
+| YGOPRODeck API wording (2026-12-13 pull) | Nibiru's Token clause given as a separate sentence: "…to your opponent's field. (This Token's ATK/DEF become … monsters.)" | Konami's text: "…to your opponent's field (this Token's ATK/DEF become the combined original ATK/DEF of the Tributed monsters)." Konami's wording used in §6 |
 | Upgrade plan 2026-11-11 | Recommended Synchro Overtake + Junk Warrior | Owner decision: third Junk Converter instead of Synchro Overtake; Psychic End Punisher stays instead of Junk Warrior |
 
 ---
@@ -890,6 +892,7 @@ Cards that were in earlier versions of this deck. **None of them is in the curre
 
 | Version | Date | Notes |
 |---|---|---|
+| 15.0 | 2026-12-13 | Owner's list of 2026-12-13: Starjunk Synchron, Bystial Magnamhut and Ghost Ogre & Snow Rabbit cut; Synchro Emergency 2→3; Nibiru ×2 added (text checked on Konami's database). Extra Deck unchanged. Breakers 8→10 (84.5% in 6 cards). §8 Line B rebuilt around Junk Meister; §1–§7, §9–§19 updated. |
 | 14.0 | 2026-12-07 | Junk Converter ×3, Effect Veiler ×3, Nibiru and Crossroad Sonic Chick cut; Starjunk Synchron, Bystial Magnamhut, Bystial Druiswurm and Evenly Matched ×2 added; Super Polymerization and Forbidden Droplet to 3; Synchro Emergency to 2. Extra: Satellite Warrior, Victim Sanctuary and T.G. Hyper Librarian out; Clear Wing FHD, Bystial Dis Pater and Favorite HERO Flame Wingman in. §8 lines rebuilt (Line B now Full-Speed Warrior + Starjunk; Line C now PEP + Chengying). |
 | 13.0 | 2026-11-15 | Synchro Emergency 3→1; Droll & Lock Bird cut; Crossroad Sonic Chick and Forbidden Droplet ×2 added. Extra Deck unchanged. |
 | — | 2026-11-17 | Clean-up: removed cut-card leftovers and old version notes; §8 rebuilt to match the site's visual guide; §17 condensed. Decklist unchanged. |

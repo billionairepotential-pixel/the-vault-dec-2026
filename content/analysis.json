@@ -63,8 +63,8 @@
     "radiant-typhoon",
     "horus-mitsurugi",
     "swordsoul-tenyi",
-    "earthbound-resonator",
     "synchron",
+    "earthbound-resonator",
     "ignister",
     "ryu-ge-mitsurugi",
     "primite-blue-eyes",
@@ -277,12 +277,12 @@
       "int": 8.5,
       "meta": 6.0,
       "diff": 9,
-      "overall": 7.63,
+      "overall": 7.78,
       "rank": 6,
-      "tier": "B+",
+      "tier": "A",
       "verdict": "The biggest high roll in the collection: Swordsoul builds on the Main Phase, then Tenpai Synchros mid-Battle Phase for the kill.",
-      "edge": "Ceiling 9.5. The Battle-Phase OTK can win going second through boards that Main-Phase decks can't break.",
-      "risk": "Three Paidra lift it to 12 one-card starters (85.1%), but there are four engines to sequence, and Sky Striker Engage is Semi-Limited (this build already runs 2).",
+      "edge": "Ceiling 9.5. The Battle-Phase OTK can win going second through boards that Main-Phase decks can't break, and Evenly Matched ×2 with Lightning Storm and Nibiru give it four board breakers (49.3% in 6 cards).",
+      "risk": "Three Paidra lift it to 12 one-card starters (85.1%), but there are four engines to sequence, Engage! can now only add Hornet Drones, and Evenly Matched from the hand doesn't mix with the Tenpai Battle Phase.",
       "nat": [
         "Day 2 bubble",
         "Sky Striker shells made YCS top cuts in 2026, and the OTK steals rounds. Execution difficulty is the limiting factor over a long event."
@@ -318,16 +318,16 @@
         "interaction": [
           "Droll & Lock Bird",
           "Nibiru, the Primal Being",
-          "Effect Veiler",
           "Ash Blossom & Joyous Spring",
-          "Sky Striker Mecha - Widow Anchor",
           "Lightning Storm",
           "Infinite Impermanence",
-          "Swordsoul Blackout"
+          "Swordsoul Blackout",
+          "Evenly Matched"
         ],
         "breakers": [
           "Lightning Storm",
-          "Nibiru, the Primal Being"
+          "Nibiru, the Primal Being",
+          "Evenly Matched"
         ]
       }
     },
@@ -656,7 +656,7 @@
       "meta": 4.5,
       "diff": 8,
       "overall": 7.09,
-      "rank": 14,
+      "rank": 15,
       "tier": "B",
       "verdict": "A Red Dragon Archfiend Synchro grind deck with a separate Horus engine as insurance.",
       "edge": "Ceiling 8.5, and the Horus half builds a board even if the Resonator chain is stopped. Two Red Dragon Archfiend's Chains add a searchable multi-monster negate for going second.",
@@ -1231,19 +1231,19 @@
       "int": 8.5,
       "meta": 3.5,
       "diff": 7,
-      "overall": 7.07,
-      "rank": 15,
+      "overall": 7.1,
+      "rank": 14,
       "tier": "B",
-      "verdict": "A Synchron toolbox with a heavy going-second package: Junk Speeder lines going first, eight Spell and Trap breakers going second.",
-      "edge": "15 one-card starters (91.9% to open one), 17 interaction pieces and 8 board breakers (76.4% to see one in 6 cards), with Clear Wing FHD, PEP and Chengying adding removal from the Extra Deck.",
-      "risk": "Evenly Matched and the Bystials do little going first, Ash Blossom on Fellowship or Junk Speeder still cuts the turn, and the Synchro-only locks keep Super Polymerization for the start of a turn.",
+      "verdict": "A Synchron toolbox with a heavy going-second package: Junk Speeder lines going first, ten board breakers going second.",
+      "edge": "15 one-card starters (91.9% to open one), 17 interaction pieces and 10 board breakers (84.5% to see one in 6 cards), with Clear Wing FHD, PEP and Chengying adding removal from the Extra Deck.",
+      "risk": "Evenly Matched does little going first, Nibiru Tributes your own board if used on your turn, Ash Blossom on Fellowship or Junk Speeder still cuts the turn, and the Synchro-only locks keep Super Polymerization for the start of a turn.",
       "nat": [
         "Unlikely to top cut",
         "Its going-second game is real now, but its end boards are still small for current Tier 1 decks."
       ],
       "reg": [
         "Top 64 possible",
-        "Consistency and eight breakers win rounds against weaker decks."
+        "Consistency and ten breakers win rounds against weaker decks."
       ],
       "loc": [
         "Top 8 regular",
@@ -1264,23 +1264,22 @@
           "Assault Synchron",
           "Scrap Synchron",
           "Junk Meister",
-          "Synchro Emergency",
-          "Starjunk Synchron"
+          "Synchro Emergency"
         ],
         "interaction": [
           "Ash Blossom & Joyous Spring",
           "Super Polymerization",
           "Infinite Impermanence",
-          "Ghost Ogre & Snow Rabbit",
           "Forbidden Droplet",
           "Evenly Matched",
-          "Bystial Magnamhut",
-          "Bystial Druiswurm"
+          "Bystial Druiswurm",
+          "Nibiru, the Primal Being"
         ],
         "breakers": [
           "Evenly Matched",
           "Forbidden Droplet",
-          "Super Polymerization"
+          "Super Polymerization",
+          "Nibiru, the Primal Being"
         ]
       }
     },
