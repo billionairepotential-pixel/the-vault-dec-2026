@@ -1,12 +1,12 @@
-# Lunalight hand-trap hybrid — AI-Consumable Reference Guide (v8.0)
+# Lunalight hand-trap hybrid — AI-Consumable Reference Guide (v9.0)
 
 | Field | Value |
 |---|---|
-| Version | **8.0** |
-| Decklist date | 2026-11-17 (owner-approved changes to the 2026-11-15 list — **authoritative over any other source**) |
+| Version | **9.0** |
+| Decklist date | 2026-12-13 (owner-approved changes to the 2026-11-17 list — **authoritative over any other source**) |
 | Format | TCG Advanced |
-| Card data | YGOPRODeck card database API (`db.ygoprodeck.com/api/v7/cardinfo.php`), which carries Konami's official TCG English text. Bulk pull 2026-10-26; cards added since were pulled 2026-11-11 or 2026-11-15. Line-by-line check against the source confirmed no transcription drift. If anything is ever in doubt, re-pull by **password** and confirm on db.yugioh-card.com (Konami, canonical). Cards added in v8.0 were pulled from the same API on 2026-11-17 (or carried verbatim from a sibling guide in this suite) and checked against Konami's Forbidden & Limited page (effective 10/19/2026) on 2026-11-17. |
-| Banlist data | Checked against Konami's TCG Forbidden & Limited list effective 2026-10-19 (re-checked 2026-11-15). Where the API's `banlist_info` and Konami's page disagree, Konami wins. Re-check the live list before events. |
+| Card data | YGOPRODeck card database API (`db.ygoprodeck.com/api/v7/cardinfo.php`), which carries Konami's official TCG English text. Bulk pull 2026-10-26; cards added since were pulled 2026-11-11 or 2026-11-15. Line-by-line check against the source confirmed no transcription drift. If anything is ever in doubt, re-pull by **password** and confirm on db.yugioh-card.com (Konami, canonical). Cards added in v8.0 were pulled from the same API on 2026-11-17 (or carried verbatim from a sibling guide in this suite) and checked against Konami's Forbidden & Limited page (effective 10/19/2026) on 2026-11-17. v9.0: Lava Golem and Nibiru, the Primal Being were checked word for word against Konami's card database (db.yugioh-card.com) on 2026-12-13; stats from the YGOPRODeck API the same day. |
+| Banlist data | Checked against Konami's TCG Forbidden & Limited list effective 2026-10-19 (re-checked 2026-11-15). Where the API's `banlist_info` and Konami's page disagree, Konami wins. v9.0: Lava Golem and Nibiru re-checked on Konami's page (status updated 10/19/2026) on 2026-12-13 — neither is listed (Unlimited). Re-check the live list before events. |
 
 > **CARDINAL RULE FOR AI SESSIONS:** never reconstruct card text, stats, Types, Attributes, Levels or Link Arrows from training memory. Everything in §6 is verbatim source data. If your memory disagrees with this file, this file wins; if the owner corrects this file, the owner wins.
 
@@ -20,12 +20,30 @@
 4. **Heavy Polymerization** can banish monsters from the **Extra Deck** as material (up to the number of monsters the opponent controls; you lose LP = their ATK) — e.g. banish Leo Dancer (3500 LP) as Liger Dancer's named material. **Lunalight Fusion** can use 1 Lunalight from Deck **or Extra Deck** if the opponent controls an Extra-Deck-Summoned monster.
 5. **Silver Hound's Deck Summon locks your Extra Deck to "Lunalight" monsters while that monster stays face-up** — blocks Guardian Chimera, Tiger King, Chaos Angel, Underworld Goddess, S:P Little Knight and I:P Masquerena.
 6. **"Luna Light Perfume"** is spelled with a space; YGOPRODeck tags it Lunalight archetype. Whether it counts as a "Lunalight" card (Yellow Marten's Spell/Trap search, Perfume Dancer return) is **a ruling question — verify**.
-7. **Silver Hound starters:** Lunalight Masquerade and Foolish Burial each send Silver Hound from the Deck to the GY **by effect**, and Hound then Special Summons Gold Leo from the Deck. Kaleido Chick's send and Forbidden Droplet's send are **costs**, so they do not trigger Silver Hound, Marten or Scarlet Tiger.
-8. **Mulcharmy Purulia needs you to control no cards.** Going first it is dead once Masquerade, Tenki or Perfume is on the field; it is a going-second card.
+7. **Silver Hound starters:** Lunalight Masquerade and Foolish Burial each send Silver Hound from the Deck to the GY **by effect**, and Hound then Special Summons Gold Leo from the Deck. Kaleido Chick's send is a **cost**, so it does not trigger Silver Hound, Marten or Scarlet Tiger.
+8. **Lava Golem ×3 (new in v9.0)** goes to **your opponent's** field by Tributing 2 monsters they control. Its 1000 damage hits **its controller** during that player's Standby Phase — on their field, **they** take it. The turn you Summon it you **cannot Normal Summon or Set**, so no Normal Summoned Gold Leo that turn: pair it with Foolish Burial Goods → Serenade Dance, Masquerade or Foolish Burial (Line B). Liger Dancer's Quick Effect destroys it with the rest of their Special Summoned monsters.
 
 ---
 
 ## 2. Lineage & changes
+
+v9.0 applies the owner's 2026-12-13 changes, in line with the custom suggestions from the deck audit: Mulcharmy Purulia ×2, Forbidden Droplet and one Infinite Impermanence become **Lava Golem ×3** and a second **Nibiru**. The Extra Deck is unchanged.
+
+- **Interaction: 11** (Impermanence ×2, Ash ×3, Lava Golem ×3, Nibiru ×2, Gameciel) — 87.6% in 6 cards, 53.6% for two or more (unchanged).
+- **Board breakers: 6** (Lava Golem ×3, Nibiru ×2, Gameciel) — 65.0% in 6 cards, up from 39.4% with v8.0's 3.
+- **Trade-off:** Lava Golem takes your Normal Summon the turn you use it, and Purulia's draws are gone. Lava Golem and Gameciel can both be used in one turn — only Gameciel has the Kaiju restriction.
+
+**Programmatic diff vs the v8.0 list (2026-11-17):**
+
+| Zone | Card | Prior | Now | Change |
+|---|---|---|---|---|
+| Main | Mulcharmy Purulia | 2 | 0 | CUT → NOT IN THIS BUILD |
+| Main | Forbidden Droplet | 1 | 0 | CUT → NOT IN THIS BUILD |
+| Main | Infinite Impermanence | 3 | 2 | ↓ |
+| Main | Lava Golem | 0 | 3 | NEW |
+| Main | Nibiru, the Primal Being | 1 | 2 | ↑ |
+
+**Earlier history (kept for reference):**
 
 v8.0 applies the owner-approved 2026-11-17 changes. The Tri-Brigade package (Fraktall ×3), Emerald Bird, Lunalight Wolf, Lunalight Tiger, one Scarlet Tiger and Effect Veiler become **Foolish Burial Goods ×2 + Lunalight Serenade Dance** (a one-card start with no Extra Deck lock), **Pot of Prosperity** (moved from Ryu-Ge), and a going-second package: **Mulcharmy Purulia ×2, Gameciel, Forbidden Droplet**. Fire Formation - Tenki, Ash Blossom and Heavy Polymerization stay at 3. The Extra Deck is unchanged.
 
@@ -33,7 +51,7 @@ v8.0 applies the owner-approved 2026-11-17 changes. The Tri-Brigade package (Fra
 - **Interaction: 11** (Impermanence ×3, Ash ×3, Purulia ×2, Nibiru, Gameciel, Droplet) — 87.6% in 6 cards, 53.6% for two or more. **Breakers: 3** (Nibiru, Gameciel, Droplet) — 39.4%.
 - **Site projection:** consistency 7.5 → **7.6**, overall 6.35 → **6.80**.
 
-**Programmatic diff vs the v7.0 list (2026-11-15):**
+**Diff vs the v7.0 list (2026-11-15):**
 
 | Zone | Card | Prior | Now | Change |
 |---|---|---|---|---|
@@ -78,25 +96,25 @@ v7.0 applies the owner-approved 2026-11-15 changes and moves the deck to full en
 
 ## 3. Deck overview
 
-**Archetype:** Lunalight DARK Beast-Warrior Fusion engine at full ratios, ending on Liger Dancers, with Fire Formation - Tenki / Tiger King, a Foolish Burial Goods → Serenade Dance start, and 11 interaction cards (3 Impermanence, 3 Ash, 2 Mulcharmy Purulia, Nibiru, Gameciel, Forbidden Droplet).
+**Archetype:** Lunalight DARK Beast-Warrior Fusion engine at full ratios, ending on Liger Dancers, with Fire Formation - Tenki / Tiger King, a Foolish Burial Goods → Serenade Dance start, and 11 interaction cards (2 Impermanence, 3 Ash, 3 Lava Golem, 2 Nibiru, Gameciel).
 
 **Engines:**
 - **Lunalight Main Deck:** Gold Leo ×3 (search + discard; recovers sent Lunalights), Kaleido Chick ×2, Yellow Marten, Silver Hound ×2, Black Sheep ×2 (Polymerization search), Scarlet Tiger ×2.
 - **Spells/Traps:** Lunalight Fusion, Polymerization, Heavy Polymerization ×3, Lunalight Masquerade ×3, Luna Light Perfume, Fire Formation - Tenki ×3, Foolish Burial, Foolish Burial Goods ×2, Lunalight Serenade Dance, Pot of Prosperity.
-- **Going second:** Mulcharmy Purulia ×2, Gameciel, Forbidden Droplet, plus Heavy Polymerization ×3.
+- **Going second:** Lava Golem ×3, Gameciel, Nibiru ×2, plus Heavy Polymerization ×3.
 - **Extra Deck:** Liger Dancer ×3, Leo Dancer ×3 (name donor / material only), Perfume Dancer ×2, Sabre Dancer, Guardian Chimera, Chaos Angel, Tiger King, Underworld Goddess, S:P Little Knight, I:P Masquerena.
 
 ---
 
 ## 4. Decklist & count verification
 
-**Main Deck: 40** = 19 Monsters + 17 Spells + 4 Traps ✅  
+**Main Deck: 40** = 21 Monsters + 16 Spells + 3 Traps ✅  
 **Extra Deck: 15** = 10 Fusion + 3 Link + 1 Synchro + 1 Xyz ✅  
-_Counts computed programmatically from the v8.0 list._
+_Counts computed programmatically from the v9.0 list._
 
 ### Main Deck (40)
 
-**Monsters (19)**
+**Monsters (21)**
 
 | Qty | Card | Card type | Attr / Type | Lv | ATK / DEF |
 |---|---|---|---|---|---|
@@ -107,11 +125,11 @@ _Counts computed programmatically from the v8.0 list._
 | 2 | Lunalight Black Sheep | Effect | DARK / Beast-Warrior | 2 | 100 / 600 |
 | 3 | Ash Blossom & Joyous Spring | Tuner | FIRE / Zombie | 3 | 0 / 1800 |
 | 2 | Lunalight Scarlet Tiger | Effect | DARK / Beast-Warrior | 5 | 1900 / 1500 |
-| 1 | Nibiru, the Primal Being | Effect | LIGHT / Rock | 11 | 3000 / 600 |
-| 2 | Mulcharmy Purulia | Effect | WATER / Aqua | 4 | 100 / 600 |
+| 2 | Nibiru, the Primal Being | Effect | LIGHT / Rock | 11 | 3000 / 600 |
+| 3 | Lava Golem | Effect | FIRE / Fiend | 8 | 3000 / 2500 |
 | 1 | Gameciel, the Sea Turtle Kaiju | Effect | WATER / Aqua | 8 | 2200 / 3000 |
 
-**Spells (17)**
+**Spells (16)**
 
 | Qty | Card | Type |
 |---|---|---|
@@ -123,14 +141,13 @@ _Counts computed programmatically from the v8.0 list._
 | 1 | Polymerization | **Normal Spell** |
 | 3 | Heavy Polymerization | **Normal Spell** |
 | 2 | Foolish Burial Goods | **Normal Spell** |
-| 1 | Forbidden Droplet | **Quick-Play Spell** |
 | 1 | Pot of Prosperity | **Normal Spell** |
 
-**Traps (4)**
+**Traps (3)**
 
 | Qty | Card | Type |
 |---|---|---|
-| 3 | Infinite Impermanence | **Normal Trap** |
+| 2 | Infinite Impermanence | **Normal Trap** |
 | 1 | Lunalight Serenade Dance | **Continuous Trap** |
 
 ### Extra Deck (15)
@@ -167,10 +184,10 @@ _Counts computed programmatically from the v8.0 list._
 **Generic Extra Deck** — Guardian Chimera ×1, Chaos Angel ×1, Underworld Goddess of the Closed World ×1, S:P Little Knight ×1, I:P Masquerena ×1
 : Toolbox.
 
-**Going-second package** — Mulcharmy Purulia ×2, Gameciel, the Sea Turtle Kaiju ×1, Forbidden Droplet ×1
-: Draws and removal for protected boards.
+**Going-second package** — Lava Golem ×3, Gameciel, the Sea Turtle Kaiju ×1
+: Tribute removal for protected boards.
 
-**Generic Main Deck staples** — Infinite Impermanence ×3, Ash Blossom & Joyous Spring ×3, Nibiru, the Primal Being ×1
+**Generic Main Deck staples** — Infinite Impermanence ×2, Ash Blossom & Joyous Spring ×3, Nibiru, the Primal Being ×2
 
 ---
 
@@ -450,21 +467,18 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 
 ### 6.6 Going-second package
 
-#### Mulcharmy Purulia — ×2
+#### Lava Golem — ×3
 
-- Password **84192580** · Effect · WATER · Aqua · Level 4 · ATK 100 / DEF 600 · TCG release 2024-07-18 · TCG F&L: **Unlimited**
+- Password **102380** · Effect · FIRE · Fiend · Level 8 · ATK 3000 / DEF 2500 · TCG release 2003-07-18 · TCG F&L: **Unlimited**
 
-> If you control no cards (Quick Effect): You can discard this card; apply these effects this turn.
-> ● Each time your opponent Normal or Special Summons a monster(s) from the hand, immediately draw 1 card.
-> ● Once, during this End Phase, if the number of cards in your hand is more than the number of cards your opponent controls +6, you must randomly shuffle cards from your hand into the Deck so the number in your hand equals the number your opponent controls +6.
-> You can only activate 1 other "Mulcharmy" monster effect, the turn you activate this effect.
+> Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) to your opponent's field by Tributing 2 monsters they control. You cannot Normal Summon/Set the turn you Special Summon this card. Once per turn, during your Standby Phase: Take 1000 damage.
 
 **Notes:**
-- Going-second draw engine: discard it during their turn while you control **no cards**; you draw each time they Normal Summon or Special Summon from the hand that turn.
-- Dead going first once Masquerade, Tenki or Perfume is on your field. Only one other Mulcharmy effect per turn, so two copies never overlap.
-
-**Standing notes (all decks):**
-- Only if you control **no cards**. Draws each time the opponent Normal or Special Summons from the **hand** this turn; same End Phase hand trim. WATER / Aqua / Level 4 / 100 / 600.
+- New in v9.0. Going second: Tribute 2 of their monsters (no targeting, no destruction) and give them a 3000 ATK Lava Golem.
+- The damage belongs to whoever **controls** it: on their field it is **their** Standby Phase and **they** take 1000.
+- **No Normal Summon or Set for you that turn**, so Gold Leo can't be Normal Summoned. Start with Foolish Burial Goods → Serenade Dance (Special Summons Gold Leo from the Deck), Masquerade or Foolish Burial instead.
+- Liger Dancer's Quick Effect destroys all their Special Summoned monsters — Lava Golem included. Liger (3800) also beats it in battle.
+- You still own it: if it is destroyed or sent to the GY it goes to **your** GY.
 
 #### Gameciel, the Sea Turtle Kaiju — ×1
 - Password **55063751** · Effect · WATER · Aqua · Level 8 · ATK 2200 / DEF 3000 · TCG release 2015-11-05 · TCG F&L: **Unlimited**
@@ -478,22 +492,9 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 **Standing notes (all decks):**
 - WATER / Aqua / Level 8 / 2200 / 3000. Summon to the opponent's field by Tributing 1 monster they control, or to your field if they control a Kaiju. You can only control 1 Kaiju. Its negate needs 2 Kaiju Counters (none are placed by this deck).
 
-#### Forbidden Droplet — ×1
-
-- Password **24299458** · **Quick-Play Spell** · TCG release 2020-08-06 · TCG F&L: **Unlimited**
-
-> Send any number of other cards from your hand and/or field to the GY; choose that many Effect Monsters your opponent controls, and until the end of this turn, their ATK is halved, also their effects are negated. In response to this card's activation, your opponent cannot activate cards, or the effects of cards, with the same original type (Monster/Spell/Trap) as the cards sent to the GY to activate this card. You can only activate 1 "Forbidden Droplet" per turn.
-
-**Notes:**
-- Pay with spare Lunalights from hand or field: being sent as a **cost** does not trigger Silver Hound, Marten or Scarlet Tiger (those need "by a card effect").
-- Negates and halves the ATK of as many of their Effect Monsters as cards you send; they can't respond with cards of the same original type you sent.
-
-**Standing notes (all decks):**
-- Quick-Play. Send any number of other cards from hand/field as cost; that many opponent Effect Monsters have ATK halved and effects negated this turn. The opponent can't respond with cards of the same original type(s) as the cards you sent.
-
 ### 6.7 Generic Main Deck staples
 
-#### Infinite Impermanence — ×3
+#### Infinite Impermanence — ×2
 
 - Password **10045474** · **Normal Trap** · TCG release 2018-05-03 · TCG F&L: **Unlimited**
 
@@ -517,11 +518,11 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 - Negates the *effect* (not the activation) of a card/effect that adds from Deck to hand, Special Summons from Deck, or sends from Deck to GY. Once per turn.
 - TCG: Unlimited. The Semi-Limited status in the data is OCG-only — do not import it.
 
-#### Nibiru, the Primal Being — ×1
+#### Nibiru, the Primal Being — ×2
 
 - Password **27204311** · Effect · LIGHT · Rock · Level 11 · ATK 3000 / DEF 600 · TCG release 2019-08-29 · TCG F&L: **Unlimited**
 
-> During the Main Phase, if your opponent Normal or Special Summoned 5 or more monsters this turn (Quick Effect): You can Tribute as many face-up monsters on the field as possible, and if you do, Special Summon this card from your hand, then Special Summon 1 "Primal Being Token" (Rock/LIGHT/Level 11/ATK ?/DEF ?) to your opponent's field. (This Token's ATK/DEF become the combined original ATK/DEF of the Tributed monsters.) You can only use this effect of "Nibiru, the Primal Being" once per turn.
+> During the Main Phase, if your opponent Normal or Special Summoned 5 or more monsters this turn (Quick Effect): You can Tribute as many face-up monsters on the field as possible, and if you do, Special Summon this card from your hand, then Special Summon 1 "Primal Being Token" (Rock/LIGHT/Level 11/ATK ?/DEF ?) to your opponent's field. (this Token's ATK/DEF become the combined original ATK/DEF of the Tributed monsters). You can only use this effect of "Nibiru, the Primal Being" once per turn.
 
 **Standing notes (all decks):**
 - Needs the opponent to have Normal/Special Summoned 5+ monsters this turn, during the Main Phase. Tributes **as many face-up monsters on the field as possible — yours included**, then gives the opponent a Primal Being Token. LIGHT / Rock / Level 11 / 3000 / 600.
@@ -532,7 +533,8 @@ _Derived from the verbatim text in §6. Items marked **(ruling — verify)** dep
 
 - **"Sent to the GY by a card effect" triggers** (Marten, Silver Hound, Kaleido, Scarlet Tiger) fire off Serenade Dance's hand send, Masquerade, Foolish Burial, Gold Leo's resolution discard and Fusion Summons performed by a card effect (Lunalight Fusion, Polymerization, Heavy Polymerization).
 - **Silver Hound → Deck Summon** carries the Lunalight-only Extra Deck lock; **Serenade Dance → Deck Summon** does not.
-- **Costs don't trigger:** Kaleido Chick's send and Forbidden Droplet's send are costs, so they don't fire the "by a card effect" triggers.
+- **Costs don't trigger:** Kaleido Chick's send is a cost, so it doesn't fire the "by a card effect" triggers.
+- **Lava Golem costs your Normal Summon** that turn; Gameciel and Lava Golem can both be Summoned in the same turn (only Gameciel is a Kaiju).
 - **Kaleido / Heavy Poly / Lunalight Fusion** each bypass a step of the Dancer chain (§1).
 - **Chaos Angel:** 1 Tuner + 1+ LIGHT/DARK non-Tuners, and you may treat 1 LIGHT/DARK monster as the Tuner — Perfume Dancer (6) + Gold Leo (4) = 10.
 
@@ -550,7 +552,7 @@ _Derived from the verbatim text in §6. Items marked **(ruling — verify)** dep
 
 **Going first:** Gold Leo finds Silver Hound, Silver Hound brings Kaleido Chick from the Deck, and Polymerization makes **Liger Dancer** on turn one. Masquerade or Foolish Burial start the same chain by sending Silver Hound from the Deck; Foolish Burial Goods → Serenade Dance Summons Gold Leo directly.
 
-**Going second:** Mulcharmy Purulia draws off their combo; Gameciel and Forbidden Droplet clear protected monsters. Then the same Fusion, used to attack. Liger Dancer attacks twice and, as a Quick Effect, destroys every Special Summoned monster they control. Heavy Polymerization ×3 can banish Leo Dancer from your Extra Deck as material when they have monsters out.
+**Going second:** Lava Golem Tributes 2 of their monsters and Gameciel 1 more, so protected monsters leave without being targeted or destroyed. Then the same Fusion, used to attack. Liger Dancer attacks twice and, as a Quick Effect, destroys every Special Summoned monster they control. Heavy Polymerization ×3 can banish Leo Dancer from your Extra Deck as material when they have monsters out.
 
 **How it wins:** Liger Dancer: 3800 ATK, two attacks, unaffected by every card that isn't a Lunalight. Up to three of them.
 
@@ -610,6 +612,7 @@ _Updated 2026-11-17: synced with the site's visual guide for the 2026-11-17 list
 - Lunalight Masquerade or Foolish Burial (send Silver Hound) starts the same line, but Silver Hound's Summon locks your Extra Deck to Lunalight monsters while Gold Leo is face-up.
 - Serenade Dance's GY effect is once per turn and only in your Main Phase.
 - Pot of Prosperity can dig for Foolish Burial Goods when the hand has no other starter.
+- Going second with Lava Golem: this is the line to use, because it needs no Normal Summon.
 
 ---
 
@@ -621,7 +624,7 @@ Every clause in this list that limits Summons, activations or draws. Sequence pl
 |---|---|
 | Lunalight Silver Hound | If this card is sent to the GY by card effect: You can Special Summon 1 "Lunalight" monster from your Deck, except "Lunalight Silver Hound", but you cannot Special Summon from the Extra Deck, except "Lunalight" monsters, while you control that face-up monster. |
 | Lunalight Scarlet Tiger | If this card is sent to the GY by card effect: You can Special Summon 1 "Lunalight" monster from your face-up Extra Deck or GY, except a Level 5 monster, but it cannot activate its effects. |
-| Forbidden Droplet | In response to this card's activation, your opponent cannot activate cards, or the effects of cards, with the same original type (Monster/Spell/Trap) as the cards sent to the GY to activate this card. |
+| Lava Golem | You cannot Normal Summon/Set the turn you Special Summon this card. |
 | Pot of Prosperity | You cannot draw cards by card effects the turn you activate this card. |
 | S:P Little Knight | 2 Effect Monsters
  If this card is Link Summoned using a Fusion, Synchro, Xyz, or Link Monster as material: You can target 1 card on the field or in either GY; banish it, also your monsters cannot attack directly this turn. |
@@ -637,7 +640,6 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | "Lunalight" | Lunalight Gold Leo, Lunalight Kaleido Chick, Lunalight Yellow Marten, Lunalight Silver Hound, Lunalight Black Sheep, Lunalight Scarlet Tiger, Luna Light Perfume, Lunalight Masquerade, Lunalight Fusion, Lunalight Serenade Dance, Lunalight Perfume Dancer, Lunalight Leo Dancer, Lunalight Sabre Dancer, Lunalight Liger Dancer | name-string match — 26 copies across 13 cards: Lunalight Gold Leo, Lunalight Kaleido Chick, Lunalight Yellow Marten, Lunalight Silver Hound, Lunalight Black Sheep, Lunalight Scarlet Tiger, Lunalight Masquerade, Lunalight Fusion … (+5 more) |
 | "Polymerization" | Lunalight Kaleido Chick, Lunalight Black Sheep, Lunalight Scarlet Tiger, Lunalight Masquerade, Guardian Chimera | live — exact card: Polymerization ×1 |
 | "Primal Being Token" | Nibiru, the Primal Being | **NOT IN THIS BUILD — possible dead text (verify)** |
-| "Mulcharmy" | Mulcharmy Purulia | name-string match — 2 copies across 1 cards: Mulcharmy Purulia |
 | "Kaiju" | Gameciel, the Sea Turtle Kaiju | name-string match — 1 copies across 1 cards: Gameciel, the Sea Turtle Kaiju |
 | "Lunalight Token" | Lunalight Serenade Dance | **NOT IN THIS BUILD — possible dead text (verify)** |
 | "Luna Light Perfume" | Lunalight Perfume Dancer | live — exact card: Luna Light Perfume ×1 |
@@ -652,14 +654,14 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 - Liger Dancer clears Special Summoned boards.
 - Many "sent to GY" triggers give resilience.
 - 14 one-card starters plus Pot of Prosperity, and three Heavy Polymerization going second.
-- A going-second package (Purulia ×2, Gameciel, Droplet) the deck lacked before.
+- A going-second package (Lava Golem ×3, Gameciel, Nibiru ×2): six board breakers, 65.0% to see one in 6 cards.
 - Up to three Liger Dancers; each destroys all the opponent's Special Summoned monsters as a Quick Effect.
 
 ## 12. Weaknesses
 
 - Silver Hound lock blocks the generic Extra Deck.
 - Leo Dancer cannot be Summoned; Liger Dancer depends on Kaleido Chick (or Heavy Polymerization / Lunalight Fusion using Leo Dancer from the Extra Deck).
-- Interaction is 11 pieces (87.6% in 6 cards), and Purulia ×2 is dead going first; breakers are 3 (Nibiru, Gameciel, Droplet).
+- Interaction is 11 pieces (87.6% in 6 cards). Lava Golem ×3 is dead going first and costs your Normal Summon going second.
 - No current top-tier engine fits a Lunalight Fusion deck.
 
 ## 13. Matchup notes
@@ -676,9 +678,9 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 3. Lunalight Tiger / Wolf are in this build — FALSE: cut in v8.0.
 4. Leo Dancer can be Fusion Summoned here — FALSE: it needs "Lunalight Panther Dancer", which is not in this build.
 5. Kaleido Chick's send triggers Silver Hound — FALSE: it is a cost, not an effect.
-6. Any card in the §17 registry (Fraktall, Emerald Bird, Wolf, Tiger, Effect Veiler, Cat Dancer, Panther Dancer, Mulcharmy Fuwalos) is in this build — FALSE. (Foolish Burial Goods and Serenade Dance returned in v8.0.)
+6. Any card in the §17 registry (Fraktall, Emerald Bird, Wolf, Tiger, Effect Veiler, Cat Dancer, Panther Dancer, Mulcharmy Fuwalos, Mulcharmy Purulia, Forbidden Droplet) is in this build — FALSE. (Foolish Burial Goods and Serenade Dance returned in v8.0.)
 7. Serenade Dance's Deck Summon locks the Extra Deck like Silver Hound — FALSE: it has no lock.
-8. Forbidden Droplet's send triggers Silver Hound / Marten / Scarlet Tiger — FALSE: it is a cost.
+8. Lava Golem burns you 1000 every turn — FALSE: its controller takes the damage during their own Standby Phase; on the opponent's field that is the opponent.
 
 ---
 
@@ -693,7 +695,8 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Lunalight Black Sheep | 2 | Unlimited | 3 | ✅ | Unlimited |
 | Ash Blossom & Joyous Spring | 3 | Unlimited | 3 | ✅ | Semi-Limited |
 | Lunalight Scarlet Tiger | 2 | Unlimited | 3 | ✅ | Unlimited |
-| Nibiru, the Primal Being | 1 | Unlimited | 3 | ✅ | Unlimited |
+| Nibiru, the Primal Being | 2 | Unlimited | 3 | ✅ | Unlimited |
+| Lava Golem | 3 | Unlimited | 3 | ✅ | Unlimited |
 | Luna Light Perfume | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Lunalight Masquerade | 3 | Unlimited | 3 | ✅ | Unlimited |
 | Lunalight Fusion | 1 | Unlimited | 3 | ✅ | Unlimited |
@@ -701,12 +704,10 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Foolish Burial | 1 | **Limited** | 1 | ✅ | Limited |
 | Polymerization | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Heavy Polymerization | 3 | Unlimited | 3 | ✅ | Unlimited |
-| Infinite Impermanence | 3 | Unlimited | 3 | ✅ | Unlimited |
-| Mulcharmy Purulia | 2 | Unlimited | 3 | ✅ | Unlimited |
+| Infinite Impermanence | 2 | Unlimited | 3 | ✅ | Unlimited |
 | Gameciel, the Sea Turtle Kaiju | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Lunalight Serenade Dance | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Foolish Burial Goods | 2 | Unlimited | 3 | ✅ | Semi-Limited |
-| Forbidden Droplet | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Pot of Prosperity | 1 | **Limited** | 1 | ✅ | Limited |
 | Lunalight Perfume Dancer | 2 | Unlimited | 3 | ✅ | Unlimited |
 | Lunalight Leo Dancer | 3 | Unlimited | 3 | ✅ | Unlimited |
@@ -735,7 +736,7 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Ash Blossom & Joyous Spring | 14558127 | Tuner | FIRE | Zombie | 3 | 0 | 1800 |
 | Lunalight Scarlet Tiger | 11876803 | Effect | DARK | Beast-Warrior | 5 | 1900 | 1500 |
 | Nibiru, the Primal Being | 27204311 | Effect | LIGHT | Rock | 11 | 3000 | 600 |
-| Mulcharmy Purulia | 84192580 | Effect | WATER | Aqua | 4 | 100 | 600 |
+| Lava Golem | 102380 | Effect | FIRE | Fiend | 8 | 3000 | 2500 |
 | Gameciel, the Sea Turtle Kaiju | 55063751 | Effect | WATER | Aqua | 8 | 2200 | 3000 |
 | Lunalight Perfume Dancer | 81196066 | Fusion | DARK | Beast-Warrior | 6 | 2000 | 1500 |
 | Lunalight Leo Dancer | 24550676 | Fusion | DARK | Beast-Warrior | 10 | 3500 | 3000 |
@@ -760,7 +761,6 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Infinite Impermanence | 10045474 | Normal Trap |
 | Lunalight Serenade Dance | 13935001 | Continuous Trap |
 | Foolish Burial Goods | 35726888 | Normal Spell |
-| Forbidden Droplet | 24299458 | Quick-Play Spell |
 | Pot of Prosperity | 84211599 | Normal Spell |
 
 ---
@@ -780,7 +780,9 @@ Cards that were in earlier versions of this deck. **None of them is in the curre
 | Lunalight Emerald Bird | ×1, Main | v8.0 | Cut for going-second cards. |
 | Lunalight Wolf, Lunalight Tiger | ×1 each, Main | v8.0 | The two Pendulums with the least to do. |
 | Effect Veiler | ×1, Main | v8.0 | Cut for a third Fire Formation - Tenki (owner choice). |
-| Mulcharmy Fuwalos | — | v8.0 | Not owned at 3; Mulcharmy Purulia ×2 fills the role. |
+| Mulcharmy Fuwalos | — | v8.0 | Not owned at 3; Mulcharmy Purulia ×2 filled the role until v9.0. |
+| Mulcharmy Purulia | ×2, Main | v9.0 | Replaced by Lava Golem (owner choice, 2026-12-13). Password 84192580. |
+| Forbidden Droplet | ×1, Main | v9.0 | Replaced by Lava Golem / a second Nibiru. Password 24299458. |
 
 ---
 
@@ -794,6 +796,7 @@ _No fabrications caught in this build. All card data came from the bulk API pull
 
 | Version | Date | Notes |
 |---|---|---|
+| 9.0 | 2026-12-13 | Mulcharmy Purulia 2→0; Forbidden Droplet 1→0; Infinite Impermanence 3→2; Lava Golem 0→3; Nibiru 1→2. Extra Deck unchanged. Lines unchanged (Line B noted as the Lava Golem line). |
 | 8.0 | 2026-11-17 | Tri-Brigade Fraktall 3→0; Emerald Bird 1→0; Lunalight Wolf 1→0; Lunalight Tiger 1→0; Scarlet Tiger 3→2; Effect Veiler 1→0; Foolish Burial Goods 0→2; Lunalight Serenade Dance 0→1; Pot of Prosperity 0→1; Mulcharmy Purulia 0→2; Gameciel 0→1; Forbidden Droplet 0→1. Extra Deck unchanged. Line B rebuilt around Foolish Burial Goods → Serenade Dance. |
 | 7.0 | 2026-11-15 | Fire Formation - Tenki 2→3; Tri-Brigade Fraktall 2→3; Lunalight Masquerade 2→3; Lunalight Scarlet Tiger 2→3; Heavy Polymerization 2→3; Ash Blossom 2→3; Foolish Burial Goods ×2, Lunalight Serenade Dance, Droll & Lock Bird cut; Black Sheep 3→2; Effect Veiler 2→1. Extra: Cat Dancer, Panther Dancer cut; Liger Dancer 2→3; Leo Dancer 2→3. |
 | — | 2026-11-17 | Clean-up: removed cut-card leftovers and old version notes; §8 rebuilt to match the site's visual guide; §17 condensed. Decklist unchanged. |

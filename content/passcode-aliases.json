@@ -643,5 +643,10 @@
   "58083496": {
     "name": "Odd-Eyes Override Dragon",
     "type": "Link"
+  },
+  "102380": {
+    "name": "Lava Golem",
+    "type": "Effect",
+    "note": "passcode 00102380; text checked against Konami's database 2026-12-13"
   }
 }

@@ -131,7 +131,7 @@ def card_entry_from_api(c):
 DEAD_GOING_FIRST = {"Evenly Matched", "Harpie's Feather Duster", "Lightning Storm", "Raigeki", "Dark Ruler No More",
                     "Gameciel, the Sea Turtle Kaiju", "Dogoran, the Mad Flame Kaiju", "Gadarla, the Mystery Dust Kaiju",
                     "Interrupted Kaiju Slumber", "The Winged Dragon of Ra - Sphere Mode", "Mulcharmy Purulia",
-                    "Alpha, the Master of Beasts", "Gordian Slicer", "Enemy Controller"}
+                    "Alpha, the Master of Beasts", "Gordian Slicer", "Enemy Controller", "Lava Golem"}
 OPP_DECK, OPP_HAND_TRAPS = 40, 12      # the opponent the hand test plays against: 12 hand traps in 40 cards, 5-card hand
 
 def odds(decklist, roles, deck_name):

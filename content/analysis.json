@@ -67,9 +67,9 @@
     "earthbound-resonator",
     "ignister",
     "ryu-ge-mitsurugi",
+    "lunalight",
     "primite-blue-eyes",
     "blackwing-angelechy",
-    "lunalight",
     "8-axis"
   ],
   "decks": {
@@ -403,19 +403,19 @@
       "int": 7.5,
       "meta": 7.5,
       "diff": 8,
-      "overall": 7.49,
+      "overall": 7.45,
       "rank": 11,
       "tier": "B",
       "verdict": "Three independent engines (Radiant Typhoon, Angelechy and Albaz Fusion), and the most going-second breakers of the Angelechy pair.",
       "edge": "Angelechy won YCS Orlando on November 7 and took 10 of its 32 top-cut spots, and a Radiant Typhoon deck made that top 8.",
-      "risk": "No Traps, only 11 one-card starters (82.0%), and Meghala's WIND-only lock blocks every Angelechy and Fusion play that turn.",
+      "risk": "Only 12 one-card starters (85.1%), Meghala's WIND-only lock blocks every Angelechy and Fusion play (and Lava Golem) that turn, and its new breakers aren't Quick-Plays, so they don't trigger Fonix.",
       "nat": [
         "Day 2 contender",
-        "It shares the format's best engine and has 7 breakers going second. A purer Angelechy list would still be favored over this hybrid."
+        "It shares the format's best engine and has 8 breakers going second. A purer Angelechy list would still be favored over this hybrid."
       ],
       "reg": [
         "Top 8 contender",
-        "Its going-second suite (3 Droplet, 3 Super Poly, Nibiru) handles regional end boards well."
+        "Its going-second suite (3 Evenly Matched, 2 Super Poly, 2 Nibiru, Lava Golem) handles regional end boards well."
       ],
       "loc": [
         "Favorite to win",
@@ -441,17 +441,21 @@
           "The Fallen & The Virtuous"
         ],
         "interaction": [
-          "Droll & Lock Bird",
           "Nibiru, the Primal Being",
           "Ash Blossom & Joyous Spring",
           "Super Polymerization",
-          "Forbidden Droplet"
+          "Evenly Matched",
+          "Lava Golem"
         ],
         "breakers": [
-          "Forbidden Droplet",
           "Nibiru, the Primal Being",
-          "Super Polymerization"
+          "Super Polymerization",
+          "Evenly Matched",
+          "Lava Golem"
         ]
+      },
+      "anchorNotes": {
+        "g1": "Going first it usually ends on Fonix and Marine Eidolon with two Mystical Space Typhoons Set (Line A), which interrupts once or twice, and Lava Golem does nothing going first. The hand test counts how often a hand gets started, not how strong that board is."
       }
     },
     "dinomorphia-ryzeal": {
@@ -784,7 +788,7 @@
       "meta": 7.0,
       "diff": 7,
       "overall": 6.9,
-      "rank": 19,
+      "rank": 20,
       "tier": "B",
       "verdict": "A Blackwing Synchro swarm with Angelechy as a parallel value engine. It's explosive going first.",
       "edge": "Ceiling 8.5, and it shares the Angelechy engine that won YCS Orlando.",
@@ -910,7 +914,7 @@
       "meta": 4.5,
       "diff": 6,
       "overall": 6.96,
-      "rank": 18,
+      "rank": 19,
       "tier": "B",
       "verdict": "A classic Blue-Eyes control deck with two engines that reach the same double-negate board.",
       "edge": "Strong going first (Spirit Dragon, Ultimate Spirit Dragon, Stardust Sifr) with 17 starters, including three Blue Abyss.",
@@ -1293,12 +1297,12 @@
       "int": 7.5,
       "meta": 3.8,
       "diff": 7,
-      "overall": 6.84,
-      "rank": 20,
+      "overall": 6.98,
+      "rank": 18,
       "tier": "B",
       "verdict": "The Lunalight Fusion engine at full ratios, going straight to Liger Dancer through Kaleido Chick, now with a real going-second package.",
       "edge": "14 one-card starters plus Pot of Prosperity, Serenade Dance lines with no Extra Deck lock, and up to three Liger Dancers that wipe every Special Summoned monster.",
-      "risk": "11 interaction pieces and 3 breakers (Nibiru, Gameciel, Droplet), Purulia is dead going first, and Leo Dancer can't be Summoned, so Liger Dancer depends on Kaleido Chick, Heavy Polymerization or Lunalight Fusion.",
+      "risk": "11 interaction pieces and 6 breakers (Lava Golem ×3, Nibiru ×2, Gameciel), but Lava Golem is dead going first, and Leo Dancer can't be Summoned, so Liger Dancer depends on Kaleido Chick, Heavy Polymerization or Lunalight Fusion.",
       "nat": [
         "Unlikely to top cut",
         "Not a current national-level deck, and its interaction is still below the event decks."
@@ -1336,15 +1340,17 @@
           "Ash Blossom & Joyous Spring",
           "Nibiru, the Primal Being",
           "Infinite Impermanence",
-          "Mulcharmy Purulia",
           "Gameciel, the Sea Turtle Kaiju",
-          "Forbidden Droplet"
+          "Lava Golem"
         ],
         "breakers": [
-          "Forbidden Droplet",
           "Gameciel, the Sea Turtle Kaiju",
-          "Nibiru, the Primal Being"
+          "Nibiru, the Primal Being",
+          "Lava Golem"
         ]
+      },
+      "anchorNotes": {
+        "g1": "Going first it ends on a single Liger Dancer (Line A) with Infinite Impermanence ×2 and Ash Blossom ×3 behind it, and Lava Golem ×3 does nothing going first. The hand test counts how often a hand gets started, not how strong that board is."
       }
     },
     "8-axis": {
@@ -1412,7 +1418,7 @@
       }
     }
   },
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-14",
   "guests": {
     "_readme": "Joey's Decks (guest chapter): scored with the same model and hand test as the collection, but kept out of the ranking. 'wouldRank' is worked out by the build. Written ratings: Aromage Rikka and Odd-Eyes Z-ARC from the Dec 11 ratings, D/D/D from the Dec 2 rating with meta fit 5.5.",
     "aromage-rikka": {

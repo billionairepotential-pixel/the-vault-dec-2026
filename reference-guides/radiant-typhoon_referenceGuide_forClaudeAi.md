@@ -1,13 +1,13 @@
-# Radiant Typhoon / Angelechy / Albaz — AI-Consumable Reference Guide (v8.0)
+# Radiant Typhoon / Angelechy / Albaz — AI-Consumable Reference Guide (v9.0)
 
 | Field | Value |
 |---|---|
-| Version | **8.0** |
-| Decklist date | 2026-11-14 (owner-approved changes to the 2026-11-11 list — **authoritative over any other source**) |
+| Version | **9.0** |
+| Decklist date | 2026-12-13 (owner-approved changes to the 2026-11-14 list — **authoritative over any other source**) |
 | Format | TCG Advanced |
-| Card data | YGOPRODeck card database API (`db.ygoprodeck.com/api/v7/cardinfo.php`), raw JSON pulled 2026-10-26 for every card in this list; line-by-line SHA-256 check against the source confirmed no transcription drift. YGOPRODeck carries Konami's official TCG English text. If anything here is ever in doubt, re-pull by **password** and confirm on db.yugioh-card.com (Konami, canonical). Cards added in v7.0 (Radiant Typhoon Varuroon, the Marine Eidolon) were pulled from the same API on 2026-11-11 or carried verbatim from sibling guides of this suite (2026-10-26 pull). |
-| Banlist data | `banlist_info` field from the same API pull (2026-10-26); consistent with the TCG F&L list effective 2026-10-19 for every card cross-checked against this project's notes. Re-check the live Konami list before events. v7.0: every added card was checked against Konami's Forbidden & Limited page (status updated 10/19/2026) on 2026-11-11; where that page and `banlist_info` disagree, Konami wins. v8.0: no cards added; Radiant Typhoon Swen and Radiant Typhoon Manifestation were re-checked on Konami's Forbidden & Limited page (list of 10/19/2026) on 2026-11-14 — neither is listed. |
-| Lineage | Continues the Radiant Typhoon/Angelechy lineage (last delivered: v7.0, list of 2026-11-11). |
+| Card data | YGOPRODeck card database API (`db.ygoprodeck.com/api/v7/cardinfo.php`), raw JSON pulled 2026-10-26 for every card in this list; line-by-line SHA-256 check against the source confirmed no transcription drift. YGOPRODeck carries Konami's official TCG English text. If anything here is ever in doubt, re-pull by **password** and confirm on db.yugioh-card.com (Konami, canonical). Cards added in v7.0 (Radiant Typhoon Varuroon, the Marine Eidolon) were pulled from the same API on 2026-11-11 or carried verbatim from sibling guides of this suite (2026-10-26 pull). v9.0: Lava Golem, Evenly Matched and Nibiru, the Primal Being were checked word for word against Konami's card database (db.yugioh-card.com) on 2026-12-13; stats from the YGOPRODeck API the same day. |
+| Banlist data | `banlist_info` field from the same API pull (2026-10-26); consistent with the TCG F&L list effective 2026-10-19 for every card cross-checked against this project's notes. Re-check the live Konami list before events. v7.0: every added card was checked against Konami's Forbidden & Limited page (status updated 10/19/2026) on 2026-11-11; where that page and `banlist_info` disagree, Konami wins. v8.0: no cards added; Radiant Typhoon Swen and Radiant Typhoon Manifestation were re-checked on Konami's Forbidden & Limited page (list of 10/19/2026) on 2026-11-14 — neither is listed. v9.0: Lava Golem, Evenly Matched, Nibiru and Fallen of Albaz checked on Konami's Forbidden & Limited page (status updated 10/19/2026) on 2026-12-13 — none is listed (all Unlimited). |
+| Lineage | Continues the Radiant Typhoon/Angelechy lineage (last delivered: v8.0, list of 2026-11-14). |
 
 > **CARDINAL RULE FOR AI SESSIONS:** never reconstruct card text, stats, Types, Attributes, Levels or Link Arrows from training memory. Everything in §6 is verbatim source data. If your memory disagrees with this file, this file wins; if the owner corrects this file, the owner wins.
 
@@ -17,18 +17,41 @@
 
 1. **v5.0 data errors corrected:** Garura is a **Fusion** (v5.0 said Xyz); Titaniklad is **DEF 2500** (v5.0 said 2000); Mirrorjade is **Level 8** (v5.0 said 10).
 2. **Three Mystical Space Typhoons are run**, so every MST clause is live: Chant/Vision/Manifestation Set themselves when destroyed by MST, Fonix/Varuroon revive when MST is activated, Varuroon's negate needs MST in the GY.
-3. **Fonix and Varuroon Special Summon from hand off ANY Quick-Play Spell activation** — yours or the opponent's, including Super Polymerization, The Fallen & The Virtuous and Forbidden Droplet.
+3. **Fonix and Varuroon Special Summon from hand off ANY Quick-Play Spell activation** — yours or the opponent's, including Super Polymerization and The Fallen & The Virtuous. **Evenly Matched is a Trap**, so it does **not** trigger Fonix, Varuroon or Meghala.
 4. **Dead text:** The Fallen & The Virtuous's Ecclesia mode (no Ecclesia), Angelechy Bastion's Shatranga placement (no Shatranga), Marine Eidolon's Continuous Trap placement (no Radiant Typhoon Continuous Trap).
 5. **Lock conflicts:** Meghala → only **WIND** Special Summons for the rest of the turn (blocks every Angelechy, Fusion, TY-PHON and S:P; Marine Eidolon is WIND and stays legal). Angelechy Opposition → only LIGHT/DARK **Synchro** from the Extra Deck that turn (blocks Marine Eidolon).
 6. **With one Titaniklad and one Mirrorjade**, Mirrorjade's Quick Effect has exactly **one** cost card (Titaniklad) and The Fallen & The Virtuous's destroy mode has exactly two (Titaniklad, Mirrorjade) while they are in the Extra Deck.
+7. **Lava Golem (new in v9.0)** goes to **your opponent's** field by Tributing 2 monsters they control. The 1000 damage each Standby Phase hits **its controller** ("your Standby Phase … Take 1000 damage"), so while they control it **they** take the damage, not you. The turn you Summon it you **cannot Normal Summon or Set** — no Normal Summoned Fallen of Albaz that turn. It is FIRE, so Meghala's WIND-only lock blocks it.
+8. **Evenly Matched (new in v9.0)** is a Normal Trap. From the hand only if **you control no cards**; it resolves at the end of the Battle Phase and makes the opponent banish face-down until they control as many cards as you.
 
 ---
 
 ## 2. Lineage & changes
 
+v9.0 applies the owner's 2026-12-13 changes, in line with the custom suggestions from the deck audit: the three Forbidden Droplet, Droll & Lock Bird, one Ash Blossom and one Super Polymerization become **Evenly Matched ×3**, **Lava Golem ×1**, a second **Nibiru** and a second **Fallen of Albaz**. The Extra Deck is unchanged. The deck now runs 3 Traps.
+
+- **Interaction: 8** (Ash ×2, Nibiru ×2, Evenly Matched ×3, Lava Golem) — 76.4% to see one in 6 cards (unchanged from v8.0's 8).
+- **Board breakers: 6** (Evenly Matched ×3, Nibiru ×2, Lava Golem) — 65.0% in 6 cards, up from 49.3% with v8.0's 4 (Forbidden Droplet ×3, Nibiru).
+- **Trade-off:** Forbidden Droplet was a Quick-Play, so it also triggered Fonix and Varuroon from the hand. Evenly Matched and Lava Golem do not.
+
+**Programmatic diff vs the v8.0 list (2026-11-14):**
+
+| Zone | Card | Prior | Now | Change |
+|---|---|---|---|---|
+| Main | Forbidden Droplet | 3 | 0 | CUT → NOT IN THIS BUILD |
+| Main | Droll & Lock Bird | 1 | 0 | CUT → NOT IN THIS BUILD |
+| Main | Ash Blossom & Joyous Spring | 3 | 2 | ↓ |
+| Main | Super Polymerization | 3 | 2 | ↓ |
+| Main | Evenly Matched | 0 | 3 | NEW |
+| Main | Lava Golem | 0 | 1 | NEW |
+| Main | Nibiru, the Primal Being | 1 | 2 | ↑ |
+| Main | Fallen of Albaz | 1 | 2 | ↑ |
+
+**Earlier history (kept for reference):**
+
 v8.0 applies the owner's 2026-11-14 change: the third Radiant Typhoon Swen (now owned) replaces the second Radiant Typhoon Manifestation. Starters go from 10 to 11 (about 82% to open one in 5 cards). Manifestation stays at 1 as a target for Swen's search. The Extra Deck is unchanged.
 
-**Programmatic diff vs the v7.0 list (2026-11-11):**
+**Diff vs the v7.0 list (2026-11-11):**
 
 | Zone | Card | Prior | Now | Change |
 |---|---|---|---|---|
@@ -39,39 +62,39 @@ v8.0 applies the owner's 2026-11-14 change: the third Radiant Typhoon Swen (now 
 
 ## 3. Deck overview
 
-**Archetype:** Radiant Typhoon WIND Quick-Play/MST engine + Angelechy Synchro placement + a Fallen of Albaz / Super Polymerization Fusion package; Forbidden Droplet, Ash, Nibiru, Droll for interaction.
+**Archetype:** Radiant Typhoon WIND Quick-Play/MST engine + Angelechy Synchro placement + a Fallen of Albaz / Super Polymerization Fusion package; Evenly Matched ×3, Lava Golem, Nibiru ×2 and Ash ×2 for interaction.
 
 **Engines:**
 - **Radiant Typhoon:** Eldam ×3 (search RT monster or MST), Swen ×3 (search RT Spell/Trap or MST), Meghala (Deck Summon on RT Quick-Play/MST activation), Fonix ×2, Varuroon ×2; Quick-Plays Chant (Limited), Vision ×3, Manifestation ×1; MST ×3.
 - **Angelechy:** Problem ×3, Opposition ×3, Terraforming → Destrier ×2, Enlisted ×2, Bastion, Seneschal.
-- **Albaz/Fusion:** Fallen of Albaz, Super Polymerization ×3, The Fallen & The Virtuous ×2 → Titaniklad, Mirrorjade, Garura ×2, Starving Venom, Mudragon.
+- **Albaz/Fusion:** Fallen of Albaz ×2, Super Polymerization ×2, The Fallen & The Virtuous ×2 → Titaniklad, Mirrorjade, Garura ×2, Starving Venom, Mudragon.
 - **Generic:** TY-PHON, S:P Little Knight. **Radiant Typhoon Link:** Varuroon, the Marine Eidolon (2 Radiant Typhoon monsters; adds MST).
 
 ---
 
 ## 4. Decklist & count verification
 
-**Main Deck: 40** = 17 Monsters + 23 Spells + 0 Traps ✅  
+**Main Deck: 40** = 18 Monsters + 19 Spells + 3 Traps ✅  
 **Extra Deck: 15** = 6 Fusion + 1 Xyz + 2 Link + 4 Synchro + 2 Synchro Tuner ✅  
-_Counts computed programmatically from the v8.0 list._
+_Counts computed programmatically from the v9.0 list._
 
 ### Main Deck (40)
 
-**Monsters (17)**
+**Monsters (18)**
 
 | Qty | Card | Card type | Attr / Type | Lv | ATK / DEF |
 |---|---|---|---|---|---|
 | 2 | Radiant Typhoon Fonix, the Great Flame | Effect | WIND / Pyro | 9 | 3000 / 0 |
 | 2 | Radiant Typhoon Varuroon, the Vibrant Vortex | Effect | WIND / Aqua | 9 | 0 / 3000 |
-| 1 | Droll & Lock Bird | Effect | WIND / Spellcaster | 1 | 0 / 0 |
-| 1 | Nibiru, the Primal Being | Effect | LIGHT / Rock | 11 | 3000 / 600 |
-| 3 | Ash Blossom & Joyous Spring | Tuner | FIRE / Zombie | 3 | 0 / 1800 |
+| 2 | Nibiru, the Primal Being | Effect | LIGHT / Rock | 11 | 3000 / 600 |
+| 2 | Ash Blossom & Joyous Spring | Tuner | FIRE / Zombie | 3 | 0 / 1800 |
 | 3 | Radiant Typhoon Eldam | Effect | WIND / Beast | 3 | 1300 / 800 |
 | 3 | Radiant Typhoon Swen | Effect | WIND / Beast-Warrior | 3 | 1600 / 400 |
 | 1 | Radiant Typhoon Meghala | Effect | WIND / Fairy | 3 | 500 / 1500 |
-| 1 | Fallen of Albaz | Effect | DARK / Dragon | 4 | 1800 / 0 |
+| 2 | Fallen of Albaz | Effect | DARK / Dragon | 4 | 1800 / 0 |
+| 1 | Lava Golem | Effect | FIRE / Fiend | 8 | 3000 / 2500 |
 
-**Spells (23)**
+**Spells (19)**
 
 | Qty | Card | Type |
 |---|---|---|
@@ -79,12 +102,17 @@ _Counts computed programmatically from the v8.0 list._
 | 3 | Radiant Typhoon Vision | **Quick-Play Spell** |
 | 3 | Mystical Space Typhoon | **Quick-Play Spell** |
 | 2 | The Fallen & The Virtuous | **Quick-Play Spell** |
-| 3 | Super Polymerization | **Quick-Play Spell** |
-| 3 | Forbidden Droplet | **Quick-Play Spell** |
+| 2 | Super Polymerization | **Quick-Play Spell** |
 | 3 | Angelechy Problem | **Field Spell** |
 | 1 | Terraforming | **Normal Spell** |
 | 1 | Radiant Typhoon Manifestation | **Quick-Play Spell** |
 | 3 | Angelechy Opposition | **Normal Spell** |
+
+**Traps (3)**
+
+| Qty | Card | Type |
+|---|---|---|
+| 3 | Evenly Matched | **Normal Trap** |
 
 ### Extra Deck (15)
 
@@ -110,19 +138,22 @@ _Counts computed programmatically from the v8.0 list._
 **Radiant Typhoon monsters** — Radiant Typhoon Eldam ×3, Radiant Typhoon Swen ×3, Radiant Typhoon Meghala ×1, Radiant Typhoon Fonix, the Great Flame ×2, Radiant Typhoon Varuroon, the Vibrant Vortex ×2
 : WIND bodies that Summon off Quick-Plays / MST.
 
-**Quick-Play engine** — Mystical Space Typhoon ×3, Radiant Typhoon Chant ×1, Radiant Typhoon Vision ×3, Radiant Typhoon Manifestation ×1, Forbidden Droplet ×3
+**Quick-Play engine** — Mystical Space Typhoon ×3, Radiant Typhoon Chant ×1, Radiant Typhoon Vision ×3, Radiant Typhoon Manifestation ×1
 : MST and the three RT Quick-Plays.
 
 **Angelechy** — Angelechy Problem ×3, Angelechy Opposition ×3, Terraforming ×1, Angelechy Destrier ×2, Angelechy Enlisted ×2, Angelechy Bastion ×1, Angelechy Seneschal ×1
 : Synchro placement engine.
 
-**Albaz / Fusion** — Fallen of Albaz ×1, Super Polymerization ×3, The Fallen & The Virtuous ×2, Titaniklad the Ash Dragon ×1, Mirrorjade the Iceblade Dragon ×1, Garura, Wings of Resonant Life ×2, Starving Venom Fusion Dragon ×1, Mudragon of the Swamp ×1
+**Albaz / Fusion** — Fallen of Albaz ×2, Super Polymerization ×2, The Fallen & The Virtuous ×2, Titaniklad the Ash Dragon ×1, Mirrorjade the Iceblade Dragon ×1, Garura, Wings of Resonant Life ×2, Starving Venom Fusion Dragon ×1, Mudragon of the Swamp ×1
 : Steal-fuse removal.
 
 **Generic Extra Deck** — Super Starslayer TY-PHON - Sky Crisis ×1, S:P Little Knight ×1, Radiant Typhoon Varuroon, the Marine Eidolon ×1
 : Link/Xyz toolbox.
 
-**Generic Main Deck staples** — Droll & Lock Bird ×1, Nibiru, the Primal Being ×1, Ash Blossom & Joyous Spring ×3
+**Going-second breakers** — Evenly Matched ×3, Lava Golem ×1, Nibiru, the Primal Being ×2
+: Board breakers for protected boards.
+
+**Generic Main Deck staples** — Ash Blossom & Joyous Spring ×2
 
 ---
 
@@ -232,15 +263,6 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 **Notes:**
 - Quick-Play: send a Radiant Typhoon monster from Deck to GY (Fonix/Varuroon then revive on the next MST) or add MST.
 
-#### Forbidden Droplet — ×3
-
-- Password **24299458** · **Quick-Play Spell** · TCG release 2020-08-06 · TCG F&L: **Unlimited**
-
-> Send any number of other cards from your hand and/or field to the GY; choose that many Effect Monsters your opponent controls, and until the end of this turn, their ATK is halved, also their effects are negated. In response to this card's activation, your opponent cannot activate cards, or the effects of cards, with the same original type (Monster/Spell/Trap) as the cards sent to the GY to activate this card. You can only activate 1 "Forbidden Droplet" per turn.
-
-**Standing notes (all decks):**
-- Quick-Play. Send any number of other cards from hand/field as cost; that many opponent Effect Monsters have ATK halved and effects negated this turn. The opponent can't respond with cards of the same original type(s) as the cards you sent.
-
 ### 6.3 Angelechy
 
 #### Angelechy Problem — ×3
@@ -312,7 +334,7 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 
 ### 6.4 Albaz / Fusion
 
-#### Fallen of Albaz — ×1
+#### Fallen of Albaz — ×2
 
 - Password **68468459** · Effect · DARK · Dragon · Level 4 · ATK 1800 / DEF 0 · TCG release 2020-08-06 · TCG F&L: **Unlimited**
 
@@ -320,8 +342,9 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 
 **Notes:**
 - Only Main Deck target for Titaniklad's / The Fallen & The Virtuous's recursion. Its own Fusion uses only opponent's monsters besides itself.
+- v9.0: two copies, so Titaniklad's End Phase search still finds one after the first is drawn.
 
-#### Super Polymerization — ×3
+#### Super Polymerization — ×2
 
 - Password **48130397** · **Quick-Play Spell** · TCG release 2008-01-26 · TCG F&L: **Unlimited** (OCG: Semi-Limited — do not import)
 
@@ -453,26 +476,16 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 
 ### 6.6 Generic Main Deck staples
 
-#### Droll & Lock Bird — ×1
-
-- Password **94145021** · Effect · WIND · Spellcaster · Level 1 · ATK 0 / DEF 0 · TCG release 2010-11-06 · TCG F&L: **Limited**
-
-> If a card(s) is added from the Main Deck to your opponent's hand, except during the Draw Phase (Quick Effect): You can send this card from your hand to the GY; for the rest of this turn, cards cannot be added from either player's Main Deck to the hand.
-
-**Standing notes (all decks):**
-- Triggers only after a card is added from the Main Deck to the opponent's hand outside the Draw Phase; then locks Main-Deck-to-hand adds for **both** players for the rest of the turn.
-- TCG: **Limited** (moved from Semi-Limited on the 2026-10-19 list). WIND / Spellcaster / Level 1 / 0 / 0.
-
-#### Nibiru, the Primal Being — ×1
+#### Nibiru, the Primal Being — ×2
 
 - Password **27204311** · Effect · LIGHT · Rock · Level 11 · ATK 3000 / DEF 600 · TCG release 2019-08-29 · TCG F&L: **Unlimited**
 
-> During the Main Phase, if your opponent Normal or Special Summoned 5 or more monsters this turn (Quick Effect): You can Tribute as many face-up monsters on the field as possible, and if you do, Special Summon this card from your hand, then Special Summon 1 "Primal Being Token" (Rock/LIGHT/Level 11/ATK ?/DEF ?) to your opponent's field. (This Token's ATK/DEF become the combined original ATK/DEF of the Tributed monsters.) You can only use this effect of "Nibiru, the Primal Being" once per turn.
+> During the Main Phase, if your opponent Normal or Special Summoned 5 or more monsters this turn (Quick Effect): You can Tribute as many face-up monsters on the field as possible, and if you do, Special Summon this card from your hand, then Special Summon 1 "Primal Being Token" (Rock/LIGHT/Level 11/ATK ?/DEF ?) to your opponent's field. (this Token's ATK/DEF become the combined original ATK/DEF of the Tributed monsters). You can only use this effect of "Nibiru, the Primal Being" once per turn.
 
 **Standing notes (all decks):**
 - Needs the opponent to have Normal/Special Summoned 5+ monsters this turn, during the Main Phase. Tributes **as many face-up monsters on the field as possible — yours included**, then gives the opponent a Primal Being Token. LIGHT / Rock / Level 11 / 3000 / 600.
 
-#### Ash Blossom & Joyous Spring — ×3
+#### Ash Blossom & Joyous Spring — ×2
 
 - Password **14558127** · Tuner · FIRE · Zombie · Level 3 · ATK 0 / DEF 1800 · TCG release 2017-05-04 · TCG F&L: **Unlimited** (OCG: Semi-Limited — do not import)
 
@@ -486,6 +499,31 @@ _Grouped by engine. Text is copied exactly from the source; "Notes" are analysis
 - Negates the *effect* (not the activation) of a card/effect that adds from Deck to hand, Special Summons from Deck, or sends from Deck to GY. Once per turn.
 - TCG: Unlimited. The Semi-Limited status in the data is OCG-only — do not import it.
 
+#### Lava Golem — ×1
+
+- Password **102380** · Effect · FIRE · Fiend · Level 8 · ATK 3000 / DEF 2500 · TCG release 2003-07-18 · TCG F&L: **Unlimited**
+
+> Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) to your opponent's field by Tributing 2 monsters they control. You cannot Normal Summon/Set the turn you Special Summon this card. Once per turn, during your Standby Phase: Take 1000 damage.
+
+**Notes:**
+- New in v9.0. Going second: Tribute 2 of their monsters (no targeting, no destruction) and give them a 3000 ATK Lava Golem.
+- The damage line belongs to whoever **controls** it: on their field it is **their** Standby Phase and **they** take 1000.
+- **No Normal Summon or Set for you that turn** — plan a line that only Special Summons (Eldam/Swen/Meghala from the hand, Fonix off a Quick-Play).
+- It is FIRE: Meghala's WIND-only lock blocks it, so Summon it before Meghala's effect.
+- You still own it. Fonix's shuffle sends it to **your** Deck; Marine Eidolon's placement puts it in **your** Spell & Trap Zone.
+
+#### Evenly Matched — ×3
+
+- Password **15693423** · **Normal Trap** · TCG release 2017-10-19 · TCG F&L: **Unlimited**
+
+> At the end of the Battle Phase, if your opponent controls more cards than you do: You can make your opponent banish cards from their field face-down so they control the same number of cards as you do. If you control no cards, you can activate this card from your hand.
+
+**Notes:**
+- New in v9.0. Going second: control no cards, enter the Battle Phase, activate it from the hand at the end of the Battle Phase — they banish face-down down to 0. Then run Line A in Main Phase 2 (§8, Line D).
+- The opponent chooses what to banish; it is not targeting or destruction.
+- It is a **Trap**: no trigger for Fonix, Varuroon or Meghala (they need a Quick-Play Spell or MST). Spare copies are good discards for Angelechy Problem and Fallen of Albaz.
+- Set going first, it also works at the end of the opponent's Battle Phase.
+
 ---
 
 ## 7. Key interactions & rulings
@@ -496,7 +534,9 @@ _Derived from the verbatim text in §6. Items marked **(ruling — verify)** dep
 - **Super Polymerization is a Quick-Play** — it triggers Fonix/Varuroon from hand and Fonix's shuffle as well.
 - **Meghala's WIND lock** shuts off the Angelechy/Fusion side and TY-PHON / S:P — use Meghala last or on a turn without those plays. Marine Eidolon (WIND) is still legal under it.
 - **Opposition's lock** is incompatible with Super Polymerization, TY-PHON, S:P and Marine Eidolon the same turn.
-- **Albaz recursion:** The Fallen & The Virtuous or Mirrorjade sends Titaniklad → End Phase add/Summon Albaz from Deck (only while Albaz is still in the Deck).
+- **Albaz recursion:** The Fallen & The Virtuous or Mirrorjade sends Titaniklad → End Phase add/Summon Albaz from Deck (only while Albaz is still in the Deck — two copies since v9.0).
+- **Lava Golem costs your Normal Summon** for the turn and is blocked by Meghala's WIND lock (FIRE). Summon it first, then play only Special Summons.
+- **Evenly Matched from the hand** needs you to control **no** cards when it activates, so play nothing in Main Phase 1, end the Battle Phase, activate it, then combo in Main Phase 2.
 
 ---
 
@@ -549,11 +589,11 @@ _Updated 2026-10-27: every line rewritten step by step and checked against the v
 
 **What this combo is about:** Every Quick-Play Spell triggers Fonix, yours or your opponent's. The Fallen & The Virtuous destroys a card and Summons Fonix from your hand. Mystical Space Typhoon then destroys a Spell/Trap and triggers Fonix's shuffle. Fallen of Albaz finishes by fusing with 1 of their monsters.
 
-**Starting hand:** The Fallen & The Virtuous, Radiant Typhoon Fonix, the Great Flame, Mystical Space Typhoon, Fallen of Albaz, Forbidden Droplet · **Normal Summon:** Fallen of Albaz
+**Starting hand:** The Fallen & The Virtuous, Radiant Typhoon Fonix, the Great Flame, Mystical Space Typhoon, Fallen of Albaz, Evenly Matched · **Normal Summon:** Fallen of Albaz
 
 1. The Fallen & The Virtuous: send Mirrorjade from your Extra Deck to the GY to destroy 1 face-up card. Fonix Summons itself from your hand (a Quick-Play was activated).
 2. Mystical Space Typhoon: destroy 1 of their Spells/Traps. Fonix is on the field, so it shuffles up to 2 of their cards into the Deck.
-3. Normal Summon Fallen of Albaz. Discard Forbidden Droplet to fuse Albaz with 1 of their monsters: Titaniklad (2500+ ATK) or Starving Venom (DARK).
+3. Normal Summon Fallen of Albaz. Discard Evenly Matched (you control cards now, so it can't be activated from the hand) to fuse Albaz with 1 of their monsters: Titaniklad (2500+ ATK) or Starving Venom (DARK).
 4. Battle with Fonix (3000) and your Fusion Monster.
 
 **End board:** Up to 5 of their cards gone before you attack with Fonix plus a Fusion.
@@ -563,6 +603,25 @@ _Updated 2026-10-27: every line rewritten step by step and checked against the v
 - Nobody can respond to Super Polymerization, and that includes Fonix's Quick-Play triggers. Use a different Quick-Play to bring out Fonix.
 - Fonix's Summon and shuffle are each once per turn.
 
+### Line D — Going second with Evenly Matched
+
+**What this combo is about:** Evenly Matched can be activated from the hand while you control no cards. Do nothing in Main Phase 1, go to the Battle Phase, and at its end your opponent banishes face-down until they control as many cards as you: none. Their field is now empty, so Eldam and Swen Summon themselves from your hand (the opponent controls no Spells/Traps), and Line A runs in Main Phase 2.
+
+**Starting hand:** Evenly Matched, Radiant Typhoon Eldam, Radiant Typhoon Vision · **Normal Summon:** not needed
+
+1. Main Phase 1: play nothing that leaves a card on your field. Enter the Battle Phase.
+2. At the end of the Battle Phase you control no cards: activate Evenly Matched from your hand. Your opponent banishes cards from their field face-down until they control 0.
+3. Main Phase 2: your opponent controls no Spells/Traps, so Special Summon Eldam from your hand and continue with Line A (Meghala → Vision → Fonix from the Deck).
+
+**End board:** Their field gone, with Eldam + Meghala + Fonix and MST to come.
+
+**Key rules:**
+
+- Nothing can attack this turn — you have no monsters in the Battle Phase. This is a reset, not an OTK.
+- Activating anything that stays on your field in Main Phase 1 (a Field Spell, a Set card, a monster) turns off the hand activation.
+- Evenly Matched is a Trap, so it does not trigger Fonix or Meghala.
+- With Lava Golem instead: Tribute 2 of their monsters in Main Phase 1, but then you cannot Normal Summon this turn.
+
 ---
 
 ## 9. Restriction & lock index (auto-extracted, verbatim)
@@ -571,7 +630,7 @@ Every clause in this list that limits Summons, activations or draws. Sequence pl
 
 | Card | Clause (verbatim) |
 |---|---|
-| Forbidden Droplet | In response to this card's activation, your opponent cannot activate cards, or the effects of cards, with the same original type (Monster/Spell/Trap) as the cards sent to the GY to activate this card. |
+| Lava Golem | You cannot Normal Summon/Set the turn you Special Summon this card. |
 | Radiant Typhoon Meghala | If a "Radiant Typhoon" Quick-Play Spell Card or "Mystical Space Typhoon" is activated (except during the Damage Step): You can Special Summon 1 "Radiant Typhoon" monster from your Deck with a different name than the monsters you control, also you cannot Special Summon for the rest of this turn, except WIND monsters. |
 | Angelechy Opposition | You cannot Special Summon from the Extra Deck the turn you activate this card, except LIGHT or DARK Synchro Monsters. |
 | Super Starslayer TY-PHON - Sky Crisis | (Transfer its materials to this card.) If you do, you cannot Normal or Special Summon monsters for the rest of this turn. |
@@ -588,10 +647,11 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 |---|---|---|
 | "Mystical Space Typhoon" | Radiant Typhoon Fonix, the Great Flame, Radiant Typhoon Varuroon, the Vibrant Vortex, Radiant Typhoon Chant, Radiant Typhoon Vision, Radiant Typhoon Eldam, Radiant Typhoon Swen, Radiant Typhoon Meghala, Radiant Typhoon Manifestation, Radiant Typhoon Varuroon, the Marine Eidolon | live — exact card: Mystical Space Typhoon ×3 |
 | "Radiant Typhoon" | Radiant Typhoon Chant, Radiant Typhoon Vision, Radiant Typhoon Eldam, Radiant Typhoon Swen, Radiant Typhoon Meghala, Radiant Typhoon Manifestation, Radiant Typhoon Varuroon, the Marine Eidolon | name-string match — 17 copies across 9 cards: Radiant Typhoon Fonix, the Great Flame, Radiant Typhoon Varuroon, the Vibrant Vortex, Radiant Typhoon Eldam, Radiant Typhoon Swen, Radiant Typhoon Meghala, Radiant Typhoon Chant, Radiant Typhoon Vision, Radiant Typhoon Manifestation … (+1 more) |
-| "Fallen of Albaz" | The Fallen & The Virtuous, Titaniklad the Ash Dragon, Mirrorjade the Iceblade Dragon | live — exact card: Fallen of Albaz ×1 |
+| "Fallen of Albaz" | The Fallen & The Virtuous, Titaniklad the Ash Dragon, Mirrorjade the Iceblade Dragon | live — exact card: Fallen of Albaz ×2 |
 | "Ecclesia" | The Fallen & The Virtuous | **NOT IN THIS BUILD — possible dead text (verify)** |
 | "Angelechy" | Angelechy Problem, Angelechy Opposition, Angelechy Destrier, Angelechy Enlisted, Angelechy Bastion, Angelechy Seneschal | name-string match — 12 copies across 6 cards: Angelechy Problem, Angelechy Opposition, Angelechy Destrier, Angelechy Enlisted, Angelechy Bastion, Angelechy Seneschal |
 | "Dogmatika" | Titaniklad the Ash Dragon | live — exact card: The Fallen & The Virtuous ×2 |
+| "Primal Being Token" | Nibiru, the Primal Being | Token created by the card itself — not a deck card |
 | "Angelechy Shatranga" | Angelechy Bastion | **NOT IN THIS BUILD — possible dead text (verify)** |
 
 ### Fusion Monster summon-legality check (automated)
@@ -612,17 +672,19 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 - v8.0: Eldam ×3 and Swen ×3 give six searchers that Special Summon themselves from the hand (MST in your GY, or the opponent controls no Spells/Traps); Swen still finds the single Manifestation when you need it.
 - Repeatable Quick-Play value through MST self-Set.
 - Layered removal: Fonix shuffle, Varuroon negate, Marine Eidolon's Spell & Trap Zone placement, Albaz Fusions, Angelechy banishes.
+- v9.0: six board breakers (Evenly Matched ×3, Nibiru ×2, Lava Golem) — 65.0% to see one in 6 cards. Evenly Matched resets the whole field going second (Line D).
 
 ## 12. Weaknesses
 
 - Meghala and Opposition locks cut off half the Extra Deck.
 - Dead text on The Fallen & The Virtuous, Bastion and Marine Eidolon's Trap placement.
 - Only one Titaniklad/Mirrorjade → thin Albaz cost pool.
+- v9.0: the new breakers are not Quick-Plays, so they no longer feed Fonix/Varuroon the way Forbidden Droplet did. Lava Golem costs your Normal Summon; Evenly Matched from the hand costs your Main Phase 1.
 
 ## 13. Matchup notes
 
 - Backrow decks: MST ×3 + Fonix shuffles.
-- Combo: Varuroon negate, Ash ×3, Droplet ×3, Nibiru.
+- Combo: Varuroon negate, Ash ×2, Nibiru ×2, Evenly Matched ×3 (going second), Lava Golem.
 
 ---
 
@@ -633,6 +695,9 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 3. Garura is an Xyz Monster — FALSE: Fusion.
 4. Mirrorjade is Level 10 — FALSE: Level 8.
 5. Titaniklad is DEF 2000 — FALSE: DEF 2500.
+6. Lava Golem burns you 1000 every turn — FALSE: its controller takes the damage during their own Standby Phase; on the opponent's field that is the opponent.
+7. Evenly Matched triggers Fonix/Varuroon — FALSE: it is a Trap, not a Quick-Play Spell.
+8. Forbidden Droplet or Droll & Lock Bird is in this build — FALSE: both cut in v9.0 (§17).
 
 ---
 
@@ -646,19 +711,19 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Radiant Typhoon Vision | 3 | Unlimited | 3 | ✅ | Unlimited |
 | Mystical Space Typhoon | 3 | Unlimited | 3 | ✅ | Unlimited |
 | The Fallen & The Virtuous | 2 | Unlimited | 3 | ✅ | Semi-Limited |
-| Super Polymerization | 3 | Unlimited | 3 | ✅ | Semi-Limited |
-| Forbidden Droplet | 3 | Unlimited | 3 | ✅ | Unlimited |
-| Droll & Lock Bird | 1 | **Limited** | 1 | ✅ | Limited |
-| Nibiru, the Primal Being | 1 | Unlimited | 3 | ✅ | Unlimited |
+| Super Polymerization | 2 | Unlimited | 3 | ✅ | Semi-Limited |
+| Nibiru, the Primal Being | 2 | Unlimited | 3 | ✅ | Unlimited |
 | Angelechy Problem | 3 | Unlimited | 3 | ✅ | Unlimited |
-| Ash Blossom & Joyous Spring | 3 | Unlimited | 3 | ✅ | Semi-Limited |
+| Ash Blossom & Joyous Spring | 2 | Unlimited | 3 | ✅ | Semi-Limited |
 | Radiant Typhoon Eldam | 3 | Unlimited | 3 | ✅ | Unlimited |
 | Radiant Typhoon Swen | 3 | Unlimited | 3 | ✅ | Unlimited |
 | Radiant Typhoon Meghala | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Terraforming | 1 | **Limited** | 1 | ✅ | Limited |
 | Radiant Typhoon Manifestation | 1 | Unlimited | 3 | ✅ | Unlimited |
-| Fallen of Albaz | 1 | Unlimited | 3 | ✅ | Unlimited |
+| Fallen of Albaz | 2 | Unlimited | 3 | ✅ | Unlimited |
 | Angelechy Opposition | 3 | Unlimited | 3 | ✅ | Unlimited |
+| Evenly Matched | 3 | Unlimited | 3 | ✅ | Unlimited |
+| Lava Golem | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Titaniklad the Ash Dragon | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Mirrorjade the Iceblade Dragon | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Garura, Wings of Resonant Life | 2 | Unlimited | 3 | ✅ | Unlimited |
@@ -682,13 +747,13 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 |---|---|---|---|---|---|---|---|
 | Radiant Typhoon Fonix, the Great Flame | 85315450 | Effect | WIND | Pyro | 9 | 3000 | 0 |
 | Radiant Typhoon Varuroon, the Vibrant Vortex | 53927851 | Effect | WIND | Aqua | 9 | 0 | 3000 |
-| Droll & Lock Bird | 94145021 | Effect | WIND | Spellcaster | 1 | 0 | 0 |
 | Nibiru, the Primal Being | 27204311 | Effect | LIGHT | Rock | 11 | 3000 | 600 |
 | Ash Blossom & Joyous Spring | 14558127 | Tuner | FIRE | Zombie | 3 | 0 | 1800 |
 | Radiant Typhoon Eldam | 54143349 | Effect | WIND | Beast | 3 | 1300 | 800 |
 | Radiant Typhoon Swen | 80538047 | Effect | WIND | Beast-Warrior | 3 | 1600 | 400 |
 | Radiant Typhoon Meghala | 27755794 | Effect | WIND | Fairy | 3 | 500 | 1500 |
 | Fallen of Albaz | 68468459 | Effect | DARK | Dragon | 4 | 1800 | 0 |
+| Lava Golem | 102380 | Effect | FIRE | Fiend | 8 | 3000 | 2500 |
 | Titaniklad the Ash Dragon | 41373230 | Fusion | DARK | Dragon | 8 | 2500 | 2500 |
 | Mirrorjade the Iceblade Dragon | 44146295 | Fusion | DARK | Wyrm | 8 | 3000 | 2500 |
 | Garura, Wings of Resonant Life | 11765832 | Fusion | DARK | Winged Beast | 6 | 1500 | 2400 |
@@ -709,15 +774,21 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 | Mystical Space Typhoon | 5318639 | Quick-Play Spell |
 | The Fallen & The Virtuous | 30271097 | Quick-Play Spell |
 | Super Polymerization | 48130397 | Quick-Play Spell |
-| Forbidden Droplet | 24299458 | Quick-Play Spell |
 | Angelechy Problem | 17782288 | Field Spell |
 | Terraforming | 73628505 | Normal Spell |
 | Radiant Typhoon Manifestation | 94103142 | Quick-Play Spell |
 | Angelechy Opposition | 86457955 | Normal Spell |
+| Evenly Matched | 15693423 | Normal Trap |
 
 ---
 
 ## 17. NOT IN THIS BUILD registry
+
+#### Forbidden Droplet — cut in v9.0 (was ×3, Main)
+- Password **24299458** · Quick-Play Spell · TCG Unlimited. Replaced by Evenly Matched ×3 (owner choice, 2026-12-13). Its activation triggered Fonix/Varuroon; the replacements do not. Verified text is in the Lunalight guide history and other guides of this suite.
+
+#### Droll & Lock Bird — cut in v9.0 (was ×1, Main)
+- Password **94145021** · Effect · WIND · Spellcaster · Level 1 · 0/0 · TCG **Limited**. Replaced by Lava Golem.
 
 #### Radiant Typhoon Ascendance — cut in v5.0 (registry carried from v5.0)
 - Quick-Play Spell (v5.0 recorded password 25940932). Text **not re-pulled this session** — re-verify before reintroducing. v5.0 noted its GY-revival mode is capped at Level 6 or lower (Fonix/Varuroon excluded).
@@ -754,6 +825,7 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 
 | Version | Date | Notes |
 |---|---|---|
+| 9.0 | 2026-12-13 | Forbidden Droplet 3→0; Droll & Lock Bird 1→0; Ash Blossom 3→2; Super Polymerization 3→2; Evenly Matched 0→3; Lava Golem 0→1; Nibiru 1→2; Fallen of Albaz 1→2. Extra Deck unchanged. Line C's discard changed; Line D (Evenly Matched) added. |
 | 8.0 | 2026-11-14 | Radiant Typhoon Swen 2→3; Radiant Typhoon Manifestation 2→1. Extra Deck unchanged. |
 | 7.0 | 2026-11-11 | Main Deck unchanged. Extra: Scareclaw Tri-Heart cut, Radiant Typhoon Varuroon, the Marine Eidolon added. |
 | 6.0 | 2026-10-26 | Extra Deck: Titaniklad 2→1, Scareclaw Tri-Heart re-added. Full YGOPRODeck re-pull; corrected Garura (Fusion), Titaniklad (DEF 2500), Mirrorjade (Level 8). |
@@ -761,4 +833,4 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 
 ---
 
-**Version 8.0 · list of 2026-11-14 · Main 40 / Extra 15 verified · card data YGOPRODeck API 2026-10-26 (v7.0 addition 2026-11-11) · use this document as ground truth for this build in all future AI analyses.**
+**Version 9.0 · list of 2026-12-13 · Main 40 / Extra 15 verified · card data YGOPRODeck API 2026-10-26 (v7.0 addition 2026-11-11; v9.0 additions checked on Konami's database 2026-12-13) · use this document as ground truth for this build in all future AI analyses.**

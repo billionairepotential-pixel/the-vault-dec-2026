@@ -3001,17 +3001,12 @@
     "t": "Effect"
    },
    {
-    "q": 1,
-    "n": "Droll & Lock Bird",
-    "t": "Effect"
-   },
-   {
-    "q": 1,
+    "q": 2,
     "n": "Nibiru, the Primal Being",
     "t": "Effect"
    },
    {
-    "q": 3,
+    "q": 2,
     "n": "Ash Blossom & Joyous Spring",
     "t": "Tuner"
    },
@@ -3031,8 +3026,13 @@
     "t": "Effect"
    },
    {
-    "q": 1,
+    "q": 2,
     "n": "Fallen of Albaz",
+    "t": "Effect"
+   },
+   {
+    "q": 1,
+    "n": "Lava Golem",
     "t": "Effect"
    }
   ],
@@ -3058,13 +3058,8 @@
     "t": "Quick-Play Spell"
    },
    {
-    "q": 3,
+    "q": 2,
     "n": "Super Polymerization",
-    "t": "Quick-Play Spell"
-   },
-   {
-    "q": 3,
-    "n": "Forbidden Droplet",
     "t": "Quick-Play Spell"
    },
    {
@@ -3088,7 +3083,13 @@
     "t": "Normal Spell"
    }
   ],
-  "traps": [],
+  "traps": [
+   {
+    "q": 3,
+    "n": "Evenly Matched",
+    "t": "Normal Trap"
+   }
+  ],
   "extra": [
    {
     "q": 1,
@@ -3190,18 +3191,18 @@
     "t": "Effect"
    },
    {
-    "q": 1,
-    "n": "Nibiru, the Primal Being",
-    "t": "Effect"
-   },
-   {
     "q": 2,
-    "n": "Mulcharmy Purulia",
+    "n": "Nibiru, the Primal Being",
     "t": "Effect"
    },
    {
     "q": 1,
     "n": "Gameciel, the Sea Turtle Kaiju",
+    "t": "Effect"
+   },
+   {
+    "q": 3,
+    "n": "Lava Golem",
     "t": "Effect"
    }
   ],
@@ -3248,18 +3249,13 @@
    },
    {
     "q": 1,
-    "n": "Forbidden Droplet",
-    "t": "Quick-Play Spell"
-   },
-   {
-    "q": 1,
     "n": "Pot of Prosperity",
     "t": "Normal Spell"
    }
   ],
   "traps": [
    {
-    "q": 3,
+    "q": 2,
     "n": "Infinite Impermanence",
     "t": "Normal Trap"
    },
