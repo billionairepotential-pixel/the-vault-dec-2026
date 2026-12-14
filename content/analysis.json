@@ -1363,11 +1363,11 @@
       "int": 6.5,
       "meta": 6.0,
       "diff": 6,
-      "overall": 6.73,
+      "overall": 6.87,
       "rank": 21,
       "tier": "B",
       "verdict": "A dedicated going-second deck: clear the board with one-sided breakers, then two free Level 8s make a 9,000 ATK Numeron. Ash Blossom and Effect Veiler give it six hand traps for the opponent's turn.",
-      "edge": "Going second 8.5: ten breakers (84.5% to see one in 6 cards), including four Kaiju that Tribute past protection, and any two Level 8s are lethal through Draglubion into Numeron.",
+      "edge": "Going second 8.5: ten starters with two Walls of the Imperial Tomb, ten breakers (84.5% to see one in 6 cards), including four Kaiju that Tribute past protection, and any two Level 8s are lethal through Draglubion into Numeron.",
       "risk": "Going first it ends on one Rank 8 negate and Kashtira Fenrir plus hand traps, and Draglubion's lock means one negation on Numeron can end the turn.",
       "nat": [
         "Unlikely to top cut",
@@ -1386,7 +1386,8 @@
           "Imsety, Glory of Horus",
           "King's Sarcophagus",
           "Kashtira Fenrir",
-          "Pressured Planet Wraitsoth"
+          "Pressured Planet Wraitsoth",
+          "Walls of the Imperial Tomb"
         ],
         "pieces": [
           "Gizmek Orochi, the Serpentron Sky Slasher",

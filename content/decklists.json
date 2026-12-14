@@ -3753,11 +3753,6 @@
     "t": "Field Spell"
    },
    {
-    "q": 2,
-    "n": "Trade-In",
-    "t": "Normal Spell"
-   },
-   {
     "q": 1,
     "n": "Allure of Darkness",
     "t": "Normal Spell"
@@ -3781,6 +3776,11 @@
     "q": 1,
     "n": "Harpie's Feather Duster",
     "t": "Normal Spell"
+   },
+   {
+    "q": 2,
+    "n": "Walls of the Imperial Tomb",
+    "t": "Field Spell"
    }
   ],
   "traps": [],

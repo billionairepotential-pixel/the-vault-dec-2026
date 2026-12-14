@@ -1,25 +1,25 @@
-# 8-Axis Horus Kashtira (Level 8 / Rank 8 OTK) — AI-Consumable Reference Guide (v2.0)
+# 8-Axis Horus Kashtira (Level 8 / Rank 8 OTK) — AI-Consumable Reference Guide (v2.1)
 
 | Field | Value |
 |---|---|
-| Version | **2.0** |
-| Decklist date | 2026-12-07 (owner-submitted list — **authoritative over any other source**) |
+| Version | **2.1** |
+| Decklist date | 2026-12-14 (owner-submitted list — **authoritative over any other source**) |
 | Format | TCG Advanced |
-| Card data | YGOPRODeck card database API (`db.ygoprodeck.com/api/v7/cardinfo.php`), which carries Konami's official TCG English text. All 35 cards pulled 2026-11-26 in one request; §6 text is inserted programmatically from that pull, with no retyping. The card added in v2.0 (Ash Blossom & Joyous Spring) carries its verbatim text from the suite's Branded Despia guide (YGOPRODeck pull). If anything is ever in doubt, re-pull by **password** and confirm on db.yugioh-card.com (Konami, canonical). |
-| Banlist data | YGOPRODeck `banlist_info` as of 2026-11-26. It reflects the TCG Forbidden & Limited list effective 2026-10-19 (it shows Triple Tactics Talent as Forbidden). **Not** cross-checked against Konami's own page this session. Before registering, confirm Raigeki (Unlimited here) and Kashtira Fenrir (TCG Unlimited, OCG Forbidden) on Konami's page. v2.0: Konami's TCG list still shows "Status Updated 10/19/2026" on 2026-12-07; Ash Blossom is not listed (Unlimited in TCG; Semi-Limited only in the OCG). |
+| Card data | YGOPRODeck card database API (`db.ygoprodeck.com/api/v7/cardinfo.php`), which carries Konami's official TCG English text. All 35 cards pulled 2026-11-26 in one request; §5 text is inserted programmatically from that pull, with no retyping. The card added in v2.0 (Ash Blossom & Joyous Spring) carries its verbatim text from the suite's Branded Despia guide (YGOPRODeck pull). The card added in v2.1 (Walls of the Imperial Tomb) was checked word for word against Konami's own card page (db.yugioh-card.com, card ID 19520) on 2026-12-14: exact match. If anything is ever in doubt, re-pull by **password** and confirm on db.yugioh-card.com (Konami, canonical). |
+| Banlist data | YGOPRODeck `banlist_info` as of 2026-11-26. It reflects the TCG Forbidden & Limited list effective 2026-10-19 (it shows Triple Tactics Talent as Forbidden). **Not** cross-checked against Konami's own page this session. Before registering, confirm Raigeki (Unlimited here) and Kashtira Fenrir (TCG Unlimited, OCG Forbidden) on Konami's page. v2.0: Konami's TCG list still shows "Status Updated 10/19/2026" on 2026-12-07; Ash Blossom is not listed (Unlimited in TCG; Semi-Limited only in the OCG). v2.1: Walls of the Imperial Tomb is not on Konami's TCG list effective 10/19/2026 (Unlimited); Yugipedia shows it Unlimited in the OCG too. |
 
-> **CARDINAL RULE FOR AI SESSIONS:** never reconstruct card text, stats, Types, Attributes, Levels or Link Arrows from training memory. Everything in §6 is verbatim source data. If your memory disagrees with this file, this file wins. If the owner corrects this file, the owner wins.
+> **CARDINAL RULE FOR AI SESSIONS:** never reconstruct card text, stats, Types, Attributes, Levels or Link Arrows from training memory. Everything in §5 is verbatim source data. If your memory disagrees with this file, this file wins. If the owner corrects this file, the owner wins.
 
 ---
 
 ## 1. READ FIRST — highest-risk facts for this deck
 
 1. **No Kaiju Counters are ever placed.** Gameciel's negate, Dogoran's board wipe and Gadarla's halving all need counters, so all three are **dead text**. The Kaiju are only Tribute-based removal and Level 8 bodies.
-2. **"Send to the GY" is not "discard."** Imsety's cost and King's Sarcophagus's cost *send* cards, so they **do not** trigger Danger! Bigfoot! / Danger! Thunderbird!. Only Trade-In, Knightmare Unicorn's cost and the Danger! reveal effect *discard*.
+2. **"Send to the GY" is not "discard."** Imsety's cost and King's Sarcophagus's cost *send* cards, and Walls of the Imperial Tomb *places* a card on the bottom of the Deck, so none of them trigger Danger! Bigfoot! / Danger! Thunderbird!. Only Knightmare Unicorn's cost and the Danger! reveal effect *discard* (Trade-In, the third discard outlet, was cut in v2.1).
 3. **Two Level 8s are enough for 9,000 damage.** 2 Level 8s → Number 97: Draglubion. Detach: Summon Number 100: Numeron Dragon and attach Titanic Galaxy. Numeron then gains (8 + 1) × 1000 = 9,000. Draglubion stays on the field.
 4. **Draglubion's lock:** once its effect resolves you can't Special Summon other monsters and can attack only with Numeron for the rest of the turn. Make Garunix Eternity, Dingirsu or any Link **before** Draglubion.
 5. **Numeron counts every Xyz on the field.** With Garunix Eternity (Rank 8) still on your field it reaches **17,000**. An opposing Xyz also adds its Rank.
-6. **Lightning Storm needs you to control no face-up cards.** Play it before King's Sarcophagus, Pressured Planet Wraitsoth or any monster.
+6. **Lightning Storm needs you to control no face-up cards.** Play it before King's Sarcophagus, Walls of the Imperial Tomb, Pressured Planet Wraitsoth or any monster.
 7. **Kashtira Fenrir is Level 7** EARTH Psychic. It is never Rank 8 material, it can only be Special Summoned while you control no monsters, and it is TCG Unlimited (OCG Forbidden).
 8. **Alpha compares total ATK.** It needs your opponent's total ATK to be higher than yours, so Summon it **before** Raigeki or Lightning Storm empties their field, and before Fenrir (2400) or other big bodies.
 9. **Some Extra Deck text is dead or works against you:**
@@ -29,49 +29,15 @@
    - S:P Little Knight's banish stops your direct attacks that turn.
    - Number 68 Sanaphond blocks **your own** GY Summons: Orochi, Imsety and Hapi.
 10. **Interrupted Kaiju Slumber destroys your monsters too**, and leaves a Kaiju on their field that blocks a direct attack. Clear that Kaiju (Raigeki) before Numeron attacks. Only **1 Raigeki** since v2.0, so Lightning Storm (if you still control no face-up cards) or a second Kaiju Tribute may have to do it.
-11. **Ash Blossom ×3 (v2.0) is Level 3, FIRE, Zombie.** It is not Rank 8 material, not a Trade-In cost (not Level 8), not an Allure of Darkness banish (not DARK) and not an Alpha bounce target. It is the deck's going-first interaction with Effect Veiler, and it can be the card a Danger! reveal randomly discards.
+11. **Ash Blossom ×3 (v2.0) is Level 3, FIRE, Zombie.** It is not Rank 8 material, not an Allure of Darkness banish (not DARK) and not an Alpha bounce target. It is the deck's going-first interaction with Effect Veiler, and it can be the card a Danger! reveal randomly discards.
 12. **Evenly Matched is not in this build (v2.0).** Its "control no cards" restriction no longer shapes the going-second turn.
+13. **Walls of the Imperial Tomb ×2 (v2.1) is a Field Spell whose name is "King's Sarcophagus" only while it is in the Field Zone.** On the field it lets Imsety and Hapi Special Summon themselves from the GY. In the Deck or hand it is just Walls, so Imsety's search can't add it. It copies only the name, not King's Sarcophagus's protection or send effect.
+14. **Walls and Pressured Planet Wraitsoth share the one Field Zone.** Activating either sends the other to the GY. Walls is also a face-up card, so it turns off Lightning Storm.
+15. **Trade-In is not in this build (v2.1).** Allure of Darkness ×1 is the only draw spell.
 
 ---
 
-## 2. Lineage & changes
-
-v2.0 applies the owner's list of 2026-12-07: **Ash Blossom & Joyous Spring ×3** in for **Evenly Matched ×2 and the second Raigeki**. The Extra Deck is unchanged.
-
-**Programmatic diff vs the v1.0 list (2026-11-26):**
-
-| Zone | Card | Prior | Now | Change |
-|---|---|---|---|---|
-| Main | Ash Blossom & Joyous Spring | 0 | 3 | RETURNED (cut in session v3) |
-| Main | Evenly Matched | 2 | 0 | CUT → NOT IN THIS BUILD |
-| Main | Raigeki | 2 | 1 | ↓ |
-| Extra | — | — | — | no change |
-
-Net: Main −3 / +3 (Monsters 25 → 28, Spells 13 → 12, Traps 2 → 0); Extra unchanged.
-
-**Site-model effect (Dec 2026 Vault model):** starters 8 (69.4% to open one) and interaction 12 (90.2% in 6) unchanged; board breakers 13 → 10 (92.3% → **84.5%** to see one in 6). Cards that interrupt the opponent's turn when you go first: Effect Veiler ×3 → **Veiler ×3 + Ash ×3** (33.8% → **57.7%** to open one in 5 cards).
-
-**Site projection (weights: cons .18, ceil .12, floor .12, g1 .14, g2 .14, res .10, int .08, meta .12):** going first 6.0 → 7.0, interaction 7.5 → 8.5, floor 6.5 → 7.0, going second 9.0 → 8.5, meta 5.5 → 6.0 → overall **7.11 → 7.38** (#14 → #11). A projection until the site is updated.
-
-### v1.0 (2026-11-26)
-
-v1.0 was the first reference guide for this deck. The list was built and tuned across one session (2026-11-26), starting from a research report on "8-Axis" (a 2022–23 going-second strategy built on self-Summoning Level 8s). It was then re-scored with the Vault's weights. **Site projection: about 7.40** (an estimate from the Vault weights in `content/analysis.json`, not yet run through `build/build.py`).
-
-**Build history (session versions):**
-
-| Version | Change |
-|---|---|
-| Build A | Luna Kaiju 8-Axis + Mulcharmy Fuwalos (research baseline; about 6.45 on Vault weights) |
-| v1 | Horus engine in (3 Imsety, 1 Hapi, 3 King's Sarcophagus); Kashtira Fenrir, Sauge de Fleur, Pot of Desires out; +Trade-In, +Change of Heart (from ryk's Master Duel Meta list) |
-| v2 | 2 Raigeki in for Dark Ruler No More and 1 Effect Veiler (Raigeki has no damage lock) |
-| v3 | Ash Blossom ×2, Mulcharmy Fuwalos ×3, King's Sarcophagus ×2, Infinite Impermanence ×2 cut (owner). In: Thunderbird to 3, Allure of Darkness, Evenly Matched ×2, Effect Veiler ×2, Ghost Ogre ×2. Extra: Pain Gainer, The Seven Sins, TY-PHON → Number 62, Black Luster Soldier - Soldier of Chaos, Knightmare Phoenix |
-| v4 | +2 Kashtira Fenrir, +2 Pressured Planet Wraitsoth for 2 Luna, Change of Heart, Allure. Extra: Garunix Eternity for Number 90 |
-| v5 | 2 Ghost Ogre → 3rd Fenrir + Allure of Darkness; Knightmare Phoenix → Number 90 |
-| **v6 (this list)** | 3rd Fenrir → 3rd Effect Veiler (owner owns only 2 Fenrir) |
-
----
-
-## 3. Deck overview
+## 2. Deck overview
 
 **Archetype:** "8-Axis." A going-second Level 8 / Rank 8 OTK deck: a big count of Level 8 monsters that Special Summon themselves, a one-sided breaker suite, and a light Horus + Kashtira splash for going first.
 
@@ -82,12 +48,12 @@ v1.0 was the first reference guide for this deck. The list was built and tuned a
 
 ---
 
-## 4. Decklist & count verification
+## 3. Decklist & count verification
 
 **Main Deck: 40** = 28 Monsters + 12 Spells + 0 Traps ✅  
 **Extra Deck: 15** = 11 Xyz + 4 Link ✅  
 **Side Deck:** not part of the submitted list (the working Side Deck lives in `8-axis-horus.md`).  
-_Counts computed programmatically from the 2026-12-07 list._
+_Counts computed programmatically from the 2026-12-14 list._
 
 ### Main Deck (40)
 
@@ -113,8 +79,8 @@ _Counts computed programmatically from the 2026-12-07 list._
 | Qty | Card | Type |
 |---|---|---|
 | 1 | King's Sarcophagus | **Continuous Spell** |
+| 2 | Walls of the Imperial Tomb | **Field Spell** |
 | 2 | Pressured Planet Wraitsoth | **Field Spell** |
-| 2 | Trade-In | **Normal Spell** |
 | 1 | Allure of Darkness | **Normal Spell** |
 | 2 | Interrupted Kaiju Slumber | **Normal Spell** |
 | 2 | Lightning Storm | **Normal Spell** |
@@ -129,46 +95,36 @@ _None since v2.0 (Evenly Matched ×2 cut)._
 
 | Qty | Card | Summon type | Attr / Type | Rank/Link | ATK / DEF | Materials |
 |---|---|---|---|---|---|---|
-| 1 | Number 97: Draglubion | Xyz | DARK / Dragon | Rank 8 | 3000 / 3000 | 2 Level 8 monsters
- |
+| 1 | Number 97: Draglubion | Xyz | DARK / Dragon | Rank 8 | 3000 / 3000 | 2 Level 8 monsters |
 | 1 | Number 100: Numeron Dragon | Xyz | LIGHT / Dragon | Rank 1 | 0 / 0 | 2 "Number" Xyz Monsters with the same name and Rank |
 | 1 | Number 38: Hope Harbinger Dragon Titanic Galaxy | Xyz | LIGHT / Dragon | Rank 8 | 3000 / 2500 | 2 Level 8 monsters |
-| 1 | Number 62: Galaxy-Eyes Prime Photon Dragon | Xyz | LIGHT / Dragon | Rank 8 | 4000 / 3000 | 2 Level 8 monsters
- |
-| 1 | Dingirsu, the Orcust of the Evening Star | Xyz | DARK / Machine | Rank 8 | 2600 / 2100 | 2 Level 8 monsters
- |
-| 1 | Divine Arsenal AA-ZEUS - Sky Thunder | Xyz | LIGHT / Machine | Rank 12 | 3000 / 3000 | 2 Level 12 monsters
- |
-| 1 | Garunix Eternity, Hyang of the Fire Kings | Xyz | FIRE / Pyro | Rank 8 | 3000 / 2000 | 2+ Level 8 monsters
- |
+| 1 | Number 62: Galaxy-Eyes Prime Photon Dragon | Xyz | LIGHT / Dragon | Rank 8 | 4000 / 3000 | 2 Level 8 monsters |
+| 1 | Dingirsu, the Orcust of the Evening Star | Xyz | DARK / Machine | Rank 8 | 2600 / 2100 | 2 Level 8 monsters |
+| 1 | Divine Arsenal AA-ZEUS - Sky Thunder | Xyz | LIGHT / Machine | Rank 12 | 3000 / 3000 | 2 Level 12 monsters |
+| 1 | Garunix Eternity, Hyang of the Fire Kings | Xyz | FIRE / Pyro | Rank 8 | 3000 / 2000 | 2+ Level 8 monsters |
 | 1 | Number 68: Sanaphond the Sky Prison | Xyz | DARK / Rock | Rank 8 | 2100 / 2700 | 2 Level 8 monsters |
 | 1 | Number 23: Lancelot, Dark Knight of the Underworld | Xyz | DARK / Zombie | Rank 8 | 2000 / 1500 | 2 Level 8 monsters |
-| 1 | The Zombie Vampire | Xyz | DARK / Zombie | Rank 8 | 3000 / 2800 | 2+ Level 8 monsters
- |
-| 1 | Black Luster Soldier - Soldier of Chaos | Link | EARTH / Warrior | Link-3 | 3000 / — | 3 monsters with different names
- |
-| 1 | S:P Little Knight | Link | DARK / Warrior | Link-2 | 1600 / — | 2 Effect Monsters
- |
-| 1 | Knightmare Unicorn | Link | DARK / Fiend | Link-3 | 2200 / — | 2+ monsters with different names
- |
+| 1 | The Zombie Vampire | Xyz | DARK / Zombie | Rank 8 | 3000 / 2800 | 2+ Level 8 monsters |
+| 1 | Black Luster Soldier - Soldier of Chaos | Link | EARTH / Warrior | Link-3 | 3000 / — | 3 monsters with different names |
+| 1 | S:P Little Knight | Link | DARK / Warrior | Link-2 | 1600 / — | 2 Effect Monsters |
+| 1 | Knightmare Unicorn | Link | DARK / Fiend | Link-3 | 2200 / — | 2+ monsters with different names |
 | 1 | Number 90: Galaxy-Eyes Photon Lord | Xyz | LIGHT / Warrior | Rank 8 | 2500 / 3000 | 2 Level 8 monsters |
-| 1 | I:P Masquerena | Link | DARK / Cyberse | Link-2 | 800 / — | 2 non-Link Monsters
- |
+| 1 | I:P Masquerena | Link | DARK / Cyberse | Link-2 | 800 / — | 2 non-Link Monsters |
 
 ---
 
-## 5. Engine map
+## 4. Engine map
 
 **Free Level 8s** — Gizmek Orochi ×3, Alpha ×3, Danger! Bigfoot! ×3, Danger! Thunderbird! ×3, Gameciel ×2, Dogoran ×1, Gadarla ×1
 : Self-Summoning Rank 8 material.
 
-**Horus** — Imsety ×3, Hapi ×1, King's Sarcophagus ×1
-: 2 Level 8s from the GY and a going-first body.
+**Horus** — Imsety ×3, Hapi ×1, King's Sarcophagus ×1, Walls of the Imperial Tomb ×2
+: 2 Level 8s from the GY and a going-first body. Walls searches Imsety and counts as King's Sarcophagus on the field, so the engine has 6 ways in (3 Imsety + 2 Walls + 1 King's Sarcophagus).
 
 **Kashtira splash** — Kashtira Fenrir ×2, Pressured Planet Wraitsoth ×2
 : 4 ways to a face-down banisher.
 
-**Draw** — Trade-In ×2, Allure of Darkness ×1
+**Draw** — Allure of Darkness ×1
 
 **Board breakers** — Interrupted Kaiju Slumber ×2, Lightning Storm ×2, Raigeki ×1, Harpie's Feather Duster ×1 (plus Kaiju Tributes, the Danger! discard triggers and Fenrir)
 
@@ -181,11 +137,11 @@ _None since v2.0 (Evenly Matched ×2 cut)._
 
 ---
 
-## 6. Card entries — verbatim official text & stats
+## 5. Card entries — verbatim official text & stats
 
 _Grouped by engine. Text is copied exactly from the source. "Notes" are analysis derived from that text._
 
-### 6.1 Free Level 8 monsters
+### 5.1 Free Level 8 monsters
 
 #### Gizmek Orochi, the Serpentron Sky Slasher — ×3
 
@@ -217,7 +173,7 @@ _Grouped by engine. Text is copied exactly from the source. "Notes" are analysis
 
 **Notes:**
 - Random discard: your **opponent** picks the card at random. If it isn't Bigfoot, Bigfoot is Summoned and you draw 1; if it is Bigfoot, nothing is Summoned but the discard trigger can destroy 1 face-up card.
-- Only **discards** trigger it: Trade-In, Knightmare Unicorn's cost and the Danger! reveal. Imsety's and King's Sarcophagus's costs **send**, which does not trigger it.
+- Only **discards** trigger it: Knightmare Unicorn's cost and the Danger! reveal. Imsety's and King's Sarcophagus's costs **send**, and Walls **places** a card on the bottom of the Deck; neither triggers it.
 
 #### Danger! Thunderbird! — ×3
 
@@ -258,7 +214,7 @@ _Grouped by engine. Text is copied exactly from the source. "Notes" are analysis
 **Notes:**
 - 2700 ATK Level 8. Its halving effect needs 3 Kaiju Counters — dead text here.
 
-### 6.2 Horus engine
+### 5.2 Horus engine
 
 #### Imsety, Glory of Horus — ×3
 
@@ -268,7 +224,7 @@ _Grouped by engine. Text is copied exactly from the source. "Notes" are analysis
 
 **Notes:**
 - Main starter: send Imsety + 1 other card from hand to the GY → add King's Sarcophagus, then you may draw 1. With King's Sarcophagus face-up, it Special Summons itself from the GY (once per turn).
-- With only 1 King's Sarcophagus in the Deck: if you already drew it, Imsety's search has nothing to add.
+- With only 1 King's Sarcophagus in the Deck: if you already drew it, Imsety's search has nothing to add. Walls of the Imperial Tomb in the Field Zone still satisfies its GY Summon (its name there is "King's Sarcophagus"), but Imsety can't search Walls.
 - Field effect: if another card you control leaves the field by an opponent's card effect, send 1 card on the field to the GY (non-targeting).
 
 #### Hapi, Guidance of Horus — ×1
@@ -290,7 +246,22 @@ _Grouped by engine. Text is copied exactly from the source. "Notes" are analysis
 - Horus monsters can't be destroyed by non-targeting effects. Its send cost (up to four times per turn) **sends** — it does not trigger Danger! monsters.
 - A face-up card: once it is active, Lightning Storm can't be played.
 
-### 6.3 Kashtira splash
+#### Walls of the Imperial Tomb — ×2
+
+- Password **26984177** · **Field Spell** · TCG release 2024-02-08 (Phantom Nightmare) · TCG F&L: **Unlimited** · Konami DB card ID 19520 (text checked there 2026-12-14)
+
+> This card's name becomes "King's Sarcophagus" while in the Field Zone. During your Main Phase: You can add 1 "Horus" monster from your Deck to your hand, then place 1 card from your hand on the bottom of the Deck. You can only use this effect of "Walls of the Imperial Tomb" once per turn. If you activate the effect of "Horus the Black Flame Deity": You can draw 1 card.
+
+**Notes:**
+- New in v2.1 (replaces Trade-In ×2). A one-card starter for two Level 8s: Walls → Imsety → King's Sarcophagus → Imsety and Hapi from the GY (§7 Plan E).
+- In the Field Zone its name is "King's Sarcophagus", so Imsety and Hapi can Special Summon themselves from the GY with only Walls on the field. It copies the **name only**: no non-targeting protection, no send effect.
+- In the Deck or hand it is not "King's Sarcophagus": Imsety's search can't add it.
+- The search adds Imsety (or Hapi). Placing a card on the bottom is **mandatory** — keep a spare card in hand, or you must bottom the card you just added. Going second, bottom a dead Effect Veiler. Placing is not a discard: it doesn't trigger Bigfoot/Thunderbird.
+- The search is an effect of the card on the field (Main Phase, once per turn), usable the turn you activate Walls. Ash Blossom negates it (add from Deck); Walls stays on the field and keeps the King's Sarcophagus name.
+- A Field Spell: it shares the Field Zone with Pressured Planet Wraitsoth (activating one sends the other to the GY) and turns off Lightning Storm.
+- The "Horus the Black Flame Deity" draw clause is dead text — not run.
+
+### 5.3 Kashtira splash
 
 #### Kashtira Fenrir — ×2
 
@@ -313,18 +284,11 @@ _Grouped by engine. Text is copied exactly from the source. "Notes" are analysis
 
 **Notes:**
 - On activation: add a Kashtira monster (Fenrir). The Shangri-Ira destroy clause is dead text — no Shangri-Ira is run.
-- A face-up Field Spell: activating it turns off Lightning Storm for that turn.
+- A face-up Field Spell: activating it turns off Lightning Storm for that turn. It shares the Field Zone with Walls of the Imperial Tomb: activating one sends the other to the GY.
 
-### 6.4 Draw
+### 5.4 Draw
 
-#### Trade-In — ×2
-
-- Password **38120068** · **Normal Spell** · TCG release 2007-10-24 · TCG F&L: **Unlimited**
-
-> Discard 1 Level 8 monster; draw 2 cards.
-
-**Notes:**
-- Discard cost: discarding Bigfoot / Thunderbird triggers their destroy effects; discarding Orochi lets it Summon itself from the GY. Every monster in the Main Deck except Kashtira Fenrir, Effect Veiler and Ash Blossom is Level 8.
+_Trade-In ×2 was cut in v2.1 (entry moved to §16)._
 
 #### Allure of Darkness — ×1
 
@@ -336,7 +300,7 @@ _Grouped by engine. Text is copied exactly from the source. "Notes" are analysis
 - DARK monsters in the Main Deck: Gizmek Orochi, Danger! Bigfoot!, Danger! Thunderbird!, Imsety. If you hold none after drawing, you send your whole hand to the GY.
 - TCG Unlimited (OCG Limited).
 
-### 6.5 Board breakers
+### 5.5 Board breakers
 
 #### Interrupted Kaiju Slumber — ×2
 
@@ -379,7 +343,7 @@ _Grouped by engine. Text is copied exactly from the source. "Notes" are analysis
 **Notes:**
 - One-sided Spell/Trap wipe. TCG **Limited**.
 
-### 6.6 Hand traps
+### 5.6 Hand traps
 
 #### Effect Veiler — ×3
 
@@ -407,10 +371,10 @@ _Grouped by engine. Text is copied exactly from the source. "Notes" are analysis
 **Notes (this deck):**
 - New in v2.0 (replaces Evenly Matched ×2 and the second Raigeki). With Effect Veiler, the deck's going-first interaction: 6 cards, 57.7% to open one in 5.
 - Unlike Veiler it works in any phase and against Spells: it stops the search, Deck Summon or Deck mill that starts their combo.
-- **Level 3 FIRE Zombie:** not Rank 8 material, not a Trade-In discard (not Level 8), not an Allure of Darkness banish (not DARK), not an Alpha bounce target.
+- **Level 3 FIRE Zombie:** not Rank 8 material, not an Allure of Darkness banish (not DARK), not an Alpha bounce target.
 - Its own cost is a discard of itself, which doesn't trigger Bigfoot/Thunderbird. A Danger! reveal can randomly discard it (losing it as a hand trap).
 
-### 6.7 Rank 8 OTK package
+### 5.7 Rank 8 OTK package
 
 #### Number 97: Draglubion — ×1
 
@@ -456,7 +420,7 @@ _Grouped by engine. Text is copied exactly from the source. "Notes" are analysis
 **Notes:**
 - Backup Dragon Number for Draglubion. **Battle damage it inflicts is halved** — no Galaxy-Eyes Photon Dragon is run, so its revival clause is dead too.
 
-### 6.8 Rank 8 / 12 toolbox
+### 5.8 Rank 8 / 12 toolbox
 
 #### Garunix Eternity, Hyang of the Fire Kings — ×1
 
@@ -534,7 +498,7 @@ _Grouped by engine. Text is copied exactly from the source. "Notes" are analysis
 **Notes:**
 - Detach: each player mills 4, then Special Summon 1 monster milled to either GY. Can't be targeted by effects of monsters Special Summoned from outside the GY.
 
-### 6.9 Link toolbox
+### 5.9 Link toolbox
 
 #### Black Luster Soldier - Soldier of Chaos — ×1
 
@@ -582,15 +546,15 @@ _Grouped by engine. Text is copied exactly from the source. "Notes" are analysis
 
 ---
 
-## 7. Key interactions & rulings
+## 6. Key interactions & rulings
 
-_Derived from the verbatim text in §6. Items marked **(ruling — verify)** depend on judge rulings rather than text alone._
+_Derived from the verbatim text in §5. Items marked **(ruling — verify)** depend on judge rulings rather than text alone._
 
 **Self-Interference Matrix:**
 
 | Your card / action | Shuts off of yours | Does not touch |
 |---|---|---|
-| Any face-up card you control (King's Sarcophagus, Wraitsoth, a monster) | Lightning Storm | Raigeki, Harpie's Feather Duster, Kaiju Slumber |
+| Any face-up card you control (King's Sarcophagus, Walls, Wraitsoth, a monster) | Lightning Storm | Raigeki, Harpie's Feather Duster, Kaiju Slumber |
 | Number 97 Draglubion's effect | Every other Special Summon and attacker that turn | Numeron |
 | S:P Little Knight's on-summon banish | All your direct attacks that turn | Attacks on monsters |
 | Number 68 Sanaphond's detach | Orochi / Imsety / Hapi GY Summons (both players) | Hand Summons |
@@ -599,17 +563,18 @@ _Derived from the verbatim text in §6. Items marked **(ruling — verify)** dep
 | AA-ZEUS's detach | Every other card you control (sent to the GY) | AA-ZEUS |
 | Fenrir on the field | Alpha's condition (adds 2400 to your ATK); Fenrir #2's Summon | — |
 | Alpha's bounce | Alpha's own direct attack that turn | Other attackers |
+| Activating Walls or Wraitsoth | The other Field Spell (sent to the GY: one Field Zone) | King's Sarcophagus (Continuous Spell) |
 
 **Discard vs send:**
 
 | Card | Cost type | Triggers Bigfoot / Thunderbird? |
 |---|---|---|
-| Trade-In | Discard a Level 8 | **Yes** |
 | Knightmare Unicorn | Discard 1 card | **Yes** |
 | Ash Blossom | Discards itself | No (it's Ash) |
 | Danger! reveal effect | Discard (random) | **Yes** |
 | Imsety | Send 2 from hand to GY | No |
 | King's Sarcophagus | Send 1 from hand to GY | No |
+| Walls of the Imperial Tomb | Place 1 from hand on the bottom of the Deck | No |
 
 **Summon-condition quick table:**
 
@@ -619,7 +584,7 @@ _Derived from the verbatim text in §6. Items marked **(ruling — verify)** dep
 | Alpha | Opponent's total ATK > yours |
 | Danger! monsters | Reveal; random discard ≠ itself |
 | Kaiju | Tribute 1 of their monsters (to their field), or they control a Kaiju (to yours) |
-| Imsety / Hapi | From the GY while you control King's Sarcophagus |
+| Imsety / Hapi | From the GY while you control King's Sarcophagus (Walls in the Field Zone counts) |
 | Kashtira Fenrir | You control no monsters |
 
 **Dragon "Number" monsters for Draglubion:** Numeron, Titanic Galaxy, Prime Photon. Photon Lord is a Warrior, so it doesn't qualify.
@@ -628,15 +593,15 @@ _Derived from the verbatim text in §6. Items marked **(ruling — verify)** dep
 
 ---
 
-## 8. Game plans & sample lines
+## 7. Game plans & sample lines
 
 **One-line pitch:** Go second, clear their board with one-sided breakers or Tributes, Summon two free Level 8s, and turn them into a 9,000 ATK Numeron Dragon for one direct attack.
 
-**Going first:** Horus + Fenrir. End on a Rank 8 negate (Lancelot) or the Horus bodies, Kashtira Fenrir, with Ash Blossom and Effect Veiler in hand.
+**Going first:** Horus (Imsety or Walls) + Fenrir. End on a Rank 8 negate (Lancelot) or the Horus bodies, Kashtira Fenrir, with Ash Blossom and Effect Veiler in hand.
 
 **Going second:** Breaker first (Raigeki / Lightning Storm / Kaiju), then Level 8s → Draglubion → Numeron.
 
-_Lines are checked against the verbatim card text in §6 and the decklist in §4. They are not playtested — practise them before relying on them._
+_Lines are checked against the verbatim card text in §5 and the decklist in §3. They are not playtested — practise them before relying on them._
 
 ### Plan A — Kaiju + Raigeki → Numeron (9,000)
 
@@ -685,6 +650,7 @@ _Lines are checked against the verbatim card text in §6 and the decklist in §4
 **Key rules:**
 - Ash Blossom is for their first search or Deck Summon; don't send it to Imsety's or King's Sarcophagus's cost if you have anything else.
 - Wraitsoth can stand in for Fenrir #1's search: activating it adds a Fenrir.
+- Walls can stand in for Imsety (Plan E). If you hold both Wraitsoth and Walls, activate Wraitsoth first (add Fenrir), then Walls (it replaces Wraitsoth and keeps the King's Sarcophagus name for the rest of the turn).
 - Don't make Sanaphond if you still need GY Summons next turn.
 
 ### Plan D — Kaiju Slumber reset → Numeron
@@ -698,19 +664,36 @@ _Lines are checked against the verbatim card text in §6 and the decklist in §4
 
 **Key rules:** Lightning Storm can't follow Slumber — you'd control a face-up Kaiju.
 
+### Plan E — Walls of the Imperial Tomb → two Level 8s (v2.1)
+
+**Starting hand:** Walls of the Imperial Tomb + 2 other cards (going second, add a breaker such as Raigeki) · **Normal Summon:** not needed
+
+1. Going second: play your breaker first (Raigeki, or Lightning Storm while you control no face-up cards).
+2. **Activate Walls of the Imperial Tomb** in your Field Zone. Its name is now "King's Sarcophagus".
+3. **Walls' effect:** add Imsety from your Deck, then place 1 card from your hand on the bottom of the Deck (a dead Effect Veiler when going second).
+4. **Imsety:** send Imsety + 1 other card from your hand to the GY → add King's Sarcophagus, then you may draw 1.
+5. You control "King's Sarcophagus" (Walls), so **Special Summon Imsety** from the GY.
+6. **Activate King's Sarcophagus.** Send 1 card from your hand to the GY → send Hapi from the Deck to the GY, then **Special Summon Hapi** from the GY.
+7. Going second: Imsety + Hapi → **Draglubion** → **Numeron** (attach Titanic Galaxy) → **9,000**, attack directly. Going first: keep both bodies, or **Xyz Summon Lancelot** for a negate.
+
+**Key rules:**
+- Walls needs 2 other cards for the full line: one to bottom and one for Imsety's cost. Imsety's draw then pays King's Sarcophagus's cost.
+- If you already hold Imsety, Walls can add **Hapi** instead: send Imsety + Hapi to Imsety's cost, then both Summon themselves from the GY with Walls on the field, and King's Sarcophagus's send is spare.
+- Ash Blossom on Walls' search or Imsety's search stops the line; Walls itself stays on the field.
+
 ### Going second — which breaker to use
 
 | Their board | Use | Notes |
 |---|---|---|
 | Monsters with targeting / destruction protection | Gameciel Tribute, Kashtira Fenrir banish, Dingirsu send | Non-destruction removal |
 | Wide monster board, you control nothing | Lightning Storm (Attack Position) or Raigeki | Storm only before any face-up card of yours |
-| Backrow / Continuous Spells (Angelechy) | Harpie's Feather Duster, Lightning Storm (S/T mode), Thunderbird discard, Garunix detach, Fenrir | Discard Thunderbird with Trade-In |
+| Backrow / Continuous Spells (Angelechy) | Harpie's Feather Duster, Lightning Storm (S/T mode), Thunderbird discard, Garunix detach, Fenrir | Discard Thunderbird with Knightmare Unicorn's cost or a Danger! reveal |
 | Mixed wide board | Interrupted Kaiju Slumber, then Raigeki or a Kaiju Tribute | Slumber hits your monsters too — play it first |
 | Big single threat | Alpha bounce, Orochi destroy, Knightmare Unicorn | Unicorn's discard can trigger Bigfoot |
 
 ---
 
-## 9. Restriction & lock index (auto-extracted, verbatim)
+## 8. Restriction & lock index (auto-extracted, verbatim)
 
 Every clause in this list that limits Summons, attacks, activations or draws. Sequence plays around these.
 
@@ -731,20 +714,21 @@ Every clause in this list that limits Summons, attacks, activations or draws. Se
 
 ---
 
-## 10. Name-reference audit (automated)
+## 9. Name-reference audit (automated)
 
-Every quoted card/archetype name in this list's card text, checked by string match against the 35 cards in this build. **String matching only** — §7 notes take precedence.
+Every quoted card/archetype name in this list's card text, checked by string match against the 35 cards in this build. **String matching only** — §6 notes take precedence.
 
 | Quoted name | Referenced by | Status in this 35-card list |
 |---|---|---|
 | "Fire King" | Garunix Eternity, Hyang of the Fire Kings | name-string match — Garunix Eternity, Hyang of the Fire Kings ×1 |
 | "Galaxy" | Number 90: Galaxy-Eyes Photon Lord | name-string match — Number 38: Hope Harbinger Dragon Titanic Galaxy ×1, Number 62: Galaxy-Eyes Prime Photon Dragon ×1, Number 90: Galaxy-Eyes Photon Lord ×1 |
 | "Galaxy-Eyes Photon Dragon" | Number 62: Galaxy-Eyes Prime Photon Dragon | **NOT IN THIS BUILD — possible dead text (verify)** |
-| "Horus" | King's Sarcophagus | name-string match — Imsety, Glory of Horus ×3, Hapi, Guidance of Horus ×1 |
+| "Horus" | King's Sarcophagus, Walls of the Imperial Tomb | name-string match — Imsety, Glory of Horus ×3, Hapi, Guidance of Horus ×1 |
+| "Horus the Black Flame Deity" | Walls of the Imperial Tomb | **NOT IN THIS BUILD — possible dead text (verify)** |
 | "Kaiju" | Dogoran, the Mad Flame Kaiju, Gadarla, the Mystery Dust Kaiju, Gameciel, the Sea Turtle Kaiju, Interrupted Kaiju Slumber | name-string match — Gameciel, the Sea Turtle Kaiju ×2, Dogoran, the Mad Flame Kaiju ×1, Gadarla, the Mystery Dust Kaiju ×1, Interrupted Kaiju Slumber ×2 |
 | "Kashtira" | Kashtira Fenrir, Pressured Planet Wraitsoth | name-string match — Kashtira Fenrir ×2 |
 | "Kashtira Shangri-Ira" | Pressured Planet Wraitsoth | **NOT IN THIS BUILD — possible dead text (verify)** |
-| "King's Sarcophagus" | Hapi, Guidance of Horus, Imsety, Glory of Horus | name-string match — King's Sarcophagus ×1 |
+| "King's Sarcophagus" | Hapi, Guidance of Horus, Imsety, Glory of Horus, Walls of the Imperial Tomb | name-string match — King's Sarcophagus ×1 (Walls of the Imperial Tomb ×2 also carries this name while in the Field Zone) |
 | "Knightmare" | Knightmare Unicorn | name-string match — Knightmare Unicorn ×1 |
 | "Number" | Number 100: Numeron Dragon, Number 97: Draglubion | name-string match — Number 97: Draglubion ×1, Number 100: Numeron Dragon ×1, Number 38: Hope Harbinger Dragon Titanic Galaxy ×1, Number 62: Galaxy-Eyes Prime Photon Dragon ×1, Number 68: Sanaphond the Sky Prison ×1, Number 23: Lancelot, Dark Knight of the Underworld ×1, Number 90: Galaxy-Eyes Photon Lord ×1 |
 | "Orcust" | Dingirsu, the Orcust of the Evening Star | name-string match — Dingirsu, the Orcust of the Evening Star ×1 |
@@ -752,25 +736,27 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 
 ---
 
-## 11. Strengths
+## 10. Strengths
 
 - 20 Level 8s that Summon themselves (Orochi, Alpha, Danger!, Kaiju, Horus), so 2 of them are easy to find.
+- 10 starters since v2.1 (Walls ×2 added).
 - Kaiju Tributes, Fenrir's face-down banish and Dingirsu get past targeting and destruction protection.
 - Main-deck breakers (Raigeki, Lightning Storm, Kaiju Slumber, Harpie) don't stop your own damage.
 - Six hand traps that work on the opponent's turn (Ash ×3, Veiler ×3) since v2.0.
 - One turn can produce a 9,000 or 17,000 ATK Numeron.
 
-## 12. Weaknesses
+## 11. Weaknesses
 
 - Going first is still modest: one Rank 8 negate and Fenrir, plus Ash Blossom and Effect Veiler from the hand.
 - Effect Veiler and Ash Blossom do nothing on your own turn, and Ash is a dead Level 3 for the Rank 8 plan.
 - Fewer breakers since v2.0: 10, down from 13 (84.5% to see one in 6 cards, down from 92.3%), and only 1 Raigeki.
+- Little draw since v2.1: Allure of Darkness is the only draw spell, and Trade-In's extra discard outlet for Bigfoot/Thunderbird is gone.
 - The Danger! Summons are random.
 - Board breakers that need opposing monsters (Alpha, Kaiju, Raigeki) blank against Angelechy, which has no monsters in its Main Deck.
 - Draglubion's lock means one interruption on Numeron can end the turn.
 - Gizmek Orochi banishes 8 cards each time; watch your Deck count in long games.
 
-## 13. Matchup notes
+## 12. Matchup notes
 
 Meta as of late November 2026 (YCS Orlando, Yu-Gi-Oh! Meta weekly roundups, TCG Contender).
 
@@ -781,7 +767,7 @@ Meta as of late November 2026 (YCS Orlando, Yu-Gi-Oh! Meta weekly roundups, TCG 
 
 ---
 
-## 14. Common AI misconceptions — master list
+## 13. Common AI misconceptions — master list
 
 1. Imsety's or King's Sarcophagus's cost triggers Danger! Bigfoot!/Thunderbird! — FALSE: they send, they don't discard.
 2. Gameciel can negate / Dogoran can wipe the board here — FALSE: no Kaiju Counters are placed.
@@ -795,13 +781,18 @@ Meta as of late November 2026 (YCS Orlando, Yu-Gi-Oh! Meta weekly roundups, TCG 
 10. Effect Veiler works on your own turn — FALSE: opponent's Main Phase only.
 11. Alpha can attack directly after its bounce — FALSE.
 12. Number 90 Photon Lord is a Dragon "Number" for Draglubion — FALSE: Warrior.
-13. Any card in the §17 registry is in this build — FALSE.
-14. Ash Blossom can be discarded to Trade-In or banished to Allure of Darkness — FALSE: Level 3, FIRE.
+13. Any card in the §16 registry is in this build — FALSE.
+14. Ash Blossom can be banished to Allure of Darkness — FALSE: FIRE.
 15. Evenly Matched or a second Raigeki is in this build — FALSE: cut in v2.0.
+16. Trade-In is in this build — FALSE: cut in v2.1 (replaced by Walls of the Imperial Tomb ×2).
+17. Imsety can search Walls of the Imperial Tomb, or Walls counts as King's Sarcophagus in the Deck or hand — FALSE: the name changes only in the Field Zone.
+18. Walls gives King's Sarcophagus's protection or send effect — FALSE: it copies the name only.
+19. Walls' bottom-of-Deck placement triggers Danger! Bigfoot!/Thunderbird! — FALSE: it is not a discard.
+20. Walls and Pressured Planet Wraitsoth can both be face-up — FALSE: one Field Zone; activating one sends the other to the GY.
 
 ---
 
-## 15. Banlist compliance (TCG)
+## 14. Banlist compliance (TCG)
 
 | Card | Copies | TCG status | Max | Legal | OCG status (reference only) |
 |---|---|---|---|---|---|
@@ -818,7 +809,7 @@ Meta as of late November 2026 (YCS Orlando, Yu-Gi-Oh! Meta weekly roundups, TCG 
 | Effect Veiler | 3 | Unlimited | 3 | ✅ | Unlimited |
 | King's Sarcophagus | 1 | Unlimited | 3 | ✅ | Unlimited |
 | Pressured Planet Wraitsoth | 2 | Unlimited | 3 | ✅ | Unlimited |
-| Trade-In | 2 | Unlimited | 3 | ✅ | Unlimited |
+| Walls of the Imperial Tomb | 2 | Unlimited | 3 | ✅ | Unlimited |
 | Allure of Darkness | 1 | Unlimited | 3 | ✅ | Limited |
 | Interrupted Kaiju Slumber | 2 | Unlimited | 3 | ✅ | Unlimited |
 | Lightning Storm | 2 | Unlimited | 3 | ✅ | Unlimited |
@@ -845,7 +836,7 @@ Meta as of late November 2026 (YCS Orlando, Yu-Gi-Oh! Meta weekly roundups, TCG 
 
 ---
 
-## 16. Card stat quick reference
+## 15. Card stat quick reference
 
 | Card | Password | Card type | Attribute | Type | Lv/Rank/Link | ATK | DEF |
 |---|---|---|---|---|---|---|---|
@@ -881,7 +872,7 @@ Meta as of late November 2026 (YCS Orlando, Yu-Gi-Oh! Meta weekly roundups, TCG 
 |---|---|---|
 | King's Sarcophagus | 16528181 | Continuous Spell |
 | Pressured Planet Wraitsoth | 71832012 | Field Spell |
-| Trade-In | 38120068 | Normal Spell |
+| Walls of the Imperial Tomb | 26984177 | Field Spell |
 | Allure of Darkness | 1475311 | Normal Spell |
 | Interrupted Kaiju Slumber | 99330325 | Normal Spell |
 | Lightning Storm | 14532163 | Normal Spell |
@@ -890,12 +881,13 @@ Meta as of late November 2026 (YCS Orlando, Yu-Gi-Oh! Meta weekly roundups, TCG 
 
 ---
 
-## 17. NOT IN THIS BUILD registry
+## 16. NOT IN THIS BUILD registry
 
 Cards that were in earlier versions of this deck or were considered. **None of them is in the current list**; never assume a copy is run. If one returns, pull it fresh from the API.
 
 | Card | Was | Cut in | Note |
 |---|---|---|---|
+| Trade-In | ×2, Main | v2.1 (guide) | Replaced by Walls of the Imperial Tomb ×2; text kept below |
 | Evenly Matched | ×2, Main | v2.0 (guide) | Replaced by Ash Blossom ×3; text kept below |
 | Raigeki (2nd copy) | ×2 → ×1, Main | v2.0 (guide) | 1 copy kept |
 | Fairy Tail - Luna | ×3 → ×2, Main | v4 | Replaced by Kashtira Fenrir (removal without the Normal Summon) |
@@ -911,7 +903,13 @@ Cards that were in earlier versions of this deck or were considered. **None of t
 | Upstart Goblin, Nibiru, Droll & Lock Bird | considered | v6 | Upstart gives 1000 LP (Numeron's 9,000 becomes exact lethal); 3rd Veiler chosen |
 | Triple Tactics Talent, Called by the Grave, Dimension Shifter, Baronne de Fleur, Crossout Designator | — | — | **Forbidden** in the TCG. Do not re-add. |
 
-_Ash Blossom & Joyous Spring was cut in session v3 and returned in v2.0 of this guide (entry in §6)._
+_Ash Blossom & Joyous Spring was cut in session v3 and returned in v2.0 of this guide (entry in §5)._
+
+#### Trade-In — cut in v2.1 (was ×2, Main)
+
+- Password **38120068** · **Normal Spell** · TCG release 2007-10-24 · TCG F&L: **Unlimited**
+
+> Discard 1 Level 8 monster; draw 2 cards.
 
 #### Evenly Matched — cut in v2.0 (was ×2, Main)
 
@@ -921,7 +919,7 @@ _Ash Blossom & Joyous Spring was cut in session v3 and returned in v2.0 of this 
 
 ---
 
-## 18. AI error log (this deck lineage)
+## 17. AI error log (this deck lineage)
 
 | Source | Error | Verified value |
 |---|---|---|
@@ -933,9 +931,10 @@ _Ash Blossom & Joyous Spring was cut in session v3 and returned in v2.0 of this 
 
 ---
 
-## 19. Changelog
+## 18. Changelog
 
 | Version | Date | Notes |
 |---|---|---|
-| 2.0 | 2026-12-07 | Ash Blossom ×3 added (verbatim text from the suite's Branded guide; Konami TCG list 10/19/2026 re-checked); Evenly Matched ×2 cut; Raigeki 2→1. Extra Deck unchanged. Breakers 13→10; going-first interaction 3→6. Every Evenly Matched reference removed or moved to §17. Projected site score 7.38. |
+| 2.1 | 2026-12-14 | Trade-In ×2 cut (to §16, text kept); Walls of the Imperial Tomb ×2 added (text checked on Konami's card page). Main stays 40 (28/12/0), Extra unchanged. Starters 8→10. Site score sections removed at the owner's request. Lineage & changes section (old §2) removed at the owner's request; later sections renumbered down by one. New: §1 items 13–15, §5.2 Walls entry, §7 Plan E, §13 items 16–20. Every Trade-In reference removed or moved to §16. Extra Deck table line breaks fixed. |
+| 2.0 | 2026-12-07 | Ash Blossom ×3 added (verbatim text from the suite's Branded guide; Konami TCG list 10/19/2026 re-checked); Evenly Matched ×2 cut; Raigeki 2→1. Extra Deck unchanged. Breakers 13→10; going-first interaction 3→6. Every Evenly Matched reference removed or moved to §16. |
 | 1.0 | 2026-11-26 | First reference guide, from the owner-submitted v6 list (Main 40, Extra 15). |
