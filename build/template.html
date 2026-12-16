@@ -1945,11 +1945,16 @@ function asset(path){
     tk.push(["Most interaction: " + N(mi), N(mi) + " runs " + O(mi).I + " interaction pieces and holds two or more in " + P(O(mi).int6x2) + " of going-second hands. Its brick rate is " + P(O(mi).brick5) + ", the cost of running that many non-starters."]);
     var lb = top(function(s){ return O(s).brick5; }, true);
     tk.push(["Lowest brick rate: " + N(lb), N(lb) + " bricks in " + P(O(lb).brick5) + " of opening hands and opens a play plus interaction in " + P(O(lb).ideal5) + "."]);
-    var mb = top(function(s){ return O(s).B; });
-    tk.push(["Most board breakers: " + N(mb), N(mb) + " runs " + O(mb).B + " breakers (" + P(O(mb).breaker6) + " to see one in 6 cards) but only " + O(mb).S + " starters, so it opens a starter in " + P(O(mb).starter5) + " of hands."]);
+    function andList(arr){ return arr.length < 2 ? arr.join("") : arr.slice(0, -1).join(", ") + " and " + arr[arr.length - 1]; }
+    var maxB = Math.max.apply(null, A.rank.map(function(s){ return O(s).B; }));
+    var mbs = A.rank.filter(function(s){ return O(s).B === maxB; });
+    var mb = mbs[0];
+    tk.push(mbs.length > 1
+      ? ["Most board breakers: " + andList(mbs.map(N)), "Each runs " + maxB + " breakers, " + P(O(mb).breaker6) + " to see one in a 6-card going-second hand."]
+      : ["Most board breakers: " + N(mb), N(mb) + " runs " + O(mb).B + " breakers (" + P(O(mb).breaker6) + " to see one in 6 cards) and " + O(mb).S + " one-card starters, opening one in " + P(O(mb).starter5) + " of hands."]);
     var minB = Math.min.apply(null, A.rank.map(function(s){ return O(s).breaker6; }));
     var thin = A.rank.filter(function(s){ return O(s).breaker6 === minB; });
-    tk.push(["Thinnest going second: " + thin.map(N).join(" and "), (thin.length > 1 ? "Each runs " : "It runs ") + O(thin[0]).B + " board breaker" + (O(thin[0]).B === 1 ? "" : "s") + ", " + P(minB) + " to see one in a 6-card going-second hand."]);
+    tk.push(["Thinnest going second: " + andList(thin.map(N)), (thin.length > 1 ? "Each runs " : "It runs ") + O(thin[0]).B + " board breaker" + (O(thin[0]).B === 1 ? "" : "s") + ", " + P(minB) + " to see one in a 6-card going-second hand."]);
     var ins = el("div", {class: "insights"});
     tk.forEach(function(t){ ins.appendChild(el("div", {class: "insight"}, [text("h4", null, t[0]), text("p", null, t[1])])); });
     so.appendChild(ins);
@@ -2073,6 +2078,10 @@ function asset(path){
     var avgStart = A.rank.reduce(function(n, s){ return n + A.decks[s].odds.starter5; }, 0) / A.rank.length;
     var noBreak = A.rank.filter(function(s){ return A.decks[s].odds.B === 0; });
     var oneBreak = A.rank.filter(function(s){ return A.decks[s].odds.B === 1; });
+    var fewestB = Math.min.apply(null, A.rank.map(function(s){ return A.decks[s].odds.B; }));
+    var avgBreak = A.rank.reduce(function(n, s){ return n + A.decks[s].odds.breaker6; }, 0) / A.rank.length;
+    var hiB = A.rank.filter(function(s){ return A.decks[s].odds.breaker6 === Math.max.apply(null, A.rank.map(function(x){ return A.decks[x].odds.breaker6; })); });
+    var loB = A.rank.filter(function(s){ return A.decks[s].odds.breaker6 === Math.min.apply(null, A.rank.map(function(x){ return A.decks[x].odds.breaker6; })); });
     var colAvg = COLLECTIONS.map(function(c){
       var v = c.decks.reduce(function(n, d){ return n + A.decks[d.slug].overall; }, 0) / c.decks.length; return {c: c, v: v};
     }).sort(function(a, b){ return b.v - a.v; });
@@ -2084,9 +2093,12 @@ function asset(path){
        "The average brick rate across all " + A.rank.length + " decks is " + avgBrick.toFixed(1) + "%, and " + avgStart.toFixed(0) + "% of 5-card hands hold a one-card starter. The ranking is decided by interaction and the going-second plan, not by whether a deck can open."],
       noBreak.length
       ? [String(noBreak.length), "Decks with no going-second breaker",
-         listNames(noBreak) + " have no Nibiru, Evenly Matched, Super Polymerization or similar card. Each loses ground when it loses the die roll; one or two breakers from the side deck would help the most."]
-      : [String(oneBreak.length), "Decks with a single going-second breaker",
-         "Every deck now runs at least one Nibiru, Evenly Matched, Super Polymerization or similar card. " + listNames(oneBreak) + " run only one copy, a 15% chance to hold it in a 6-card hand, so they gain the most from breakers in the side deck."],
+         listNames(noBreak) + (noBreak.length > 1 ? " have" : " has") + " no Nibiru, Evenly Matched, Super Polymerization or similar card, so " + (noBreak.length > 1 ? "each loses" : "it loses") + " ground when it loses the die roll. One or two breakers in the Main Deck would help the most."]
+      : oneBreak.length
+      ? [String(oneBreak.length), oneBreak.length > 1 ? "Decks with a single going-second breaker" : "Deck with a single going-second breaker",
+         "Every deck now runs at least one Nibiru, Evenly Matched, Super Polymerization or similar card. " + listNames(oneBreak) + (oneBreak.length > 1 ? " run" : " runs") + " only one copy, a 15% chance to hold it in a 6-card hand, so " + (oneBreak.length > 1 ? "they gain" : "it gains") + " the most from a second breaker in the Main Deck."]
+      : [avgBreak.toFixed(1) + "%", "Every deck can break a board",
+         "All " + A.rank.length + " decks now run at least " + fewestB + " Nibiru, Evenly Matched, Super Polymerization or similar cards, and the average deck sees one in " + avgBreak.toFixed(1) + "% of 6-card going-second hands. The range is wide: " + listNames(hiB) + " " + (hiB.length > 1 ? "see" : "sees") + " one in " + A.decks[hiB[0]].odds.breaker6.toFixed(1) + "%, " + listNames(loB) + " only " + A.decks[loB[0]].odds.breaker6.toFixed(1) + "%."],
       ["10 / 32", "Angelechy is the engine to watch",
        "Angelechy won YCS Orlando on November 7 and took 10 of its 32 top-cut spots, after 9 at YCS Houston. Radiant Typhoon Angelechy (#" + A.decks["radiant-typhoon"].rank + ") and Blackwing Angelechy (#" + A.decks["blackwing-angelechy"].rank + ") share it. Radiant Typhoon Angelechy has the highest meta-fit rating in the collection."],
       [colAvg[0].v.toFixed(2), colAvg[0].c.title + " is the strongest collection",

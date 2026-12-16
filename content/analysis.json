@@ -226,7 +226,7 @@
       ],
       "reg": [
         "Top 16 contender",
-        "Its going-first board plus 13 hand traps is better than most regional fields."
+        "Its going-first board plus 14 hand traps is better than most regional fields."
       ],
       "loc": [
         "Top 4 regular",
@@ -471,8 +471,8 @@
       "overall": 7.62,
       "rank": 7,
       "tier": "B+",
-      "verdict": "A Trap-lock control deck that spends Life Points as a resource. It ties Spright for the most interaction in the collection.",
-      "edge": "95.5% to open a play plus interaction, the best here, and 90.9% to hold 2+ interaction going second. Rexterm's negation shuts down combo turns.",
+      "verdict": "A Trap-lock control deck that spends Life Points as a resource. Its 20 interaction pieces are second only to Spright's 21.",
+      "edge": "95.5% to open a play plus interaction, second only to Runick Typhoon, and 90.9% to hold 2+ interaction going second. Rexterm's negation shuts down combo turns.",
       "risk": "Nibiru and two Super Polymerization are its going-second board breakers (39.4% to see one in 6 cards, up from 15%). It also keeps its own LP low, so burn or a single big attack can end it.",
       "nat": [
         "Day 2 bubble",
@@ -535,7 +535,7 @@
       "rank": 4,
       "tier": "A",
       "verdict": "A high-ceiling Synchro and Fusion combo deck where Super Polymerization doubles as an extender and a going-second answer.",
-      "edge": "Ceiling 9.0, 16 starters and two engines, and now 65.0% to hold a breaker going second (Fuwalos ×3, Droplet ×2, Super Polymerization ×3).",
+      "edge": "Ceiling 9.0, 16 starters and two engines, and now 65.0% to hold a breaker going second (Forbidden Droplet ×2, Super Polymerization ×3, Nibiru).",
       "risk": "Fuwalos and Droplet do little going first, and Witch's DARK Extra Deck lock punishes sequencing mistakes. Azamina Ilia Silvia is Forbidden.",
       "nat": [
         "Unlikely to top cut",
@@ -598,7 +598,7 @@
       "overall": 7.25,
       "rank": 12,
       "tier": "B",
-      "verdict": "A grinding deck with three engines: GY recursion, Ritual board wipes, and a Fiendsmith line, now backed by 13 hand traps including two Nibiru and two Ghost Ogre.",
+      "verdict": "A grinding deck with three engines: GY recursion, Ritual board wipes, and a Fiendsmith line, now backed by 12 hand traps including two Nibiru and two Ghost Ogre.",
       "edge": "Two Ritual negates on top of Desirae (Murakumo plus Great Purification), 13 interaction cards (two or more in 64.9% of going-second hands), two Nibiru as board breakers, and a 10,600-damage line going second.",
       "risk": "Losing Habakiri on Oct 19 caps the Mitsurugi half, Droll & Lock Bird stops nearly every search, and with Kusanagi, a Prayers and a Ragged Records cut it has fewer ways into the Ritual Monsters (87.7% to open a one-card starter).",
       "nat": [
