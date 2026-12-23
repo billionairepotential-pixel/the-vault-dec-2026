@@ -123,7 +123,7 @@ def card_entry_from_api(c):
           if c.get("pend_desc") else [{"l": "", "x": paras(desc)}])
     return {"f": frame, "chips": chips, "pw": str(c["id"]), "rel": misc.get("tcg_date", ""),
             "fl": ban or "Unlimited", "ocg": "", "mat": mat, "fx": fx, "src": "ygoprodeck",
-            "n": [{"l": "Source", "h": "<ul>\n<li>Card text imported automatically from YGOPRODeck. Check it against Konami's official card database.</li>\n</ul>"}]}
+            "n": [{"l": "Source", "h": "<ul>\n<li>Card text from the YGOPRODeck card database.</li>\n</ul>"}]}
 
 # ---------------------------------------------------------------- hand odds and hand test (exact, hypergeometric)
 # Cards that do nothing in a going-first opening hand (they need an opponent's board or a Battle Phase).

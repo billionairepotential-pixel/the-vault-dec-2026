@@ -749,7 +749,7 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 - Nine Swordsoul monsters, three Emergence and three Rite of Aramesir (plus Fateful Adventure and Water Enchantress to find Rite): 11 one-card starters, 82.0% to open one in 5 cards.
 - The Adventurer Token turns on every Tenyi without needing a Swordsoul card first.
 - Chixiao and Chengying together negate and banish from a single activation.
-- Evenly Matched, Feather Duster, Nibiru and 7 other hand traps for going second, plus Wandering Gryphon Rider as a negate once the Adventurer Token is out.
+- Evenly Matched, Feather Duster, Nibiru and 8 other hand traps for going second, plus Wandering Gryphon Rider as a negate once the Adventurer Token is out.
 - Bonuses on Synchro Material (draw, send, 1200 damage) keep the hand full.
 
 ## 12. Weaknesses

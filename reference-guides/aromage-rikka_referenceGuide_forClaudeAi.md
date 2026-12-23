@@ -65,7 +65,7 @@ First guide for this deck, built from the brother's `AI_ASSISTED_mk2_AROMAGE_RIK
 
 Unchanged: Rosalina ×3, Laurel ×3, Lonefire ×3, Rikka Princess ×3, Aromage Marjoram ×2, One for One, Aroma Blend ×2, Terraforming, Dried Winds, Humid Winds, Ghost Ogre ×1; Extra: Sweet Marjoram ×2, Strenna ×2, Aromalilith Rosemary, Magnolia, Teardrop, Hyperyton, Periallis, Circle of the Fairies.
 
-**Hand odds (The Vault's exact hypergeometric model, the site's role lists for this deck):** brick rate 1.3%; one-card starter in 5 cards 85.1%; play + interaction in 5 cards 83.7%; interaction in a 6-card going-second hand 90.2%, 2+ interaction 59.5%; board breaker in 6 cards 49.3%. Site score (Dec 2026 model): **7.07 (B)**, Tier 3, would place 15th of 22 — the deck is shown on the site's Brother's Decks page, outside the 21-deck ranking.
+**Hand odds (The Vault's exact hypergeometric model, the site's role lists for this deck):** brick rate 1.3%; one-card starter in 5 cards 85.1%; play + interaction in 5 cards 83.7%; interaction in a 6-card going-second hand 90.2%, 2+ interaction 59.5%; board breaker in 6 cards 49.3%. Site score (Dec 2026 model): **7.07 (B)**, Tier 3, would place 16th of 22 — the deck is shown on the site's Joey's Decks page, outside the 21-deck ranking.
 
 ---
 

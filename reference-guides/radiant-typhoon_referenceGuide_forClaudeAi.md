@@ -31,7 +31,7 @@
 v9.0 applies the owner's 2026-12-13 changes, in line with the custom suggestions from the deck audit: the three Forbidden Droplet, Droll & Lock Bird, one Ash Blossom and one Super Polymerization become **Evenly Matched ×3**, **Lava Golem ×1**, a second **Nibiru** and a second **Fallen of Albaz**. The Extra Deck is unchanged. The deck now runs 3 Traps.
 
 - **Interaction: 8** (Ash ×2, Nibiru ×2, Evenly Matched ×3, Lava Golem) — 76.4% to see one in 6 cards (unchanged from v8.0's 8).
-- **Board breakers: 6** (Evenly Matched ×3, Nibiru ×2, Lava Golem) — 65.0% in 6 cards, up from 49.3% with v8.0's 4 (Forbidden Droplet ×3, Nibiru).
+- **Board breakers: 8** (Evenly Matched ×3, Nibiru ×2, Super Polymerization ×2, Lava Golem) — 76.4% in 6 cards, up from 71.1% with v8.0's 7 (Forbidden Droplet ×3, Super Polymerization ×3, Nibiru).
 - **Trade-off:** Forbidden Droplet was a Quick-Play, so it also triggered Fonix and Varuroon from the hand. Evenly Matched and Lava Golem do not.
 
 **Programmatic diff vs the v8.0 list (2026-11-14):**
@@ -672,7 +672,7 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 - v8.0: Eldam ×3 and Swen ×3 give six searchers that Special Summon themselves from the hand (MST in your GY, or the opponent controls no Spells/Traps); Swen still finds the single Manifestation when you need it.
 - Repeatable Quick-Play value through MST self-Set.
 - Layered removal: Fonix shuffle, Varuroon negate, Marine Eidolon's Spell & Trap Zone placement, Albaz Fusions, Angelechy banishes.
-- v9.0: six board breakers (Evenly Matched ×3, Nibiru ×2, Lava Golem) — 65.0% to see one in 6 cards. Evenly Matched resets the whole field going second (Line D).
+- v9.0: eight board breakers (Evenly Matched ×3, Nibiru ×2, Super Polymerization ×2, Lava Golem) — 76.4% to see one in 6 cards. Evenly Matched resets the whole field going second (Line D).
 
 ## 12. Weaknesses
 

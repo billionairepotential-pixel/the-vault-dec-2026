@@ -720,7 +720,7 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 - One Maliss monster is a full combo, and nine other cards find one.
 - Hearts Crypter's banish can't be negated while it points to a monster.
 - Kashtira gives a strong play that doesn't use the Normal Summon or the Maliss engine.
-- 22 hand traps and going-second cards.
+- 14 hand traps, plus two Bystials.
 
 ## 12. Weaknesses
 

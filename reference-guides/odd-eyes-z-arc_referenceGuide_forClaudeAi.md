@@ -44,7 +44,7 @@ First guide for this deck, built from the brother's `AI_ASSISTED_mk2_ODD-Eyes_Z-
 
 Earlier history (from chat): the "Odd-Eyes Z-ARC MK3" and "Odd-Eyes (Nexus)" lists of 2026-11-30 were merged into a best-of-both build; the 2026-12-11 list added Soul of the Supreme King as a 41st card. Those lists weren't delivered as guides.
 
-**Hand odds (The Vault's exact hypergeometric model, the site's role lists for this deck):** brick rate 0.2%; one-card starter in 5 cards 94.3%; play + interaction in 5 cards 68.2%; interaction in a 6-card going-second hand 75.4%, 2+ interaction 33.1%; board breaker in 6 cards 27.4% (Dark Ruler No More ×2 are the counted breakers). Site score (Dec 2026 model): **7.18 (B)**, Tier 3, would place 14th of 22 — shown on the site's Brother's Decks page, outside the 21-deck ranking.
+**Hand odds (The Vault's exact hypergeometric model, the site's role lists for this deck):** brick rate 0.2%; one-card starter in 5 cards 94.3%; play + interaction in 5 cards 68.2%; interaction in a 6-card going-second hand 75.4%, 2+ interaction 33.1%; board breaker in 6 cards 27.4% (Dark Ruler No More ×2 are the counted breakers). Site score (Dec 2026 model): **7.18 (B)**, Tier 3, would place 13th of 22 — shown on the site's Joey's Decks page, outside the 21-deck ranking.
 
 ---
 

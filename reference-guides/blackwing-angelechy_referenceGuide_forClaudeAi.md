@@ -661,7 +661,7 @@ Every quoted card/archetype name in this list's card text, checked by string mat
 - Blackwing ends on two Level 10 bosses from three cards.
 - Angelechy needs no Normal Summon and its effects sit in the Spell & Trap Zone, away from monster removal.
 - Assault Dragon and Destrier both punish every activation with damage.
-- Three Super Polymerization and eleven hand traps.
+- Three Super Polymerization and ten hand traps.
 
 ## 12. Weaknesses
 

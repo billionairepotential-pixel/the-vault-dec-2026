@@ -44,7 +44,7 @@ First guide for this deck, built from the brother's `AI_ASSISTED_mk2_DDD_Updated
 
 Earlier history (from chat): a 50-card "D_D_D Updated 2026" list was cut to 40, then Dark Contract with the Witch, D/D/D Supreme King Kaiser and Pendragon were added to make the 42-card list of 2026-12-02. That 50-card list wasn't delivered as a guide and isn't diffed here.
 
-**Hand odds (The Vault's exact hypergeometric model, the site's role lists for this deck):** brick rate 0.3%; one-card starter in 5 cards 86.0%; play + interaction in 5 cards 71.8%; interaction in a 6-card going-second hand 78.9%, 2+ interaction 38.2%; board breaker in 6 cards 14.3% (Kaiser is the only counted breaker). Site score (Dec 2026 model): **7.19 (B)**, Tier 3, would place 14th of 22 — shown on the site's Brother's Decks page, outside the 21-deck ranking.
+**Hand odds (The Vault's exact hypergeometric model, the site's role lists for this deck):** brick rate 0.3%; one-card starter in 5 cards 86.0%; play + interaction in 5 cards 71.8%; interaction in a 6-card going-second hand 78.9%, 2+ interaction 38.2%; board breaker in 6 cards 14.3% (Kaiser is the only counted breaker). Site score (Dec 2026 model): **7.19 (B)**, Tier 3, would place 13th of 22 — shown on the site's Joey's Decks page, outside the 21-deck ranking.
 
 ---
 
